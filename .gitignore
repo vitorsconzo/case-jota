@@ -1,0 +1,14 @@
+# notas pessoais de trabalho (não versionar)
+CLAUDE.md
+CONTEXTO.md
+
+# ambiente e caches
+.venv/
+.pylibs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# artefatos gerados (reproduzíveis: rode `python src/cube.py`)
+outputs/
