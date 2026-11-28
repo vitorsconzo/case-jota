@@ -18,8 +18,9 @@ Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-m
 | **`examples/score.ipynb`** | Como o **score de conta** é calculado: indicadores, régua da mediana, nota mensal, acumulado médio × recente (EWMA), trajetórias e mapa de win-back. |
 | **`examples/lista_semanal.ipynb`** | A **lista de ação por vendedor** (o que chega na segunda): situação de cada conta, motivo, ação sugerida, valor em jogo e prioridade. |
 | **`src/agente.py`** + **`docs/agente_exemplo/`** | O **agente autônomo**: ciclo perceber → medir (D+30) → aprender → decidir → agir → lembrar. Exemplo real da caixa de saída (mensagens de set/26 por vendedor, resumo da liderança e diário). |
-| **`examples/arquitetura.ipynb`** | Fluxograma da "máquina" semanal: dados → cubo → relatório e score → lista por vendedor → acompanhamento D+30. |
+| **`examples/arquitetura.ipynb`** | A "máquina" como **ciclo do agente** (perceber → medir → aprender → decidir → agir → lembrar), hoje × produção, e a saída real de set/26. |
 | **`examples/exemplo_db.ipynb`** | Exemplo de estudo com `db.q("...")` (SQL + pandas). |
+| **`docs/concorrencia.md`** | Concorrência nos segmentos priorizados: taxas públicas (InfinitePay, Stone/Ton, PagBank, Mercado Pago) com fonte e data + o que a base mostra (concorrente citado nas negociações, efeito de recusar desconto) + onde o Jota ganha. |
 | **`docs/GLOSSARIO.md`** | Dicionário das colunas do cubo + queries dos indicadores. |
 
 ## Estrutura
