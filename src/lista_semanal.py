@@ -90,33 +90,42 @@ def _situacao(r) -> str:
     return BAIXA
 
 
+def _rs(v: float) -> str:
+    """R$ no formato brasileiro, sem centavos (R$ 133.792)."""
+    return f"R$ {v:,.0f}".replace(",", ".")
+
+
+def _pct(v: float, casas: int = 2) -> str:
+    return f"{v:.{casas}f}".replace(".", ",")
+
+
 def _motivo(r) -> str:
     txt = _motivo_base(r)
     if r.flag_cross_sell and r.ativo_fim == 1:   # ativa, mas o Pix supera o cartão: espaço de cross-sell
-        txt += f" Recebe mais por Pix (R$ {r.pix_recente:,.0f}/mês) do que passa no Tap: oferecer o cartão."
+        txt += f" Recebe mais por Pix ({_rs(r.pix_recente)}/mês) do que passa no Tap: oferecer o cartão."
     return txt
 
 
 def _motivo_base(r) -> str:
     v = r.valor_em_jogo_rs
     if r.situacao in (WIN, QUEDA):
-        return (f"TPV cartão caiu {r.queda:.0%} (R$ {r.t_ref:,.0f} → R$ {r.t_fim:,.0f}/mês); "
-                f"~R$ {v:.0f}/mês de receita perdida.")
+        return (f"TPV cartão caiu {r.queda:.0%} ({_rs(r.t_ref)} → {_rs(r.t_fim)}/mês); "
+                f"~{_rs(v)}/mês de receita perdida.")
     if r.situacao == REAT_PIX:
-        return f"Usava o cartão e voltou a só receber Pix (R$ {r.pix_fim:.0f}/mês); reativar o Tap (~R$ {v:.0f}/mês)."
+        return f"Usava o cartão e voltou a só receber Pix ({_rs(r.pix_fim)}/mês); reativar o Tap (~{_rs(v)}/mês)."
     if r.situacao == REAT:
-        return f"Parou de transacionar no cartão; vinha de ~R$ {v:.0f}/mês."
+        return f"Parou de transacionar no cartão; vinha de ~{_rs(v)}/mês."
     if r.situacao == CROSS:
-        return f"Recebe R$ {r.pix_fim:.0f} de Pix/mês e nunca passou cartão; potencial ~R$ {v:.0f}/mês no Tap."
+        return f"Recebe {_rs(r.pix_fim)} de Pix/mês e nunca passou cartão; potencial ~{_rs(v)}/mês no Tap."
     if r.situacao == ATIV:
-        return f"Afiliou e nunca vendeu no cartão; potencial ~R$ {v:.0f}/mês (mediana do segmento)."
+        return f"Afiliou e nunca vendeu no cartão; potencial ~{_rs(v)}/mês (mediana do segmento)."
     if r.situacao == REPRECO:
-        return (f"Paga {r.taxa_fim:.2f}%, {r.gap_taxa:.2f}pp abaixo da mediana do segmento; "
-                f"meio gap rende ~R$ {v:.0f}/mês.")
+        return (f"Paga {_pct(r.taxa_fim)}%, {_pct(r.gap_taxa)}pp abaixo da mediana do segmento; "
+                f"meio gap rende ~{_rs(v)}/mês.")
     if r.situacao == D0:
-        return f"D1 com {r.mix_periodo:.0%} do TPV no cartão; migrar para D0 rende ~R$ {v:.0f}/mês."
+        return f"D1 com {r.mix_periodo:.0%} do TPV no cartão; migrar para D0 rende ~{_rs(v)}/mês."
     if r.situacao == PROT:
-        return f"Conta saudável, classe {r.classe_recente}; ~R$ {v:.0f}/mês a preservar."
+        return f"Conta saudável, classe {r.classe_recente}; ~{_rs(v)}/mês a preservar."
     return f"Ativa, score {r.score_acum_recente:.0f}; acompanhar."
 
 

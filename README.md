@@ -2,8 +2,9 @@
 
 Análise de Sales Ops sobre a base do case da **Jota** (produto **Fala Tap** — transforma o celular em
 maquininha tap-to-pay). Tudo **roda sobre os dados**: um cubo analítico `conta × mês` alimenta queries
-em SQL (DuckDB), um **score de conta**, a **lista de ação semanal por vendedor** e os notebooks que
-contam a história com gráficos.
+em SQL (DuckDB), um **score de conta**, a **lista de ação por vendedor** e um **agente** que fecha o ciclo
+sozinho — percebe o que mudou, mede o que funcionou (acionadas × controle), aprende, decide e manda a
+mensagem de cada vendedor. Nada de dashboard: a saída é **ação na caixa de entrada**, não um gráfico para alguém abrir.
 
 Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-me*: `TPV cartão × (taxa − custo)
 + Pix × taxa_Pix − remuneração do parceiro`). Números auditados contra `src/load.py` (fonte).
@@ -12,10 +13,11 @@ Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-m
 
 | Arquivo | O que é |
 |---|---|
-| **`examples/diagnostico.ipynb`** | Diagnóstico da carteira → 2 dores, oportunidades dimensionadas (Op1 realocar aquisição, Op2 ativar estoque, Op3 expansão, Op D0, Op E reprecificação) e **forecast até dez/26** em dois cenários (inércia × com ações, com sazonalidade Q4). Cada slide tem título-conclusão + "Raciocínio" + "A conta". |
+| **`examples/diagnostico.ipynb`** | Diagnóstico da carteira → 2 dores, oportunidades dimensionadas (Op1 realocar aquisição, Op2 ativar estoque, Op3 expansão, Op D0, Op E reprecificação) e **forecast até fev/27** (horizonte da meta) em dois cenários alternativos (inércia × com ações a partir de dez/26; retenção em receita; sazonalidade de fim de ano e verão por setor). Cada slide tem título-conclusão + "Raciocínio" + "A conta". |
 | **`examples/relatorio_mensal.ipynb`** | Relatório de performance (mensal, atualizável semanalmente): **Parte A — Conquista** (produtividade/ritmo por colaborador, TPV e receita por safra/vendedor/canal/parceiro) e **Parte B — Carteira** (tamanho, churn, TPV/receita por mês + acumulado, composição). Anexo "sem Pix / só cartão". |
 | **`examples/score.ipynb`** | Como o **score de conta** é calculado: indicadores, régua da mediana, nota mensal, acumulado médio × recente (EWMA), trajetórias e mapa de win-back. |
 | **`examples/lista_semanal.ipynb`** | A **lista de ação por vendedor** (o que chega na segunda): situação de cada conta, motivo, ação sugerida, valor em jogo e prioridade. |
+| **`src/agente.py`** + **`docs/agente_exemplo/`** | O **agente autônomo**: ciclo perceber → medir (D+30) → aprender → decidir → agir → lembrar. Exemplo real da caixa de saída (mensagens de set/26 por vendedor, resumo da liderança e diário). |
 | **`examples/arquitetura.ipynb`** | Fluxograma da "máquina" semanal: dados → cubo → relatório e score → lista por vendedor → acompanhamento D+30. |
 | **`examples/exemplo_db.ipynb`** | Exemplo de estudo com `db.q("...")` (SQL + pandas). |
 | **`docs/GLOSSARIO.md`** | Dicionário das colunas do cubo + queries dos indicadores. |
@@ -31,6 +33,8 @@ src/
   diagnostics.py   # tabelas-base do diagnóstico
   score.py         # score de conta: nota mensal + acumulado médio e recente (EWMA)
   lista_semanal.py # lista de ação por vendedor a partir do score + estado da conta
+  agente.py        # agente: perceber → medir D+30 → aprender → decidir → agir → lembrar
+.github/workflows/ # agente.yml: roda o agente toda segunda (GitHub Actions, gratuito)
 sql/               # queries de estudo comentadas (indicadores, temporais, conquista_carteira, ritmo)
 docs/              # GLOSSARIO.md
 examples/          # notebooks (diagnóstico, relatório, score, lista semanal, arquitetura, exemplo_db)
@@ -51,6 +55,8 @@ pip install -r requirements-dev.txt   # só para abrir/rodar os notebooks
 python src/cube.py           # gera outputs/tabelas/cube_conta_mes.csv (valida contra load.py)
 python src/score.py          # gera outputs/tabelas/score_mensal.csv e score_contas.csv
 python src/lista_semanal.py  # gera outputs/lista_semanal/<vendedor>.csv (+ sem_owner.csv)
+python src/agente.py --replay  # agente mês a mês (jun→set/26): outputs/agente/caixa_saida/<mes>/
+python src/agente.py           # modo evento: só age se chegou mês novo (é o que o agendador chama)
 ```
 
 Depois, abra os notebooks em `examples/` (VS Code / Jupyter). O `db.q()` lê o cubo gerado acima.
@@ -74,6 +80,28 @@ Depois, abra os notebooks em `examples/` (VS Code / Jupyter). O `db.q()` lê o c
   backtest ele ordena bem a receita futura, mas não antecipa quedas.
 - **Holdout:** ~20% das contas acionáveis ficam como controle (sorteio fixo por hash do `conta_id`) e
   não vão para o vendedor. Em D+30, acionadas × holdout mostram o efeito da ação.
+
+## O agente (fluxo autônomo e contínuo)
+
+A análise vira **operação** sem depender de ninguém. A cada dado novo, `src/agente.py` fecha o ciclo:
+
+| Etapa | O que faz |
+|---|---|
+| **Perceber** | Lê a base até o mês corrente (score + situação de cada conta) e detecta o que **mudou**: contas que entraram em queda forte, que voltaram a só receber Pix, receita em risco. |
+| **Medir (D+30)** | Compara a receita das contas **acionadas** no ciclo anterior com a do **controle** sorteado (holdout), situação por situação. |
+| **Aprender** | Com amostra suficiente (≥ 30 × 10) e efeito claro (\|z\| ≥ 2), recalibra o **fator** de cada situação (quanto a ação muda o resultado). Sem evidência, mantém o fator de partida e diz por quê. |
+| **Decidir** | Prioridade = valor em jogo × fator aprendido; respeita a **capacidade** de cada vendedor (20 contatos) e não repete a mesma conta em seguida. |
+| **Agir** | Escreve a mensagem de cada vendedor (formato WhatsApp), o resumo da liderança com **alertas urgentes** e a lista "sem owner" para distribuir. O controle não é enviado. |
+| **Lembrar** | Grava memória (ações, medições, fatores) e um **diário** do que viu, mediu e decidiu. |
+
+- **Roda sozinho e de graça:** `.github/workflows/agente.yml` (GitHub Actions) toda segunda 08:00 e sob demanda. Em
+  produção, o gatilho é a chegada do TPV diário (alerta de queda forte no dia seguinte, não no fim do mês).
+- **Exemplo real:** `docs/agente_exemplo/` (set/26): `lideranca.md`, uma mensagem por vendedor e o `diario.md` do replay.
+- **Decisão auditável, redação plugável:** a lógica de decisão é código + dados (dá para explicar cada conta). As
+  funções `redigir_*` são o ponto onde um LLM entra para escrever e conversar com o vendedor (no Jota, o próprio
+  agente de WhatsApp) — sem tirar a decisão do que é medido.
+- **Limite honesto:** no replay as contas não foram de fato acionadas, então acionadas × controle é um **teste A/A**
+  (efeito ≈ 0, como esperado: valida o sorteio). O efeito real aparece com ação de verdade.
 
 ## Premissas-chave
 

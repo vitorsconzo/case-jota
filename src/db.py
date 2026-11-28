@@ -31,3 +31,21 @@ _con.execute(f"CREATE VIEW cubo AS SELECT * FROM read_csv_auto('{CUBO_CSV.as_pos
 def q(query):
     """Roda a query SQL sobre o cubo e devolve um DataFrame pandas."""
     return _con.execute(query).df()
+
+
+def recortar(ate_mes=None):
+    """Redefine a view 'cubo' como a base vista em `ate_mes` (YYYYMM): só meses <= ate_mes e sem
+    olhar o futuro (a ativação depois do corte some). Sem argumento, volta ao cubo inteiro.
+    Usado pelo agente (src/agente.py) para rodar o ciclo mês a mês (replay)."""
+    src = f"read_csv_auto('{CUBO_CSV.as_posix()}')"
+    if ate_mes is None:
+        _con.execute(f"CREATE OR REPLACE VIEW cubo AS SELECT * FROM {src}")
+        return
+    m = int(ate_mes)
+    _con.execute(f"""
+        CREATE OR REPLACE VIEW cubo AS
+        SELECT * REPLACE (
+            CASE WHEN CD_SAFRA_ATIVACAO <= {m} THEN CD_SAFRA_ATIVACAO END AS CD_SAFRA_ATIVACAO,
+            CASE WHEN CD_SAFRA_ATIVACAO <= {m} THEN mes_ativacao END      AS mes_ativacao,
+            COALESCE(CD_SAFRA_ATIVACAO <= {m}, FALSE)                    AS ativou_alguma_vez)
+        FROM {src} WHERE CD_MES <= {m}""")

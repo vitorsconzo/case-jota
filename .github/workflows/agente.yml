@@ -1,0 +1,33 @@
+# Agente comercial do Fala Tap — roda sozinho toda segunda (e sob demanda), sem custo:
+# GitHub Actions gratuito + Python puro (sem API paga).
+# Em produção o gatilho é a chegada de dado novo (TPV diário do warehouse) e a memória fica num banco;
+# aqui, como a base do case é fixa, cada execução roda o replay (jun→set/26) e publica a caixa de saída.
+name: agente-semanal
+
+on:
+  schedule:
+    - cron: "0 11 * * 1"      # segunda, 08:00 (Brasília)
+  workflow_dispatch:           # botão "Run workflow"
+
+jobs:
+  ciclo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Dependências
+        run: pip install -r requirements.txt
+      - name: Cubo conta × mês (valida contra load.py)
+        run: python src/cube.py
+      - name: Ciclo do agente (perceber → medir → aprender → decidir → agir)
+        run: python src/agente.py --replay
+      - name: Caixa de saída (mensagens dos vendedores + liderança + diário)
+        uses: actions/upload-artifact@v4
+        with:
+          name: caixa-de-saida-agente
+          path: outputs/agente/
+          retention-days: 30
