@@ -2,7 +2,8 @@
 
 Análise de Sales Ops sobre a base do case da **Jota** (produto **Fala Tap** — transforma o celular em
 maquininha tap-to-pay). Tudo **roda sobre os dados**: um cubo analítico `conta × mês` alimenta queries
-em SQL (DuckDB) e dois notebooks que contam a história com gráficos.
+em SQL (DuckDB), um **score de conta**, a **lista de ação semanal por vendedor** e os notebooks que
+contam a história com gráficos.
 
 Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-me*: `TPV cartão × (taxa − custo)
 + Pix × taxa_Pix − remuneração do parceiro`). Números auditados contra `src/load.py` (fonte).
@@ -11,8 +12,11 @@ Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-m
 
 | Arquivo | O que é |
 |---|---|
-| **`examples/diagnostico.ipynb`** | Diagnóstico da carteira → 2 dores, 3 oportunidades dimensionadas e um **forecast até dez/26** (inércia × com ações, com sazonalidade). Cada slide tem título-conclusão + "Raciocínio" + "A conta". |
+| **`examples/diagnostico.ipynb`** | Diagnóstico da carteira → 2 dores, oportunidades dimensionadas (Op1 realocar aquisição, Op2 ativar estoque, Op3 expansão, Op D0, Op E reprecificação) e **forecast até dez/26** em dois cenários (inércia × com ações, com sazonalidade Q4). Cada slide tem título-conclusão + "Raciocínio" + "A conta". |
 | **`examples/relatorio_mensal.ipynb`** | Relatório de performance (mensal, atualizável semanalmente): **Parte A — Conquista** (produtividade/ritmo por colaborador, TPV e receita por safra/vendedor/canal/parceiro) e **Parte B — Carteira** (tamanho, churn, TPV/receita por mês + acumulado, composição). Anexo "sem Pix / só cartão". |
+| **`examples/score.ipynb`** | Como o **score de conta** é calculado: indicadores, régua da mediana, nota mensal, acumulado médio × recente (EWMA), trajetórias e mapa de win-back. |
+| **`examples/lista_semanal.ipynb`** | A **lista de ação por vendedor** (o que chega na segunda): situação de cada conta, motivo, ação sugerida, valor em jogo e prioridade. |
+| **`examples/arquitetura.ipynb`** | Fluxograma da "máquina" semanal: dados → cubo → relatório e score → lista por vendedor → acompanhamento D+30. |
 | **`examples/exemplo_db.ipynb`** | Exemplo de estudo com `db.q("...")` (SQL + pandas). |
 | **`docs/GLOSSARIO.md`** | Dicionário das colunas do cubo + queries dos indicadores. |
 
@@ -20,15 +24,18 @@ Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-m
 
 ```
 src/
-  load.py        # leitura da base + receita líquida por conta×mês (premissas P1–P5)
-  cube.py        # monta o cubo analítico conta×mês (safras CD_/M_, base ativa, dias úteis…)
-  db.py          # db.q("SELECT …") -> DataFrame (DuckDB sobre o cubo)
-  run_sql.py     # roda arquivos .sql
-  diagnostics.py # tabelas-base do diagnóstico
-sql/             # queries de estudo comentadas (indicadores, temporais, conquista_carteira, ritmo)
-docs/            # GLOSSARIO.md
-examples/        # notebooks (diagnóstico, relatório, exemplo_db)
-data/            # base_case_sales_ops.xlsx
+  load.py          # leitura da base + receita líquida por conta×mês (premissas P1–P5)
+  cube.py          # monta o cubo analítico conta×mês (safras CD_/M_, base ativa, dias úteis…)
+  db.py            # db.q("SELECT …") -> DataFrame (DuckDB sobre o cubo)
+  run_sql.py       # roda arquivos .sql
+  diagnostics.py   # tabelas-base do diagnóstico
+  score.py         # score de conta: nota mensal + acumulado médio e recente (EWMA)
+  lista_semanal.py # lista de ação por vendedor a partir do score + estado da conta
+sql/               # queries de estudo comentadas (indicadores, temporais, conquista_carteira, ritmo)
+docs/              # GLOSSARIO.md
+examples/          # notebooks (diagnóstico, relatório, score, lista semanal, arquitetura, exemplo_db)
+data/              # base_case_sales_ops.xlsx
+outputs/           # gerado pelos scripts (não versionado)
 ```
 
 ## Como rodar
@@ -39,11 +46,34 @@ Requer **Python 3.12+**.
 python -m venv .venv
 .venv\Scripts\activate            # Windows  (no Linux/Mac: source .venv/bin/activate)
 pip install -r requirements.txt
+pip install -r requirements-dev.txt   # só para abrir/rodar os notebooks
 
-python src/cube.py                # gera outputs/tabelas/cube_conta_mes.csv (valida contra load.py)
+python src/cube.py           # gera outputs/tabelas/cube_conta_mes.csv (valida contra load.py)
+python src/score.py          # gera outputs/tabelas/score_mensal.csv e score_contas.csv
+python src/lista_semanal.py  # gera outputs/lista_semanal/<vendedor>.csv (+ sem_owner.csv)
 ```
 
 Depois, abra os notebooks em `examples/` (VS Code / Jupyter). O `db.q()` lê o cubo gerado acima.
+
+## Score e lista semanal
+
+- **Nota mensal** (0–100) por conta×mês, só com indicadores de valor: receita líquida (38%), TPV de
+  cartão (23%), % do TPV no cartão (23%) e liquidação D0/D1 (16%). Indicadores contínuos usam a régua
+  `v / (v + mediana)` (0,5 na mediana, robusta a outliers). Mês sem atividade = nota ~0, então churn
+  e early churn aparecem no score sem flag separada.
+- **Pix fora da nota, dentro da ação:** o Pix é taxa zero em 93% do volume (~3,5% da receita), então
+  não entra como valor; vira a `flag_cross_sell` (Pix recente > cartão recente).
+- **Acumulado:** `score_acum_medio` (média histórica) e `score_acum_recente` (EWMA, meia-vida 1 mês).
+  Classes: **D = nunca passou cartão**; A/B/C = tercis das contas com histórico de cartão.
+- **Lista:** cada conta recebe uma situação (Win-back, Atenção, Reativar cartão, Cross-sell Pix→Tap,
+  Ativar, Reprecificar, Oferecer D0, Proteger, Acompanhar), com motivo em frase, ação sugerida,
+  **valor em jogo** em receita líquida e **prioridade = valor × fator**. Uma lista por vendedor + "sem
+  owner" para a liderança distribuir.
+- **Risco ≠ score:** o win-back é marcado pela **queda do TPV cartão** (>60% vs a média dos 2 meses
+  anteriores; 97% dessas contas seguem abaixo da metade no mês seguinte). O score mede **valor**; no
+  backtest ele ordena bem a receita futura, mas não antecipa quedas.
+- **Holdout:** ~20% das contas acionáveis ficam como controle (sorteio fixo por hash do `conta_id`) e
+  não vão para o vendedor. Em D+30, acionadas × holdout mostram o efeito da ação.
 
 ## Premissas-chave
 
@@ -52,9 +82,11 @@ Depois, abra os notebooks em `examples/` (VS Code / Jupyter). O `db.q()` lê o c
 - **Base ativa** (carteira) = `(TPV cartão + Pix) > R$ 1`; **ativa no cartão** = `TPV cartão > 0`.
 - **Abril** inclui base legada (contas pré-abril marcadas em abr): as leituras de ativação começam em **maio**.
 - Dados externos (TAM, sazonalidade Q4) vêm de pesquisa pública e estão marcados como tal nos slides.
+- Sem custo de Ads, de vendedor nem chargeback na base: a análise **não estima** esses custos.
 
 ## Onde usei IA
 
-Desenvolvido com **Claude Code** como par de análise: construção do cubo e das queries, geração dos
-notebooks (storyline + gráficos), e validação cruzada (totais do cubo = `load.py`, SQL = pandas). As
-decisões de método, premissas e recortes foram revisadas e ajustadas manualmente a cada etapa.
+Desenvolvido com **Claude Code** como par de análise: construção do cubo, das queries, do score e da
+lista semanal; geração dos notebooks (storyline + gráficos); e validação cruzada (totais do cubo =
+`load.py`, SQL = pandas, backtest do score). As decisões de método, premissas e recortes foram
+revisadas e ajustadas manualmente a cada etapa.

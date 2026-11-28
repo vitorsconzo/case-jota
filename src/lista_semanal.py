@@ -5,24 +5,37 @@ cada conta recebe uma **situação de ação**, com motivo legível, ação suge
 e prioridade. A lista de cada vendedor é **agrupada por situação** (da mais urgente para a
 menos) e, dentro de cada grupo, ordenada por prioridade.
 
-Situações (uma por conta):
-- **Win-back (caindo)**            : ativa no cartão, mas o score recente caiu — ligar antes do churn.
+Situações (uma por conta, na ordem de precedência):
+- **Win-back (queda forte)**        : ativa no cartão, mas o TPV cartão caiu >60% vs a média dos 2 meses
+                                      anteriores. É sinal, não ruído: 97% seguem abaixo da metade no mês seguinte.
+- **Atenção (queda moderada)**      : TPV cartão caiu 30–60% (39% voltam sozinhas → fator menor).
 - **Reativar cartão (voltou pro Pix)**: já usou o Tap e voltou a só receber Pix — resgatar (conhece o produto).
-- **Reativar (parou de vez)**      : ativou cartão antes e está morta agora.
-- **Cross-sell Pix→Tap**           : recebe Pix e nunca passou cartão — oferecer a maquininha.
-- **Ativar (nunca vendeu)**        : afiliou e nunca vendeu no cartão — entender o bloqueio.
-- **Proteger (saudável)**          : ativa, classe A/B e estável — manter relacionamento.
-- **Acompanhar / Baixa prioridade**: resto.
+- **Reativar (parou de vez)**       : ativou cartão antes e está morta agora (cartão + Pix ~0).
+                                      VAZIA NESTA BASE: toda conta que ativou segue recebendo Pix, então quem
+                                      para o cartão cai em "Reativar cartão". Mantida para a base real.
+- **Cross-sell Pix→Tap**            : recebe Pix e nunca passou cartão — oferecer a maquininha.
+- **Ativar (nunca vendeu)**         : afiliou e nunca vendeu no cartão — entender o bloqueio.
+- **Reprecificar (abaixo da curva)**: ativa, sem queda, paga taxa ≥0,30pp abaixo da mediana do segmento (Op E).
+- **Oferecer D0**                   : ativa, sem queda, D1 e ≥60% do TPV no cartão (Op D0).
+- **Proteger (saudável)**           : ativa, classe A/B e estável — manter relacionamento.
+- **Acompanhar / Baixa prioridade** : resto.
 
-valor_em_jogo_rs:
-- contas que já faturam (win-back/reativar-de-vez/proteger/acompanhar) → receita líquida recente (média dos 2 últimos meses).
-- oportunidades (cross-sell/ativar/reativar-cartão) → mediana da receita dos ativos do **segmento** (ex-outlier, P11).
+valor_em_jogo_rs (receita líquida/mês):
+- win-back / atenção     → receita perdida = nível dos 2 meses anteriores − último mês.
+- reprecificar           → TPV cartão do último mês × metade do gap / 100 (mesma régua do slide 22b).
+- oferecer D0            → TPV cartão do último mês × uplift D0−D1 (pp) / 100 (mesma régua do slide 19b).
+- proteger / acompanhar  → receita líquida recente (média dos 2 últimos meses).
+- cross-sell / ativar / reativar-cartão → mediana da receita dos ativos do **segmento** (P11).
 prioridade = valor_em_jogo × fator (probabilidade de a ação da semana mudar o resultado).
+
+Holdout: ~20% das contas acionáveis ficam como **controle** (sorteio fixo por hash do conta_id, estável
+semana a semana). Não vão para o CSV do vendedor; ficam marcadas no consolidado para a leitura D+30.
 
 Rodar: `python src/lista_semanal.py` (precisa do cubo; rode `python src/cube.py` antes).
 Saídas: outputs/lista_semanal/<vendedor>.csv (+ sem_owner.csv) e outputs/tabelas/lista_semanal.csv (tudo).
 """
 from pathlib import Path
+import hashlib
 import re
 import sys
 
@@ -35,19 +48,27 @@ from score import nota_mensal, consolidar  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 OUT_LISTAS = ROOT / "outputs" / "lista_semanal"
 OUT_TAB = ROOT / "outputs" / "tabelas"
-POR_SITUACAO = 6    # top contas de CADA situação por vendedor (lista balanceada)
-GAP_WINBACK = 8     # queda (médio − recente) que marca "perdendo fôlego"
+POR_SITUACAO = 6      # top contas de CADA situação por vendedor (lista balanceada)
+QUEDA_FORTE = 0.60    # queda do TPV cartão vs média dos 2 meses anteriores
+QUEDA_MODERADA = 0.30
+GAP_REPRECO = 0.30    # pp abaixo da mediana do segmento (= GAP_MIN do slide 22b)
+MIX_D0 = 0.60         # % do TPV no cartão no período (= corte do slide 19b)
+HOLDOUT_PCT = 20
+HOLDOUT_SAL = "fala-tap-holdout-v1"   # trocar o sal = novo sorteio (só ao iniciar novo ciclo de medição)
 
-WIN, REAT_PIX, REAT, CROSS, ATIV, PROT, ACOMP, BAIXA = (
-    "Win-back (caindo)", "Reativar cartão (voltou pro Pix)", "Reativar (parou de vez)",
-    "Cross-sell Pix→Tap", "Ativar (nunca vendeu)", "Proteger (saudável)", "Acompanhar", "Baixa prioridade")
+WIN, QUEDA, REAT_PIX, REAT, CROSS, ATIV, REPRECO, D0, PROT, ACOMP, BAIXA = (
+    "Win-back (queda forte)", "Atenção (queda moderada)", "Reativar cartão (voltou pro Pix)",
+    "Reativar (parou de vez)", "Cross-sell Pix→Tap", "Ativar (nunca vendeu)",
+    "Reprecificar (abaixo da curva)", "Oferecer D0", "Proteger (saudável)", "Acompanhar", "Baixa prioridade")
 
-ORDEM = {WIN: 0, REAT_PIX: 1, REAT: 2, CROSS: 3, ATIV: 4, PROT: 5, ACOMP: 6, BAIXA: 7}
-FATOR = {WIN: 1.0, REAT_PIX: 0.6, REAT: 0.5, CROSS: 0.5, ATIV: 0.3, PROT: 0.15, ACOMP: 0.2, BAIXA: 0.1}
-ACAO = {WIN: "Ligar antes de virar churn", REAT_PIX: "Reativar o Tap (já conhece)",
-        REAT: "Reativar / resgatar", CROSS: "Oferecer o Tap (maquininha)",
-        ATIV: "Ativar / entender bloqueio", PROT: "Relacionamento / fidelizar",
-        ACOMP: "Acompanhar", BAIXA: "—"}
+ORDEM = {s: i for i, s in enumerate([WIN, QUEDA, REAT_PIX, REAT, CROSS, ATIV, REPRECO, D0, PROT, ACOMP, BAIXA])}
+FATOR = {WIN: 1.0, QUEDA: 0.4, REAT_PIX: 0.6, REAT: 0.5, CROSS: 0.5, ATIV: 0.3,
+         REPRECO: 0.65, D0: 0.65, PROT: 0.15, ACOMP: 0.2, BAIXA: 0.1}
+ACAO = {WIN: "Ligar esta semana: entender a queda", QUEDA: "Contato leve: checar se é sazonal",
+        REAT_PIX: "Reativar o Tap (já conhece)", REAT: "Reativar / resgatar",
+        CROSS: "Oferecer o Tap (maquininha)", ATIV: "Ativar / entender bloqueio",
+        REPRECO: "Propor reajuste de meio gap", D0: "Oferecer recebimento D0",
+        PROT: "Relacionamento / fidelizar", ACOMP: "Acompanhar", BAIXA: "—"}
 OPORTUNIDADE = {REAT_PIX, CROSS, ATIV}   # valor em jogo = potencial (mediana do segmento)
 
 
@@ -57,16 +78,30 @@ def _situacao(r) -> str:
     if r.base_ativa_fim == 0:
         return REAT if r.ativou == 1 else ATIV
     if r.ativo_fim == 1:
-        if r.score_acum_recente < r.score_acum_medio - GAP_WINBACK:
+        if r.queda >= QUEDA_FORTE:
             return WIN
+        if r.queda >= QUEDA_MODERADA:
+            return QUEDA
+        if r.gap_taxa >= GAP_REPRECO:
+            return REPRECO
+        if r.liq_fim == "D1" and r.mix_periodo >= MIX_D0:
+            return D0
         return PROT if r.classe_recente in ("A", "B") else ACOMP
     return BAIXA
 
 
 def _motivo(r) -> str:
+    txt = _motivo_base(r)
+    if r.flag_cross_sell and r.ativo_fim == 1:   # ativa, mas o Pix supera o cartão: espaço de cross-sell
+        txt += f" Recebe mais por Pix (R$ {r.pix_recente:,.0f}/mês) do que passa no Tap: oferecer o cartão."
+    return txt
+
+
+def _motivo_base(r) -> str:
     v = r.valor_em_jogo_rs
-    if r.situacao == WIN:
-        return f"Era boa (score {r.score_acum_medio:.0f}) e caiu para {r.score_acum_recente:.0f}; ~R$ {v:.0f}/mês em risco."
+    if r.situacao in (WIN, QUEDA):
+        return (f"TPV cartão caiu {r.queda:.0%} (R$ {r.t_ref:,.0f} → R$ {r.t_fim:,.0f}/mês); "
+                f"~R$ {v:.0f}/mês de receita perdida.")
     if r.situacao == REAT_PIX:
         return f"Usava o cartão e voltou a só receber Pix (R$ {r.pix_fim:.0f}/mês); reativar o Tap (~R$ {v:.0f}/mês)."
     if r.situacao == REAT:
@@ -75,9 +110,19 @@ def _motivo(r) -> str:
         return f"Recebe R$ {r.pix_fim:.0f} de Pix/mês e nunca passou cartão; potencial ~R$ {v:.0f}/mês no Tap."
     if r.situacao == ATIV:
         return f"Afiliou e nunca vendeu no cartão; potencial ~R$ {v:.0f}/mês (mediana do segmento)."
+    if r.situacao == REPRECO:
+        return (f"Paga {r.taxa_fim:.2f}%, {r.gap_taxa:.2f}pp abaixo da mediana do segmento; "
+                f"meio gap rende ~R$ {v:.0f}/mês.")
+    if r.situacao == D0:
+        return f"D1 com {r.mix_periodo:.0%} do TPV no cartão; migrar para D0 rende ~R$ {v:.0f}/mês."
     if r.situacao == PROT:
         return f"Conta saudável, classe {r.classe_recente}; ~R$ {v:.0f}/mês a preservar."
     return f"Ativa, score {r.score_acum_recente:.0f}; acompanhar."
+
+
+def _holdout(conta_id: str) -> bool:
+    h = int(hashlib.md5(f"{HOLDOUT_SAL}:{conta_id}".encode()).hexdigest(), 16)
+    return h % 100 < HOLDOUT_PCT
 
 
 def montar_lista() -> pd.DataFrame:
@@ -87,33 +132,53 @@ def montar_lista() -> pd.DataFrame:
 
     est = q("""
         WITH ult AS (
-            SELECT conta_id, CD_MES, ativo_mes, base_ativa, ativa_so_pix, pix_recebido, receita_liquida,
-                   ativou_alguma_vez,
-                   ROW_NUMBER() OVER (PARTITION BY conta_id ORDER BY CD_MES DESC) rn
-            FROM cubo)
+            SELECT *, ROW_NUMBER() OVER (PARTITION BY conta_id ORDER BY CD_MES DESC) rn FROM cubo)
         SELECT conta_id,
-               MAX(ativou_alguma_vez::INT)                    ativou,
-               MAX(CASE WHEN rn=1 THEN ativo_mes::INT END)    ativo_fim,
-               MAX(CASE WHEN rn=1 THEN base_ativa::INT END)   base_ativa_fim,
-               MAX(CASE WHEN rn=1 THEN ativa_so_pix::INT END) so_pix_fim,
-               MAX(CASE WHEN rn=1 THEN pix_recebido END)      pix_fim,
-               AVG(receita_liquida) FILTER (WHERE rn <= 2)    receita_recente
+               MAX(ativou_alguma_vez::INT)                         ativou,
+               MAX(CASE WHEN rn=1 THEN ativo_mes::INT END)         ativo_fim,
+               MAX(CASE WHEN rn=1 THEN base_ativa::INT END)        base_ativa_fim,
+               MAX(CASE WHEN rn=1 THEN ativa_so_pix::INT END)      so_pix_fim,
+               MAX(CASE WHEN rn=1 THEN pix_recebido END)           pix_fim,
+               MAX(CASE WHEN rn=1 THEN tpv_cartao END)             t_fim,
+               MAX(CASE WHEN rn=1 THEN receita_liquida END)        r_fim,
+               MAX(CASE WHEN rn=1 THEN taxa_vigente_pct END)       taxa_fim,
+               MAX(CASE WHEN rn=1 THEN liquidacao END)             liq_fim,
+               AVG(receita_liquida) FILTER (WHERE rn <= 2)         receita_recente,
+               -- nível de referência: média dos 2 meses anteriores com cartão, fora do M0 de ativação
+               AVG(tpv_cartao)      FILTER (WHERE rn IN (2,3) AND ativo_mes AND M_ATIVACAO >= 1) t_ref,
+               AVG(receita_liquida) FILTER (WHERE rn IN (2,3) AND ativo_mes AND M_ATIVACAO >= 1) r_ref,
+               SUM(tpv_cartao) / NULLIF(SUM(tpv_cartao + pix_recebido), 0) mix_periodo
         FROM ult GROUP BY conta_id""")
-    med_seg = q(f"""SELECT segmento, median(receita_liquida) med_seg
-                    FROM cubo WHERE CD_MES={mesf} AND tpv_cartao>0 GROUP BY 1""")
+    seg = q(f"""SELECT segmento, median(receita_liquida) med_seg, median(taxa_vigente_pct) taxa_med_seg
+                FROM cubo WHERE CD_MES={mesf} AND tpv_cartao>0 GROUP BY 1""")
+    mg = q("""SELECT liquidacao, 100.0*SUM(receita_bruta_cartao-custo_cartao)/SUM(tpv_cartao) m
+              FROM cubo WHERE tpv_cartao>0 GROUP BY 1""").set_index("liquidacao")["m"]
+    uplift_pp = float(mg["D0"] - mg["D1"])
 
-    df = acc.merge(est, on="conta_id").merge(med_seg, on="segmento", how="left")
+    df = acc.merge(est, on="conta_id").merge(seg, on="segmento", how="left")
+    df["queda"] = (1 - df["t_fim"] / df["t_ref"]).where(df["t_ref"] > 0).fillna(0.0)
+    df["gap_taxa"] = (df["taxa_med_seg"] - df["taxa_fim"]).fillna(0.0)
+    df["mix_periodo"] = df["mix_periodo"].fillna(0.0)
     df["situacao"] = df.apply(_situacao, axis=1)
 
-    oport = df["situacao"].isin(OPORTUNIDADE)
-    df["valor_em_jogo_rs"] = df["receita_recente"].clip(lower=0).round(0)
-    df.loc[oport, "valor_em_jogo_rs"] = df.loc[oport, "med_seg"].fillna(0).round(0)
+    s = df["situacao"]
+    df["valor_em_jogo_rs"] = df["receita_recente"].clip(lower=0)
+    caiu = s.isin([WIN, QUEDA])
+    df.loc[caiu, "valor_em_jogo_rs"] = (df.loc[caiu, "r_ref"] - df.loc[caiu, "r_fim"]).clip(lower=0)
+    df.loc[s == REPRECO, "valor_em_jogo_rs"] = df["t_fim"] * (df["gap_taxa"] / 2) / 100
+    df.loc[s == D0, "valor_em_jogo_rs"] = df["t_fim"] * uplift_pp / 100
+    oport = s.isin(OPORTUNIDADE)
+    df.loc[oport, "valor_em_jogo_rs"] = df.loc[oport, "med_seg"].fillna(0)
+    df["valor_em_jogo_rs"] = df["valor_em_jogo_rs"].round(0)
 
-    df["acao_sugerida"] = df["situacao"].map(ACAO)
-    df["prioridade"] = (df["valor_em_jogo_rs"] * df["situacao"].map(FATOR)).round(0)
+    df["acao_sugerida"] = s.map(ACAO)
+    df["prioridade"] = (df["valor_em_jogo_rs"] * s.map(FATOR)).round(0)
     df["pix_fim"] = df["pix_fim"].fillna(0)
     df["motivo"] = df.apply(_motivo, axis=1)
-    df["ordem"] = df["situacao"].map(ORDEM)
+    df["grupo"] = df["conta_id"].map(lambda c: "holdout" if _holdout(c) else "acionar")
+    df.loc[s == BAIXA, "grupo"] = "fora"
+    df["ordem"] = s.map(ORDEM)
+    df.attrs["uplift_pp"] = uplift_pp
     # agrupado por situação (urgência) e, dentro, por prioridade
     return df.sort_values(["ordem", "prioridade"], ascending=[True, False]).reset_index(drop=True)
 
@@ -124,7 +189,7 @@ def _slug(nome: str) -> str:
 
 COLS = ["conta_id", "segmento", "canal", "situacao", "motivo", "acao_sugerida",
         "valor_em_jogo_rs", "prioridade", "score_acum_medio", "score_acum_recente",
-        "classe_recente", "vendedor"]
+        "classe_recente", "flag_cross_sell", "pix_recente", "vendedor", "grupo"]
 
 
 def main():
@@ -133,21 +198,25 @@ def main():
     OUT_TAB.mkdir(parents=True, exist_ok=True)
     df[COLS].to_csv(OUT_TAB / "lista_semanal.csv", index=False, encoding="utf-8-sig")
 
-    # uma lista por vendedor: top POR_SITUACAO contas de CADA situação (lista balanceada),
-    # agrupada por urgência. + a dos "sem owner" (liderança distribui).
-    acionaveis = df[df["situacao"] != BAIXA]
+    # uma lista por vendedor: só o grupo "acionar" (holdout fica de fora), top POR_SITUACAO
+    # contas de CADA situação (lista balanceada), agrupada por urgência. + a dos "sem owner".
+    acionaveis = df[df["grupo"] == "acionar"]
     for vend, g in acionaveis.groupby("vendedor"):
         nome = "sem_owner" if vend == "sem owner" else _slug(vend)
         lista = (g.groupby("situacao", sort=False).head(POR_SITUACAO)
                  .sort_values(["ordem", "prioridade"], ascending=[True, False]))
         lista[COLS].to_csv(OUT_LISTAS / f"{nome}.csv", index=False, encoding="utf-8-sig")
 
-    print("=== contas por situação (valor em jogo somado) ===")
-    resumo = df.groupby("situacao").agg(contas=("conta_id", "size"),
-                                        valor_total=("valor_em_jogo_rs", "sum")).round(0)
+    print(f"uplift D0−D1: {df.attrs['uplift_pp']:.3f} pp do TPV cartão")
+    print("=== contas por situação (valor em jogo somado, R$/mês) ===")
+    resumo = df.pivot_table(index="situacao", columns="grupo", values="valor_em_jogo_rs",
+                            aggfunc=["size", "sum"], fill_value=0)
+    resumo.columns = [f"{'contas' if a == 'size' else 'valor'}_{b}" for a, b in resumo.columns]
     resumo["ordem"] = [ORDEM[s] for s in resumo.index]
-    print(resumo.sort_values("ordem").drop(columns="ordem").to_string())
-    print(f"\narquivos: {OUT_LISTAS}\\<vendedor>.csv  +  {OUT_TAB / 'lista_semanal.csv'}")
+    print(resumo.sort_values("ordem").drop(columns="ordem").round(0).to_string())
+    print(f"\nholdout: {(df.grupo == 'holdout').sum()} de {(df.grupo != 'fora').sum()} contas acionáveis "
+          f"({(df.grupo == 'holdout').mean() / (df.grupo != 'fora').mean():.1%})")
+    print(f"arquivos: {OUT_LISTAS}\\<vendedor>.csv  +  {OUT_TAB / 'lista_semanal.csv'}")
     print("\n=== exemplo: lista do Vendedor A (top de cada situação) ===")
     va = (acionaveis[acionaveis["vendedor"] == "Vendedor A"]
           .groupby("situacao", sort=False).head(3)

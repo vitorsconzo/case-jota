@@ -12,3 +12,6 @@ __pycache__/
 
 # artefatos gerados (reproduzíveis: rode `python src/cube.py`)
 outputs/
+
+# grafo de conhecimento local (graphify)
+graphify-out/
