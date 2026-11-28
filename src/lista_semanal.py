@@ -15,7 +15,9 @@ Situações (uma por conta, na ordem de precedência):
                                       para o cartão cai em "Reativar cartão". Mantida para a base real.
 - **Cross-sell Pix→Tap**            : recebe Pix e nunca passou cartão — oferecer a maquininha.
 - **Ativar (nunca vendeu)**         : afiliou e nunca vendeu no cartão — entender o bloqueio.
-- **Reprecificar (abaixo da curva)**: ativa, sem queda, paga taxa ≥0,30pp abaixo da mediana do segmento (Op E).
+- **Reprecificar (abaixo da curva)**: ativa, sem queda, paga taxa ≥0,30pp abaixo da mediana do segmento (Op E)
+                                      e NÃO negociou taxa nos últimos 6 meses (quem ganhou desconto citando concorrente
+                                      não é reajustado: recusa leva o TPV a ~37% do nível; o motivo avisa "não reajustar").
 - **Oferecer D0**                   : ativa, sem queda, D1 e ≥60% do TPV no cartão (Op D0).
 - **Proteger (saudável)**           : ativa, classe A/B e estável — manter relacionamento.
 - **Acompanhar / Baixa prioridade** : resto.
@@ -25,8 +27,12 @@ valor_em_jogo_rs (receita líquida/mês):
 - reprecificar           → TPV cartão do último mês × metade do gap / 100 (mesma régua do slide 22b).
 - oferecer D0            → TPV cartão do último mês × uplift D0−D1 (pp) / 100 (mesma régua do slide 19b).
 - proteger / acompanhar  → receita líquida recente (média dos 2 últimos meses).
-- cross-sell / ativar / reativar-cartão → mediana da receita dos ativos do **segmento** (P11).
+- cross-sell / reativar-cartão → pelo **tamanho do Pix**: Pix × (cartão/Pix típico de quem usa os dois no segmento)
+                           × margem do segmento, limitado ao p90 da receita do segmento.
+- ativar                 → mediana da receita dos ativos do **segmento** (P11).
 prioridade = valor_em_jogo × fator (probabilidade de a ação da semana mudar o resultado).
+Win-back/Atenção trazem o **contexto** da queda: variação da conta típica do segmento (sazonal?), última negociação
+(desconto recusado/aprovado e concorrente citado) e maquininha anterior.
 
 Holdout: ~20% das contas acionáveis ficam como **controle** (sorteio fixo por hash do conta_id, estável
 semana a semana). Não vão para o CSV do vendedor; ficam marcadas no consolidado para a leitura D+30.
@@ -34,6 +40,7 @@ semana a semana). Não vão para o CSV do vendedor; ficam marcadas no consolidad
 Rodar: `python src/lista_semanal.py` (precisa do cubo; rode `python src/cube.py` antes).
 Saídas: outputs/lista_semanal/<vendedor>.csv (+ sem_owner.csv) e outputs/tabelas/lista_semanal.csv (tudo).
 """
+from functools import lru_cache
 from pathlib import Path
 import hashlib
 import re
@@ -55,6 +62,11 @@ GAP_REPRECO = 0.30    # pp abaixo da mediana do segmento (= GAP_MIN do slide 22b
 MIX_D0 = 0.60         # % do TPV no cartão no período (= corte do slide 19b)
 HOLDOUT_PCT = 20
 HOLDOUT_SAL = "fala-tap-holdout-v1"   # trocar o sal = novo sorteio (só ao iniciar novo ciclo de medição)
+JANELA_NEG = 6        # meses: quem negociou taxa nesse período NÃO entra em Reprecificar (recusa → TPV cai a 37%)
+VAR_SAZONAL = -0.15   # se a conta típica do segmento caiu mais que isso, a queda pode ser sazonal
+BASE_XLSX = ROOT / "data" / "base_case_sales_ops.xlsx"
+MESES_PT = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+SEM_MAQ = {"Nenhuma", "Não informado"}
 
 WIN, QUEDA, REAT_PIX, REAT, CROSS, ATIV, REPRECO, D0, PROT, ACOMP, BAIXA = (
     "Win-back (queda forte)", "Atenção (queda moderada)", "Reativar cartão (voltou pro Pix)",
@@ -82,7 +94,7 @@ def _situacao(r) -> str:
             return WIN
         if r.queda >= QUEDA_MODERADA:
             return QUEDA
-        if r.gap_taxa >= GAP_REPRECO:
+        if r.gap_taxa >= GAP_REPRECO and not r.negociou_recente:
             return REPRECO
         if r.liq_fim == "D1" and r.mix_periodo >= MIX_D0:
             return D0
@@ -99,8 +111,48 @@ def _pct(v: float, casas: int = 2) -> str:
     return f"{v:.{casas}f}".replace(".", ",")
 
 
+def nome_mes(m) -> str:
+    m = int(m)
+    return f"{MESES_PT[m % 100 - 1]}/{str(m // 100)[2:]}"
+
+
+def _mes_menos(m: int, k: int) -> int:
+    a, mm = divmod(int(m), 100)
+    idx = a * 12 + mm - 1 - k
+    return (idx // 12) * 100 + idx % 12 + 1
+
+
+@lru_cache(maxsize=1)
+def _negociacoes() -> pd.DataFrame:
+    n = pd.read_excel(BASE_XLSX, sheet_name="negociacoes")
+    n["mes"] = n["mes_pedido"].astype(str).str[:7].str.replace("-", "").astype(int)
+    return n
+
+
+def _contexto_queda(r) -> str:
+    """O porquê provável da queda, com o que a base sabe: sazonal? negociação? maquininha de antes?"""
+    partes = []
+    if pd.notna(r.var_seg):
+        if r.var_seg > VAR_SAZONAL:
+            partes.append(f"no segmento, a conta típica variou {r.var_seg:+.0%} → não parece sazonal")
+        else:
+            partes.append(f"o segmento também caiu ({r.var_seg:+.0%}) → pode ser sazonal")
+    if r.neg_decisao == "recusada":
+        partes.append(f"teve desconto recusado em {nome_mes(r.neg_mes)} (citou {r.neg_concorrente})")
+    elif r.neg_decisao == "aprovada":
+        partes.append(f"ganhou desconto em {nome_mes(r.neg_mes)} (citou {r.neg_concorrente})")
+    if isinstance(r.maq_anterior, str) and r.maq_anterior not in SEM_MAQ:
+        partes.append(f"usava {r.maq_anterior} antes")
+    return (" Contexto: " + "; ".join(partes) + ".") if partes else ""
+
+
 def _motivo(r) -> str:
     txt = _motivo_base(r)
+    if r.situacao in (WIN, QUEDA):
+        txt += _contexto_queda(r)
+    if r.gap_taxa >= GAP_REPRECO and r.negociou_recente and r.ativo_fim == 1:
+        txt += (f" Taxa {_pct(r.gap_taxa)}pp abaixo da curva, mas negociou em {nome_mes(r.neg_mes)} "
+                f"(citou {r.neg_concorrente}): não reajustar agora.")
     if r.flag_cross_sell and r.ativo_fim == 1:   # ativa, mas o Pix supera o cartão: espaço de cross-sell
         txt += f" Recebe mais por Pix ({_rs(r.pix_recente)}/mês) do que passa no Tap: oferecer o cartão."
     return txt
@@ -116,7 +168,8 @@ def _motivo_base(r) -> str:
     if r.situacao == REAT:
         return f"Parou de transacionar no cartão; vinha de ~{_rs(v)}/mês."
     if r.situacao == CROSS:
-        return f"Recebe {_rs(r.pix_fim)} de Pix/mês e nunca passou cartão; potencial ~{_rs(v)}/mês no Tap."
+        return (f"Recebe {_rs(r.pix_fim)} de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, "
+                f"~{_rs(v)}/mês (estimado pelo tamanho do Pix).")
     if r.situacao == ATIV:
         return f"Afiliou e nunca vendeu no cartão; potencial ~{_rs(v)}/mês (mediana do segmento)."
     if r.situacao == REPRECO:
@@ -152,6 +205,7 @@ def montar_lista() -> pd.DataFrame:
                MAX(CASE WHEN rn=1 THEN receita_liquida END)        r_fim,
                MAX(CASE WHEN rn=1 THEN taxa_vigente_pct END)       taxa_fim,
                MAX(CASE WHEN rn=1 THEN liquidacao END)             liq_fim,
+               ANY_VALUE(maquininha_anterior)                      maq_anterior,
                AVG(receita_liquida) FILTER (WHERE rn <= 2)         receita_recente,
                -- nível de referência: média dos 2 meses anteriores com cartão, fora do M0 de ativação
                AVG(tpv_cartao)      FILTER (WHERE rn IN (2,3) AND ativo_mes AND M_ATIVACAO >= 1) t_ref,
@@ -163,9 +217,25 @@ def montar_lista() -> pd.DataFrame:
     mg = q("""SELECT liquidacao, 100.0*SUM(receita_bruta_cartao-custo_cartao)/SUM(tpv_cartao) m
               FROM cubo WHERE tpv_cartao>0 GROUP BY 1""").set_index("liquidacao")["m"]
     uplift_pp = float(mg["D0"] - mg["D1"])
+    # potencial do cross-sell pelo TAMANHO do Pix: Pix × (cartão/Pix típico de quem usa os dois) × margem do segmento
+    pot = q(f"""SELECT segmento,
+                    median(tpv_cartao / pix_recebido) FILTER (WHERE tpv_cartao > 0 AND pix_recebido > 0) razao_cp,
+                    SUM(receita_liquida) FILTER (WHERE tpv_cartao > 0) / SUM(tpv_cartao) FILTER (WHERE tpv_cartao > 0) margem,
+                    quantile_cont(receita_liquida, 0.9) FILTER (WHERE tpv_cartao > 0) teto
+                FROM cubo WHERE CD_MES={mesf} GROUP BY 1""")
 
-    df = acc.merge(est, on="conta_id").merge(seg, on="segmento", how="left")
+    # última negociação até o mês da lista (quem negociou há pouco não é reprecificado)
+    neg = _negociacoes()
+    neg = (neg[neg["mes"] <= mesf].sort_values("mes").groupby("conta_id").tail(1)
+           [["conta_id", "mes", "decisao", "concorrente"]]
+           .rename(columns={"mes": "neg_mes", "decisao": "neg_decisao", "concorrente": "neg_concorrente"}))
+
+    df = (acc.merge(est, on="conta_id").merge(seg, on="segmento", how="left")
+             .merge(pot, on="segmento", how="left").merge(neg, on="conta_id", how="left"))
+    df["negociou_recente"] = df["neg_mes"].notna() & (df["neg_mes"] > _mes_menos(mesf, JANELA_NEG))
     df["queda"] = (1 - df["t_fim"] / df["t_ref"]).where(df["t_ref"] > 0).fillna(0.0)
+    var = (df["t_fim"] / df["t_ref"] - 1).where(df["t_ref"] > 0)
+    df["var_seg"] = df["segmento"].map(var.groupby(df["segmento"]).median())   # a conta típica do segmento
     df["gap_taxa"] = (df["taxa_med_seg"] - df["taxa_fim"]).fillna(0.0)
     df["mix_periodo"] = df["mix_periodo"].fillna(0.0)
     df["situacao"] = df.apply(_situacao, axis=1)
@@ -178,9 +248,16 @@ def montar_lista() -> pd.DataFrame:
     df.loc[s == D0, "valor_em_jogo_rs"] = df["t_fim"] * uplift_pp / 100
     oport = s.isin(OPORTUNIDADE)
     df.loc[oport, "valor_em_jogo_rs"] = df.loc[oport, "med_seg"].fillna(0)
+    # quem já recebe Pix: potencial proporcional ao tamanho (não a mediana do segmento para todos)
+    pelo_pix = s.isin([CROSS, REAT_PIX]) & df["razao_cp"].notna()
+    est_pix = (df["pix_fim"].fillna(0) * df["razao_cp"] * df["margem"]).clip(upper=df["teto"])
+    df.loc[pelo_pix, "valor_em_jogo_rs"] = est_pix[pelo_pix]
     df["valor_em_jogo_rs"] = df["valor_em_jogo_rs"].round(0)
 
     df["acao_sugerida"] = s.map(ACAO)
+    # ativa e saudável, mas o Pix supera o cartão: a ação certa é o cross-sell, não só relacionamento
+    cs_ativo = df["flag_cross_sell"] & (df["ativo_fim"] == 1) & s.isin([PROT, ACOMP])
+    df.loc[cs_ativo, "acao_sugerida"] = "Oferecer o Tap para o Pix que ele recebe"
     df["prioridade"] = (df["valor_em_jogo_rs"] * s.map(FATOR)).round(0)
     df["pix_fim"] = df["pix_fim"].fillna(0)
     df["motivo"] = df.apply(_motivo, axis=1)

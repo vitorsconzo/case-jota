@@ -6,31 +6,37 @@ A cada dado novo, o agente fecha o ciclo:
 
 1. **Perceber:** lê a base até o mês corrente (score + situação de cada conta, via `lista_semanal`) e
    detecta o que **mudou** desde o ciclo anterior (contas que entraram em queda forte, voltaram pro Pix...).
-2. **Medir (D+30):** pega as ações do ciclo anterior e compara a receita das contas **acionadas** com a do
-   **holdout** (controle sorteado, mesma situação). A diferença é o efeito da ação.
-3. **Aprender:** com amostra suficiente e efeito estatisticamente claro (|z| ≥ 2), recalibra o **fator** de
-   cada situação (a "chance de a ação mudar o resultado" que pondera a prioridade). Sem evidência, mantém o
-   fator de partida e registra o porquê.
-4. **Decidir:** prioridade = valor em jogo × fator aprendido; respeita a **capacidade** de cada vendedor e
-   não repete a mesma conta na mesma situação no ciclo seguinte (cooldown).
-5. **Agir:** escreve a mensagem de cada vendedor (formato WhatsApp) e o resumo da liderança na caixa de
-   saída — alertas urgentes no topo. O holdout entra na seleção, mas **não** é enviado.
-6. **Lembrar:** grava memória (ações, medições, fatores) e um **diário** em linguagem natural do que viu,
-   mediu e decidiu.
+2. **Medir (D+30):** compara a receita das contas **acionadas** no ciclo anterior com a do **controle** sorteado
+   (mesma situação, mesmo canal). A diferença é o efeito da ação.
+3. **Aprender:** com amostra suficiente e efeito claro (|z| ≥ 2), recalibra o **fator** de cada situação (a
+   "chance de a ação do vendedor mudar o resultado"). Sem evidência, mantém o fator de partida e registra o porquê.
+4. **Decidir — quem fala com quem:**
+   - **Vendedor (topo):** até `CAPACIDADE` contas por carteira, onde o contato humano muda o resultado
+     (prioridade = valor em jogo × fator; lista balanceada; sem repetir a conta no ciclo seguinte).
+   - **Agente direto (cauda):** o resto das contas acionáveis em situações que uma mensagem resolve (cross-sell,
+     ativação, reativar cartão, oferecer D0) — o agente fala com o **comerciante** pelo WhatsApp do Jota.
+   - **Controle:** ~20% sorteado não recebe nada (nem do vendedor, nem do agente), para medir o efeito.
+5. **Agir — o que sai (pasta `outputs/agente/caixa_saida/<mes>/`):**
+   - `<vendedor>_diario.md`  : **resumo diário** da carteira por situação (% e ▲▼ desde o último) + até 3 novidades;
+   - `<vendedor>_semana.md`  : **lista da semana** por cliente (só o topo, com motivo e ação);
+   - `<vendedor>_carteira.csv`: a carteira inteira ordenada por prioridade (planilha anexa à mensagem da semana);
+   - `agente_direto.csv` + `agente_direto.md`: as mensagens que o agente manda direto aos comerciantes;
+   - `lideranca.md`: o que mudou, alertas (win-back grande, parceiro que não ativa, conta grande sem dono), o que
+     foi feito e se funcionou — em linguagem de negócio.
+6. **Lembrar:** memória (ações, medições, fatores, último resumo) e um **diário** técnico do que viu, mediu e decidiu.
 
-Custo zero: roda em Python puro sobre o cubo (sem API paga). A camada de **redação** (`redigir_*`) é
-determinística; é o ponto onde um LLM (local e gratuito, ou o do Jota em produção) entra para escrever
-a mensagem e conversar com o vendedor — sem mudar a lógica de decisão, que fica auditável.
+Custo zero: Python puro sobre o cubo (sem API paga). A camada de **redação** (`redigir_*`) é determinística; é o
+ponto onde um LLM (local e gratuito, ou o do Jota em produção) entra para escrever e conversar — sem mudar a lógica
+de decisão, que fica auditável.
 
 Rodar (precisa do cubo: `python src/cube.py`):
     python src/agente.py              # modo evento: roda só se chegou mês novo (o que o agendador chama)
     python src/agente.py --replay     # demonstração: zera a memória e roda o ciclo mês a mês (jun→set/26)
     python src/agente.py --mes 202608 # um ciclo num mês específico
-Saídas em outputs/agente/: caixa_saida/<mes>/<vendedor>.md, lideranca.md, memoria.json, diario.md, acoes.csv
 
-Limite honesto da demonstração: no replay as contas **não** foram de fato acionadas, então a medição
-acionadas × holdout funciona como **teste A/A** (efeito esperado ≈ 0). Isso valida o sorteio; o efeito real
-só aparece com ação de verdade.
+Limites honestos: (i) a base do case é **mensal**, então no replay o "diário" sai uma vez por ciclo — em produção
+roda a cada TPV diário; (ii) no replay ninguém foi de fato acionado, então acionadas × controle é um **teste A/A**
+(efeito esperado ≈ 0, valida o sorteio). O efeito real só aparece com ação de verdade.
 """
 from pathlib import Path
 import argparse
@@ -51,16 +57,26 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs" / "agente"
 MEM = OUT / "memoria.json"
 
-CAPACIDADE = 20          # contatos por vendedor por ciclo (inclui o controle sorteado)
+CAPACIDADE = 20          # contas por vendedor por semana (inclui o controle sorteado)
 COOLDOWN = 1             # ciclos sem repetir a mesma conta na mesma situação
 N_MIN_ACIONAR = 30       # amostra mínima (acumulada) para recalibrar um fator
 N_MIN_HOLDOUT = 10
 Z_MIN = 2.0              # efeito precisa ser ≥ 2 erros-padrão
 URGENTE_RS = 150         # win-back com receita perdida ≥ R$ 150/mês vira alerta da liderança
+CONTA_GRANDE_RS = 760    # receita recente ≥ p90 das contas ativas → "conta grande"
+PARCEIRO_MIN_CONTAS = 20 # alerta de parceiro: ≥ 20 afiliados nos 3 meses anteriores...
+PARCEIRO_MAX_ATIV = 0.40 # ...e ativação abaixo de 40%
+NOVIDADES_DIA = 3
+
 SITUACOES_ACAO = [L.WIN, L.QUEDA, L.REAT_PIX, L.REAT, L.CROSS, L.ATIV, L.REPRECO, L.D0, L.PROT]
+CAUDA = {L.CROSS, L.ATIV, L.REAT_PIX, L.D0}                 # uma mensagem do agente resolve
+NOVIDADE = {L.WIN: "ligar hoje", L.QUEDA: "checar esta semana", L.REAT_PIX: "voltou a só receber Pix"}
 MARCA = {L.WIN: "🔴", L.QUEDA: "🟠", L.REAT_PIX: "🔁", L.REAT: "🔁", L.CROSS: "💳", L.ATIV: "🚀",
-         L.REPRECO: "🏷️", L.D0: "⚡", L.PROT: "🛡️", L.ACOMP: "👀"}
-MESES_PT = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+         L.REPRECO: "🏷️", L.D0: "⚡", L.PROT: "🛡️", L.ACOMP: "👀", L.BAIXA: "·"}
+CURTO = {L.WIN: "Win-back", L.QUEDA: "Atenção", L.REAT_PIX: "Reativar cartão", L.REAT: "Reativar",
+         L.CROSS: "Cross-sell", L.ATIV: "Ativar", L.REPRECO: "Reprecificar", L.D0: "D0",
+         L.PROT: "Proteger", L.ACOMP: "Acompanhar", L.BAIXA: "Baixa"}
+nome_mes = L.nome_mes
 
 
 # ------------------------------------------------------------------ utilidades
@@ -68,13 +84,17 @@ def rs(v: float) -> str:
     return f"R$ {v:,.0f}".replace(",", ".")
 
 
-def nome_mes(m: int) -> str:
-    return f"{MESES_PT[m % 100 - 1]}/{str(m // 100)[2:]}"
+def contas(n: int) -> str:
+    return f"{n} conta" if n == 1 else f"{n} contas"
 
 
 def mes_seguinte(m: int) -> int:
     a, mm = divmod(m, 100)
     return (a + 1) * 100 + 1 if mm == 12 else m + 1
+
+
+def slug(vend: str) -> str:
+    return "sem_owner" if vend == "sem owner" else L._slug(vend)
 
 
 def meses_da_base() -> list[int]:
@@ -84,13 +104,15 @@ def meses_da_base() -> list[int]:
 
 # ------------------------------------------------------------------ memória
 def memoria_nova() -> dict:
-    return {"ultimo_mes": None, "fatores": dict(L.FATOR), "ultima_situacao": {},
+    return {"ultimo_mes": None, "fatores": dict(L.FATOR), "ultima_situacao": {}, "ultimo_resumo": {},
             "acoes": [], "medicoes": [], "aprendizado": [], "ciclos": []}
 
 
 def carregar() -> dict:
     if MEM.exists():
-        return json.loads(MEM.read_text(encoding="utf-8"))
+        mem = json.loads(MEM.read_text(encoding="utf-8"))
+        mem.setdefault("ultimo_resumo", {})
+        return mem
     return memoria_nova()
 
 
@@ -103,33 +125,46 @@ def salvar(mem: dict) -> None:
 def perceber(mes: int, mem: dict) -> tuple[pd.DataFrame, dict]:
     recortar(mes)
     df = L.montar_lista()
-    antes = mem.get("ultima_situacao", {})
-    df["situacao_antes"] = df["conta_id"].map(antes)
-    mudou = df["situacao_antes"].notna() & (df["situacao"] != df["situacao_antes"])
+    df["situacao_antes"] = df["conta_id"].map(mem.get("ultima_situacao", {}))
+    df["novidade"] = df["situacao_antes"].notna() & (df["situacao"] != df["situacao_antes"]) \
+        & df["situacao"].isin(NOVIDADE)
     sinais = {
         "contas": len(df),
-        "por_situacao": df["situacao"].value_counts().to_dict(),
-        "novos_winback": int((mudou & (df["situacao"] == L.WIN)).sum()),
-        "novos_volta_pix": int((mudou & (df["situacao"] == L.REAT_PIX)).sum()),
+        "novos_winback": int((df["novidade"] & (df["situacao"] == L.WIN)).sum()),
+        "novos_volta_pix": int((df["novidade"] & (df["situacao"] == L.REAT_PIX)).sum()),
         "receita_em_risco": float(df.loc[df["situacao"].isin([L.WIN, L.QUEDA]), "valor_em_jogo_rs"].sum()),
+        "parceiros": alerta_parceiros(mes),
     }
     return df, sinais
 
 
+def alerta_parceiros(mes: int) -> list[dict]:
+    """Parceiros que trazem cadastro e não ativação: safras dos 3 meses anteriores (já tiveram tempo de ativar)."""
+    ini, fim = L._mes_menos(mes, 3), L._mes_menos(mes, 1)
+    p = q(f"""WITH c AS (SELECT conta_id, ANY_VALUE(invite_code) ic, ANY_VALUE(canal) canal,
+                                MIN(CD_SAFRA_AFILIACAO) saf, MAX(ativou_alguma_vez::INT) ativ
+                         FROM cubo GROUP BY 1)
+              SELECT ic, COUNT(*) n, AVG(ativ) ativ FROM c
+              WHERE canal = 'Parceiro' AND saf BETWEEN {ini} AND {fim} GROUP BY 1""")
+    p = p[(p["n"] >= PARCEIRO_MIN_CONTAS) & (p["ativ"] < PARCEIRO_MAX_ATIV)].sort_values("n", ascending=False)
+    return [{"parceiro": r.ic, "afiliados": int(r.n), "ativacao": float(r.ativ)} for r in p.itertuples()]
+
+
 # ------------------------------------------------------------------ 2. medir (D+30)
 def medir(mes: int, mem: dict) -> list[dict]:
-    """Efeito das ações do ciclo anterior: Δ receita (mês atual − mês da ação), acionadas × holdout."""
+    """Efeito das ações do ciclo anterior: Δ receita (mês atual − mês da ação), acionadas × controle."""
     alvo = [a for a in mem["acoes"] if mes_seguinte(a["mes"]) == mes]
     if not alvo:
         return []
     acoes = pd.DataFrame(alvo)
+    acoes["canal"] = acoes.get("canal", "vendedor")
     depois = q(f"SELECT conta_id, receita_liquida r_depois FROM cubo WHERE CD_MES = {mes}")
     acoes = acoes.merge(depois, on="conta_id", how="left").fillna({"r_depois": 0.0})
     acoes["delta"] = acoes["r_depois"] - acoes["r_antes"]
     res = []
-    for sit, g in acoes.groupby("situacao"):
+    for (canal, sit), g in acoes.groupby(["canal", "situacao"]):
         a, h = g[g["grupo"] == "acionar"]["delta"], g[g["grupo"] == "holdout"]["delta"]
-        res.append({"mes_acao": int(g["mes"].iloc[0]), "mes_medido": mes, "situacao": sit,
+        res.append({"mes_acao": int(g["mes"].iloc[0]), "mes_medido": mes, "canal": canal, "situacao": sit,
                     "n_a": int(len(a)), "soma_a": float(a.sum()), "soma2_a": float((a ** 2).sum()),
                     "n_h": int(len(h)), "soma_h": float(h.sum()), "soma2_h": float((h ** 2).sum()),
                     "valor_a": float(g.loc[g["grupo"] == "acionar", "valor"].sum())})
@@ -137,7 +172,7 @@ def medir(mes: int, mem: dict) -> list[dict]:
 
 
 def _efeito(n_a, s_a, s2_a, n_h, s_h, s2_h):
-    """Diferença de médias (acionadas − holdout) e erro-padrão (Welch)."""
+    """Diferença de médias (acionadas − controle) e erro-padrão (Welch)."""
     if n_a < 2 or n_h < 2:
         return None, None
     m_a, m_h = s_a / n_a, s_h / n_h
@@ -146,152 +181,259 @@ def _efeito(n_a, s_a, s2_a, n_h, s_h, s2_h):
     return m_a - m_h, math.sqrt(v_a / n_a + v_h / n_h)
 
 
+def _acumulado(mem: dict) -> pd.DataFrame:
+    """Medições somadas por canal × situação (todas os ciclos), com efeito, erro e leitura."""
+    if not mem["medicoes"]:
+        return pd.DataFrame()
+    med = pd.DataFrame(mem["medicoes"])
+    med["canal"] = med.get("canal", "vendedor")
+    cols = ["n_a", "soma_a", "soma2_a", "n_h", "soma_h", "soma2_h", "valor_a"]
+    tot = med.groupby(["canal", "situacao"])[cols].sum().reset_index()
+    ef = [_efeito(r.n_a, r.soma_a, r.soma2_a, r.n_h, r.soma_h, r.soma2_h) for r in tot.itertuples()]
+    tot["efeito"] = [e for e, _ in ef]
+    tot["erro"] = [s for _, s in ef]
+    return tot
+
+
 # ------------------------------------------------------------------ 3. aprender
 def aprender(mem: dict, mes: int) -> list[dict]:
-    """Junta todas as medições por situação e recalibra o fator só com evidência."""
-    if not mem["medicoes"]:
+    """Recalibra o fator de prioridade do VENDEDOR por situação — só com evidência."""
+    tot = _acumulado(mem)
+    if tot.empty:
         return []
-    med = pd.DataFrame(mem["medicoes"])
     decisoes = []
-    for sit, g in med.groupby("situacao"):
-        tot = g[["n_a", "soma_a", "soma2_a", "n_h", "soma_h", "soma2_h", "valor_a"]].sum()
-        ef, se = _efeito(tot.n_a, tot.soma_a, tot.soma2_a, tot.n_h, tot.soma_h, tot.soma2_h)
-        fator = mem["fatores"].get(sit, L.FATOR.get(sit, 0.1))
-        d = {"mes": mes, "situacao": sit, "n_a": int(tot.n_a), "n_h": int(tot.n_h), "fator_antes": fator,
-             "efeito": None if ef is None else round(ef, 1), "erro": None if se is None else round(se, 1)}
-        if tot.n_a < N_MIN_ACIONAR or tot.n_h < N_MIN_HOLDOUT or ef is None:
-            d.update(fator_novo=fator, decisao="amostra insuficiente — mantém o fator de partida")
-        elif se == 0 or abs(ef / se) < Z_MIN:
-            d.update(fator_novo=fator, decisao="sem efeito detectável (|z| < 2) — mantém o fator")
+    for r in tot[tot["canal"] == "vendedor"].itertuples():
+        fator = mem["fatores"].get(r.situacao, L.FATOR.get(r.situacao, 0.1))
+        d = {"mes": mes, "situacao": r.situacao, "n_a": int(r.n_a), "n_h": int(r.n_h), "fator_antes": fator,
+             "efeito": None if r.efeito is None else round(r.efeito, 1),
+             "erro": None if r.erro is None else round(r.erro, 1)}
+        if r.n_a < N_MIN_ACIONAR or r.n_h < N_MIN_HOLDOUT or r.efeito is None:
+            d.update(fator_novo=fator, decisao="amostra insuficiente")
+        elif r.erro == 0 or abs(r.efeito / r.erro) < Z_MIN:
+            d.update(fator_novo=fator, decisao="sem efeito detectável")
         else:
-            captura = ef / (tot.valor_a / tot.n_a) if tot.valor_a > 0 else 0.0
+            captura = r.efeito / (r.valor_a / r.n_a) if r.valor_a > 0 else 0.0
             novo = round(0.5 * fator + 0.5 * min(max(captura, 0.05), 1.0), 2)
-            mem["fatores"][sit] = novo
-            d.update(fator_novo=novo, decisao=f"efeito real (z = {ef / se:.1f}) — recalibra pela captura observada")
+            mem["fatores"][r.situacao] = novo
+            d.update(fator_novo=novo, decisao=f"efeito real (z = {r.efeito / r.erro:.1f})")
         decisoes.append(d)
     return decisoes
 
 
 # ------------------------------------------------------------------ 4. decidir
 def decidir(df: pd.DataFrame, mem: dict, mes: int) -> pd.DataFrame:
-    fat = mem["fatores"]
+    """Marca cada conta com o canal: 'vendedor' (topo), 'agente' (cauda) ou '' (sem ação neste ciclo)."""
     df = df.copy()
-    df["prioridade"] = (df["valor_em_jogo_rs"] * df["situacao"].map(fat).fillna(0.1)).round(0)
-    elegiveis = df[df["situacao"].isin(SITUACOES_ACAO) & (df["grupo"] != "fora")]
-    # cooldown: não repetir a mesma conta na mesma situação logo em seguida
-    recentes = {(a["conta_id"], a["situacao"]) for a in mem["acoes"] if a["mes"] >= mes_menos(mes, COOLDOWN)}
-    elegiveis = elegiveis[[(c, s) not in recentes for c, s in zip(elegiveis["conta_id"], elegiveis["situacao"])]]
-    escolhidas = []
-    for _, g in elegiveis.groupby("vendedor"):
-        g = (g.sort_values("prioridade", ascending=False)
-              .groupby("situacao", sort=False).head(L.POR_SITUACAO)       # lista balanceada
-              .sort_values("prioridade", ascending=False).head(CAPACIDADE))
-        escolhidas.append(g)
-    sel = pd.concat(escolhidas) if escolhidas else elegiveis.head(0)
-    return sel.sort_values(["vendedor", "ordem", "prioridade"], ascending=[True, True, False])
+    df["prioridade"] = (df["valor_em_jogo_rs"] * df["situacao"].map(mem["fatores"]).fillna(0.1)).round(0)
+    recentes = {(a["conta_id"], a["situacao"]) for a in mem["acoes"] if a["mes"] >= L._mes_menos(mes, COOLDOWN)}
+    fora_cooldown = pd.Series([(c, s) not in recentes for c, s in zip(df["conta_id"], df["situacao"])],
+                              index=df.index)
+    pode = df["situacao"].isin(SITUACOES_ACAO) & (df["grupo"] != "fora") & fora_cooldown
+    df["canal_acao"] = ""
+    for _, g in df[pode].groupby("vendedor"):
+        topo = (g.sort_values("prioridade", ascending=False)
+                  .groupby("situacao", sort=False).head(L.POR_SITUACAO)       # lista balanceada
+                  .sort_values("prioridade", ascending=False).head(CAPACIDADE))
+        df.loc[topo.index, "canal_acao"] = "vendedor"
+    cauda = pode & (df["canal_acao"] == "") & df["situacao"].isin(CAUDA)
+    df.loc[cauda, "canal_acao"] = "agente"
+    return df
 
 
-def mes_menos(m: int, k: int) -> int:
-    for _ in range(k):
-        a, mm = divmod(m, 100)
-        m = (a - 1) * 100 + 12 if mm == 1 else m - 1
-    return m
+# ------------------------------------------------------------------ 5. agir (redação)
+def redigir_diario(vend: str, g: pd.DataFrame, antes: dict, mes: int) -> str:
+    """Resumo diário da carteira: % por situação, ▲▼ desde o último resumo, até 3 novidades (sem controle)."""
+    n = len(g)
+    cont = g["situacao"].value_counts()
+    risco = float(g.loc[g["situacao"].isin([L.WIN, L.QUEDA]), "valor_em_jogo_rs"].sum())
+    ordem = sorted(cont.index, key=lambda s: L.ORDEM[s])
+    itens = []
+    for s in ordem:
+        delta = int(cont[s] - antes.get("sit", {}).get(s, cont[s])) if antes else 0
+        seta = f" ▲{delta}" if delta > 0 else (f" ▼{-delta}" if delta < 0 else "")
+        itens.append(f"{MARCA[s]} {CURTO[s]} {cont[s]} ({cont[s] / n:.0%}){seta}")
+    linhas = [f"*Bom dia, {vend}* · sua carteira hoje: {n} clientes _(base até {nome_mes(mes)})_"]
+    linhas += [" · ".join(itens[i:i + 3]) for i in range(0, len(itens), 3)]
+    d_risco = risco - antes.get("risco", risco) if antes else 0
+    var = f" ({'▲' if d_risco > 0 else '▼'} {rs(abs(d_risco))} desde o último resumo)" if round(d_risco) else ""
+    linhas.append(f"Receita em risco: *{rs(risco)}/mês*{var}")
+    nov = g[g["novidade"] & (g["grupo"] != "holdout")].sort_values("valor_em_jogo_rs", ascending=False)
+    if len(nov):
+        linhas += ["", "*Novidade:*"]
+        for r in nov.head(NOVIDADES_DIA).itertuples():
+            linhas.append(f"• {r.conta_id} ({r.segmento}) entrou em {CURTO[r.situacao]} "
+                          f"(~{rs(r.valor_em_jogo_rs)}/mês) → {NOVIDADE[r.situacao]}")
+        if len(nov) > NOVIDADES_DIA:
+            linhas.append(f"• e mais {len(nov) - NOVIDADES_DIA} na planilha da semana.")
+    n_ag = int(((g["canal_acao"] == "agente") & (g["grupo"] == "acionar")).sum())
+    if n_ag:
+        linhas += ["", f"_Estou falando direto com {n_ag} clientes seus (cross-sell/ativação) — te aviso quem responder._"]
+    return "\n".join(linhas) + "\n"
 
 
-# ------------------------------------------------------------------ 5. agir (redação + caixa de saída)
-def redigir_vendedor(vendedor: str, g: pd.DataFrame, mes: int) -> str:
-    """Mensagem da segunda-feira para o vendedor (formato WhatsApp). Ponto de troca por um LLM."""
-    linhas = [f"*Fala Tap · sua lista da semana — {vendedor}*",
-              f"_base até {nome_mes(mes)} · {len(g)} contas · {rs(g['valor_em_jogo_rs'].sum())}/mês em jogo_", ""]
+def redigir_semana(vend: str, g: pd.DataFrame, n_carteira: int, n_agente: int, mes: int) -> str:
+    """Lista da semana (segunda): só o topo da carteira, por cliente, com motivo e ação."""
+    linhas = [f"*Fala Tap · sua lista da semana — {vend}*",
+              f"_base até {nome_mes(mes)} · {contas(len(g))} para você · {rs(g['valor_em_jogo_rs'].sum())}/mês em jogo_", ""]
     for sit, gs in g.groupby("situacao", sort=False):
         linhas.append(f"{MARCA.get(sit, '•')} *{sit}* ({len(gs)})")
         for i, r in enumerate(gs.itertuples(), 1):
             linhas.append(f"{i}. {r.conta_id} · {r.segmento} — {r.motivo}")
             linhas.append(f"   → {r.acao_sugerida}")
         linhas.append("")
-    linhas += ["Responda cada conta com ✅ resolvido · ⏳ em andamento · ❌ sem retorno.",
+    linhas += [f"📎 Sua carteira completa ({n_carteira} clientes, por prioridade) está na planilha anexa.",
+               f"🤖 Outros {n_agente} clientes (cross-sell, ativação) eu contato direto no WhatsApp — você recebe quem responder.",
+               "", "Responda cada conta com ✅ resolvido · ⏳ em andamento · ❌ sem retorno.",
                "Em 30 dias eu comparo estas contas com um grupo de controle e conto o que funcionou."]
     return "\n".join(linhas) + "\n"
 
 
-def redigir_lideranca(mes: int, sinais: dict, sel: pd.DataFrame, df: pd.DataFrame,
-                      medicoes: list[dict], decisoes: list[dict], mem: dict) -> str:
-    env = sel[sel["grupo"] == "acionar"]
-    ctl = sel[sel["grupo"] == "holdout"]
-    urg = env[(env["situacao"] == L.WIN) & (env["valor_em_jogo_rs"] >= URGENTE_RS)]
-    linhas = [f"*Fala Tap · resumo do agente — {nome_mes(mes)}*", ""]
-    linhas.append("*1. O que mudou*")
-    linhas.append(f"- {sinais['novos_winback']} contas **entraram** em queda forte no cartão e "
-                  f"{sinais['novos_volta_pix']} voltaram a só receber Pix desde o último ciclo.")
-    linhas.append(f"- Receita em risco (quedas forte e moderada): **{rs(sinais['receita_em_risco'])}/mês**.")
-    linhas.append("")
-    linhas.append(f"*2. Alertas urgentes* ({len(urg)} win-back com ≥ {rs(URGENTE_RS)}/mês perdidos)")
-    for r in urg.head(8).itertuples():
-        linhas.append(f"- {r.conta_id} · {r.segmento} · {r.vendedor}: {r.motivo}")
-    if urg.empty:
-        linhas.append("- nenhum neste ciclo.")
-    linhas.append("")
-    linhas.append(f"*3. O que foi para a rua* — {len(env)} contatos enviados "
-                  f"({rs(env['valor_em_jogo_rs'].sum())}/mês em jogo) · {len(ctl)} no controle (não enviados)")
-    por_sit = env.groupby("situacao", sort=False).agg(contas=("conta_id", "size"), valor=("valor_em_jogo_rs", "sum"))
-    for sit, r in por_sit.iterrows():
-        linhas.append(f"- {sit}: {int(r.contas)} contas · {rs(r.valor)}/mês")
-    so = df[(df["vendedor"] == "sem owner") & (df["grupo"] == "acionar") & df["situacao"].isin(SITUACOES_ACAO)]
-    linhas.append(f"- **Sem owner:** {len(so)} contas acionáveis ({rs(so['valor_em_jogo_rs'].sum())}/mês) "
-                  "aguardando distribuição — lista em `sem_owner.md`.")
-    linhas.append("")
-    linhas.append("*4. Funcionou? (D+30 do ciclo anterior: acionadas × controle)*")
-    if not medicoes:
-        linhas.append("- primeiro ciclo: nada a medir ainda.")
-    for m in medicoes:
-        ef, se = _efeito(m["n_a"], m["soma_a"], m["soma2_a"], m["n_h"], m["soma_h"], m["soma2_h"])
-        txt = "amostra pequena" if ef is None else f"Δ receita acionadas − controle = {rs(ef)} ± {rs(2 * se)}"
-        linhas.append(f"- {m['situacao']} (n = {m['n_a']} × {m['n_h']}): {txt}")
-    linhas.append("")
-    linhas.append(f"*5. O que o agente aprendeu* (recalibra com ≥ {N_MIN_ACIONAR} acionadas × "
-                  f"{N_MIN_HOLDOUT} de controle acumuladas e |z| ≥ {Z_MIN:.0f})")
-    if not decisoes:
-        linhas.append("- fatores de partida (sem medição ainda).")
-    for d in decisoes:
-        linhas.append(f"- {d['situacao']}: fator {d['fator_antes']} → {d['fator_novo']} ({d['decisao']}).")
-    return "\n".join(linhas) + "\n"
+def redigir_comerciante(r) -> str:
+    """Mensagem do agente direto ao comerciante (cauda). Ponto de troca por um LLM conversacional."""
+    if r.situacao == L.CROSS:
+        return (f"Oi! Vi que você recebeu {rs(r.pix_fim)} em Pix pelo Jota este mês. Sabia que dá para aceitar "
+                "cartão no mesmo celular, sem maquininha? Quer que eu ative o Fala Tap para você agora?")
+    if r.situacao == L.REAT_PIX:
+        return ("Oi! Notei que este mês você recebeu só Pix, sem vendas no cartão pelo Tap. Aconteceu alguma coisa? "
+                "Se quiser, te ajudo a voltar a aceitar cartão em 1 minuto.")
+    if r.situacao == L.ATIV:
+        return ("Oi! Sua conta Fala Tap está pronta, mas ainda não teve a primeira venda no cartão. "
+                "Posso te mostrar como fazer a primeira agora? Leva 2 minutos.")
+    if r.situacao == L.D0:
+        return ("Oi! Você vende bastante no cartão. Quer receber no mesmo dia (D0) em vez de no dia seguinte? "
+                "Posso ativar para você.")
+    return ""
 
 
-def agir(mes: int, sel: pd.DataFrame, texto_lideranca: str) -> Path:
+def redigir_lideranca(mes: int, sinais: dict, df: pd.DataFrame, medicoes: list[dict],
+                      decisoes: list[dict], mem: dict) -> str:
+    env = df[(df["canal_acao"] == "vendedor") & (df["grupo"] == "acionar")]
+    ag = df[(df["canal_acao"] == "agente") & (df["grupo"] == "acionar")]
+    ctl = df[(df["canal_acao"] != "") & (df["grupo"] == "holdout")]
+    urg = (df[(df["situacao"] == L.WIN) & (df["valor_em_jogo_rs"] >= URGENTE_RS) & (df["grupo"] == "acionar")]
+           .sort_values("valor_em_jogo_rs", ascending=False))
+    grandes = (df[(df["vendedor"] == "sem owner") & (df["receita_recente"] >= CONTA_GRANDE_RS)]
+               .sort_values("receita_recente", ascending=False))
+    L_ = [f"*Fala Tap · resumo do agente — {nome_mes(mes)}*", ""]
+
+    L_.append("*1. O que mudou*")
+    L_.append(f"- {contas(sinais['novos_winback'])} entraram em queda forte no cartão e "
+              f"{sinais['novos_volta_pix']} voltaram a só receber Pix desde o último ciclo.")
+    L_.append(f"- Receita em risco (quedas forte e moderada): *{rs(sinais['receita_em_risco'])}/mês*.")
+    L_.append("")
+
+    L_.append("*2. Alertas*")
+    L_.append(f"🔴 *Win-back grande* — {contas(len(urg))} perderam ≥ {rs(URGENTE_RS)}/mês "
+              f"({rs(urg['valor_em_jogo_rs'].sum())}/mês no total). Maiores:")
+    for r in urg.head(5).itertuples():
+        L_.append(f"  • {r.conta_id} · {r.segmento} · {r.vendedor}: −{r.queda:.0%} no cartão, ~{rs(r.valor_em_jogo_rs)}/mês")
+    for p in sinais["parceiros"]:
+        L_.append(f"🤝 *Parceiro que não ativa* — {p['parceiro']}: {p['afiliados']} afiliados nos últimos 3 meses, "
+                  f"só {p['ativacao']:.0%} ativaram. Rever a remuneração (pagar por ativação, não por cadastro).")
+    if len(grandes):
+        L_.append(f"👤 *Conta grande sem dono* — {contas(len(grandes))} sem vendedor com receita ≥ {rs(CONTA_GRANDE_RS)}/mês "
+                  f"({rs(grandes['receita_recente'].sum())}/mês). Distribuir: "
+                  + ", ".join(f"{r.conta_id} ({rs(r.receita_recente)})" for r in grandes.head(5).itertuples()) + ".")
+    L_.append("")
+
+    L_.append("*3. O que foi feito*")
+    L_.append(f"- *Vendedores:* {contas(len(env))} na lista da semana ({rs(env['valor_em_jogo_rs'].sum())}/mês em jogo): "
+              + ", ".join(f"{CURTO[s]} {n}" for s, n in env["situacao"].value_counts().items()) + ".")
+    L_.append(f"- *Agente direto (WhatsApp):* {contas(len(ag))} contatadas ({rs(ag['valor_em_jogo_rs'].sum())}/mês "
+              "em potencial): " + ", ".join(f"{CURTO[s]} {n}" for s, n in ag["situacao"].value_counts().items()) + ".")
+    so = env[env["vendedor"] == "sem owner"]
+    L_.append(f"- *Sem owner:* {contas(len(so))} prioritárias em `sem_owner_semana.md` aguardando um dono.")
+    L_.append(f"- *Controle:* {contas(len(ctl))} sorteadas ficaram sem contato, para medir o efeito.")
+    L_.append("")
+
+    L_.append("*4. Funcionou?*")
+    tot = _acumulado(mem)
+    if tot.empty:
+        L_.append("- Primeiro ciclo: a primeira leitura sai daqui a 30 dias.")
+    else:
+        prontos = tot[(tot["n_a"] >= N_MIN_ACIONAR) & (tot["n_h"] >= N_MIN_HOLDOUT) & tot["efeito"].notna()]
+        for r in prontos.itertuples():
+            claro = r.erro and abs(r.efeito / r.erro) >= Z_MIN
+            quem = "vendedor" if r.canal == "vendedor" else "agente direto"
+            L_.append(f"- {CURTO[r.situacao]} ({quem}): as acionadas renderam {rs(abs(r.efeito))}/mês "
+                      f"{'a mais' if r.efeito >= 0 else 'a menos'} por conta que o controle — "
+                      + ("diferença *real*." if claro else "ainda *dentro do ruído*."))
+        faltam = len(tot) - len(prontos)
+        if faltam:
+            L_.append(f"- Em {faltam} frentes ainda não há amostra para concluir (precisa de ≥ {N_MIN_ACIONAR} "
+                      f"acionadas e {N_MIN_HOLDOUT} de controle acumuladas).")
+    mud = [d for d in decisoes if d["fator_novo"] != d["fator_antes"]]
+    L_.append("- Prioridades: " + ("ajustadas em " + ", ".join(f"{CURTO[d['situacao']]} ({d['fator_antes']}→{d['fator_novo']})"
+                                                            for d in mud) if mud else "mantidas (sem evidência para mudar).")
+              )
+    return "\n".join(L_) + "\n"
+
+
+def agir(mes: int, df: pd.DataFrame, texto_lideranca: str, mem: dict) -> Path:
     pasta = OUT / "caixa_saida" / str(mes)
     pasta.mkdir(parents=True, exist_ok=True)
-    for f in pasta.glob("*.md"):
+    for f in list(pasta.glob("*.md")) + list(pasta.glob("*.csv")):
         f.unlink()
-    env = sel[sel["grupo"] == "acionar"]
-    for vend, g in env.groupby("vendedor"):
-        nome = "sem_owner" if vend == "sem owner" else L._slug(vend)
-        (pasta / f"{nome}.md").write_text(redigir_vendedor(vend, g, mes), encoding="utf-8")
+    resumo = {}
+    for vend, g in df.groupby("vendedor"):
+        s = slug(vend)
+        antes = mem.get("ultimo_resumo", {}).get(vend, {})
+        (pasta / f"{s}_diario.md").write_text(redigir_diario(vend, g, antes, mes), encoding="utf-8")
+        topo = g[(g["canal_acao"] == "vendedor") & (g["grupo"] == "acionar")] \
+            .sort_values(["ordem", "prioridade"], ascending=[True, False])
+        n_ag = int(((g["canal_acao"] == "agente") & (g["grupo"] == "acionar")).sum())
+        (pasta / f"{s}_semana.md").write_text(redigir_semana(vend, topo, len(g), n_ag, mes), encoding="utf-8")
+        cart = g.sort_values(["ordem", "prioridade"], ascending=[True, False]).copy()
+        ctl = cart["grupo"] == "holdout"             # controle: o vendedor não vê motivo nem ação
+        cart.loc[ctl, ["motivo", "acao_sugerida"]] = ["—", "sem ação nesta rodada"]
+        cart["quem_age"] = cart["canal_acao"].map({"vendedor": "você", "agente": "agente (WhatsApp)"}).fillna("")
+        cart.loc[ctl, "quem_age"] = ""
+        cart[["conta_id", "segmento", "situacao", "motivo", "acao_sugerida", "quem_age", "valor_em_jogo_rs",
+              "classe_recente"]].to_csv(pasta / f"{s}_carteira.csv", index=False, encoding="utf-8-sig")
+        resumo[vend] = {"sit": {k: int(v) for k, v in g["situacao"].value_counts().items()},
+                        "risco": float(g.loc[g["situacao"].isin([L.WIN, L.QUEDA]), "valor_em_jogo_rs"].sum())}
+    ag = df[(df["canal_acao"] == "agente") & (df["grupo"] == "acionar")].copy()
+    ag["mensagem"] = [redigir_comerciante(r) for r in ag.itertuples()]
+    ag[["conta_id", "vendedor", "segmento", "situacao", "valor_em_jogo_rs", "mensagem"]] \
+        .to_csv(pasta / "agente_direto.csv", index=False, encoding="utf-8-sig")
+    exemplos = ["*Agente direto — o que o comerciante recebe no WhatsApp*", ""]
+    for sit, g in ag.groupby("situacao", sort=False):
+        exemplos += [f"{MARCA[sit]} *{sit}* — {contas(len(g))}", f"> {g['mensagem'].iloc[0]}", ""]
+    (pasta / "agente_direto.md").write_text("\n".join(exemplos), encoding="utf-8")
     (pasta / "lideranca.md").write_text(texto_lideranca, encoding="utf-8")
+    mem["ultimo_resumo"] = resumo
     return pasta
 
 
 # ------------------------------------------------------------------ 6. lembrar + ciclo
-def registrar_acoes(mem: dict, sel: pd.DataFrame, mes: int) -> None:
-    for r in sel.itertuples():
+def registrar_acoes(mem: dict, df: pd.DataFrame, mes: int) -> None:
+    for r in df[df["canal_acao"] != ""].itertuples():
         mem["acoes"].append({"mes": mes, "conta_id": r.conta_id, "situacao": r.situacao, "grupo": r.grupo,
-                             "vendedor": r.vendedor, "valor": float(r.valor_em_jogo_rs),
+                             "canal": r.canal_acao, "vendedor": r.vendedor, "valor": float(r.valor_em_jogo_rs),
                              "r_antes": float(r.r_fim) if pd.notna(r.r_fim) else 0.0})
 
 
-def escrever_diario(mes: int, sinais: dict, sel: pd.DataFrame, medicoes: list[dict], decisoes: list[dict]) -> str:
-    env = sel[sel["grupo"] == "acionar"]
+def escrever_diario(mes: int, sinais: dict, df: pd.DataFrame, medicoes: list[dict], decisoes: list[dict]) -> str:
+    vend = df[(df["canal_acao"] == "vendedor") & (df["grupo"] == "acionar")]
+    ag = df[(df["canal_acao"] == "agente") & (df["grupo"] == "acionar")]
     partes = [f"## Ciclo {nome_mes(mes)}",
               f"**Vi:** {sinais['contas']} contas; {sinais['novos_winback']} novas quedas fortes, "
-              f"{sinais['novos_volta_pix']} voltas ao Pix; {rs(sinais['receita_em_risco'])}/mês em risco."]
+              f"{sinais['novos_volta_pix']} voltas ao Pix; {rs(sinais['receita_em_risco'])}/mês em risco; "
+              f"{len(sinais['parceiros'])} parceiro(s) abaixo de {PARCEIRO_MAX_ATIV:.0%} de ativação."]
     if medicoes:
-        n_a, n_h = sum(m["n_a"] for m in medicoes), sum(m["n_h"] for m in medicoes)
-        partes.append(f"**Medi:** {n_a} contas acionadas × {n_h} de controle do ciclo anterior.")
-    mud = [d for d in decisoes if d["fator_novo"] != d["fator_antes"]]
+        det = "; ".join(
+            f"{m['canal']}/{CURTO[m['situacao']]} n={m['n_a']}×{m['n_h']}"
+            + ("" if (e := _efeito(m['n_a'], m['soma_a'], m['soma2_a'], m['n_h'], m['soma_h'], m['soma2_h']))[0] is None
+               else f" Δ={e[0]:+.0f}±{2 * e[1]:.0f}")
+            for m in medicoes)
+        partes.append(f"**Medi (D+30 do ciclo anterior, Δ receita acionadas − controle, ±2 erros-padrão):** {det}.")
     if decisoes:
-        partes.append("**Aprendi:** " + (", ".join(f"{d['situacao']} {d['fator_antes']}→{d['fator_novo']}" for d in mud)
-                                         if mud else "nenhum fator mudou — sem efeito detectável ainda (mantive os de partida)."))
-    partes.append(f"**Fiz:** {len(env)} contatos para {env['vendedor'].nunique()} carteiras "
-                  f"({rs(env['valor_em_jogo_rs'].sum())}/mês em jogo); {int((sel['grupo'] == 'holdout').sum())} no controle.")
+        partes.append("**Aprendi:** " + "; ".join(
+            f"{CURTO[d['situacao']]} {d['fator_antes']}→{d['fator_novo']} ({d['decisao']}, n={d['n_a']}×{d['n_h']})"
+            for d in decisoes) + ".")
+    partes.append(f"**Fiz:** {len(vend)} contas para {vend['vendedor'].nunique()} carteiras "
+                  f"({rs(vend['valor_em_jogo_rs'].sum())}/mês) + {len(ag)} contatos diretos do agente; "
+                  f"{int(((df['canal_acao'] != '') & (df['grupo'] == 'holdout')).sum())} no controle.")
     return "\n\n".join(partes) + "\n"
 
 
@@ -301,16 +443,17 @@ def ciclo(mes: int, mem: dict) -> dict:
     mem["medicoes"].extend(medicoes)
     decisoes = aprender(mem, mes)
     mem["aprendizado"].extend(decisoes)
-    sel = decidir(df, mem, mes)
-    texto = redigir_lideranca(mes, sinais, sel, df, medicoes, decisoes, mem)
-    pasta = agir(mes, sel, texto)
-    registrar_acoes(mem, sel, mes)
+    df = decidir(df, mem, mes)
+    texto = redigir_lideranca(mes, sinais, df, medicoes, decisoes, mem)
+    pasta = agir(mes, df, texto, mem)
+    registrar_acoes(mem, df, mes)
     mem["ultima_situacao"] = dict(zip(df["conta_id"], df["situacao"]))
     mem["ultimo_mes"] = mes
-    diario = escrever_diario(mes, sinais, sel, medicoes, decisoes)
-    mem["ciclos"].append({"mes": mes, "enviados": int((sel["grupo"] == "acionar").sum()),
-                          "controle": int((sel["grupo"] == "holdout").sum()),
-                          "valor_enviado": float(sel.loc[sel["grupo"] == "acionar", "valor_em_jogo_rs"].sum()),
+    diario = escrever_diario(mes, sinais, df, medicoes, decisoes)
+    mem["ciclos"].append({"mes": mes,
+                          "vendedor": int(((df["canal_acao"] == "vendedor") & (df["grupo"] == "acionar")).sum()),
+                          "agente": int(((df["canal_acao"] == "agente") & (df["grupo"] == "acionar")).sum()),
+                          "controle": int(((df["canal_acao"] != "") & (df["grupo"] == "holdout")).sum()),
                           "novos_winback": sinais["novos_winback"]})
     with open(OUT / "diario.md", "a", encoding="utf-8") as f:
         f.write(diario + "\n")
@@ -347,7 +490,6 @@ def main():
             (OUT / "diario.md").write_text("# Diário do agente\n\n", encoding="utf-8")
         ciclo(novo, mem)
     recortar()
-    print("fatores atuais:", {k: v for k, v in carregar()["fatores"].items() if k in SITUACOES_ACAO})
 
 
 if __name__ == "__main__":

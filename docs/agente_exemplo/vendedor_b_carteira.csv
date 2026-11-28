@@ -1,0 +1,627 @@
+﻿conta_id,segmento,situacao,motivo,acao_sugerida,quem_age,valor_em_jogo_rs,classe_recente
+C-1481,Serviços automotivos,Win-back (queda forte),"TPV cartão caiu 89% (R$ 226.274 → R$ 25.207/mês); ~R$ 1.629/mês de receita perdida. Contexto: no segmento, a conta típica variou -4% → não parece sazonal; usava InfinitePay antes.",Ligar esta semana: entender a queda,você,1629.0,A
+C-0557,Material de construção,Win-back (queda forte),"TPV cartão caiu 96% (R$ 93.262 → R$ 3.760/mês); ~R$ 886/mês de receita perdida. Contexto: no segmento, a conta típica variou -7% → não parece sazonal; usava Stone/Ton antes.",Ligar esta semana: entender a queda,você,886.0,B
+C-1742,Mercearia e minimercado,Win-back (queda forte),"TPV cartão caiu 96% (R$ 50.233 → R$ 2.045/mês); ~R$ 675/mês de receita perdida. Contexto: no segmento, a conta típica variou -4% → não parece sazonal; usava Mercado Pago antes.",Ligar esta semana: entender a queda,você,675.0,B
+C-0979,Mercearia e minimercado,Win-back (queda forte),"TPV cartão caiu 90% (R$ 39.293 → R$ 4.003/mês); ~R$ 420/mês de receita perdida. Contexto: no segmento, a conta típica variou -4% → não parece sazonal; usava Cielo antes.",Ligar esta semana: entender a queda,você,420.0,B
+C-1479,Serviços automotivos,Win-back (queda forte),"TPV cartão caiu 94% (R$ 33.988 → R$ 1.906/mês); ~R$ 337/mês de receita perdida. Contexto: no segmento, a conta típica variou -4% → não parece sazonal.",Ligar esta semana: entender a queda,,337.0,C
+C-0890,Material de construção,Win-back (queda forte),"TPV cartão caiu 97% (R$ 22.735 → R$ 680/mês); ~R$ 333/mês de receita perdida. Contexto: no segmento, a conta típica variou -7% → não parece sazonal; usava SumUp antes.",Ligar esta semana: entender a queda,você,333.0,B
+C-0534,Alimentação fora do lar,Win-back (queda forte),"TPV cartão caiu 95% (R$ 18.110 → R$ 932/mês); ~R$ 258/mês de receita perdida. Contexto: no segmento, a conta típica variou +2% → não parece sazonal; usava SumUp antes.",Ligar esta semana: entender a queda,você,258.0,B
+C-0518,Varejo de vestuário,Win-back (queda forte),"TPV cartão caiu 94% (R$ 20.491 → R$ 1.240/mês); ~R$ 229/mês de receita perdida. Contexto: no segmento, a conta típica variou +16% → não parece sazonal; usava PagBank antes. Recebe mais por Pix (R$ 1.574/mês) do que passa no Tap: oferecer o cartão.",Ligar esta semana: entender a queda,,229.0,B
+C-1294,Serviços automotivos,Win-back (queda forte),"TPV cartão caiu 67% (R$ 31.054 → R$ 10.134/mês); ~R$ 178/mês de receita perdida. Contexto: no segmento, a conta típica variou -4% → não parece sazonal; teve desconto recusado em jun/26 (citou InfinitePay); usava PagBank antes. Taxa 0,54pp abaixo da curva, mas negociou em jun/26 (citou InfinitePay): não reajustar agora. Recebe mais por Pix (R$ 69.018/mês) do que passa no Tap: oferecer o cartão.",Ligar esta semana: entender a queda,,178.0,B
+C-0519,Transporte (táxi e app),Win-back (queda forte),"TPV cartão caiu 87% (R$ 13.709 → R$ 1.716/mês); ~R$ 174/mês de receita perdida. Contexto: no segmento, a conta típica variou +1% → não parece sazonal; teve desconto recusado em jul/26 (citou Mercado Pago); usava Cielo antes. Recebe mais por Pix (R$ 19.799/mês) do que passa no Tap: oferecer o cartão.",Ligar esta semana: entender a queda,,174.0,C
+C-1760,Educação e cursos,Win-back (queda forte),"TPV cartão caiu 94% (R$ 9.298 → R$ 530/mês); ~R$ 121/mês de receita perdida. Contexto: no segmento, a conta típica variou +5% → não parece sazonal; usava Stone/Ton antes.",Ligar esta semana: entender a queda,,121.0,C
+C-0962,Beleza e estética,Win-back (queda forte),"TPV cartão caiu 94% (R$ 5.508 → R$ 346/mês); ~R$ 70/mês de receita perdida. Contexto: no segmento, a conta típica variou +12% → não parece sazonal.",Ligar esta semana: entender a queda,,70.0,C
+C-1081,Transporte (táxi e app),Win-back (queda forte),"TPV cartão caiu 96% (R$ 3.810 → R$ 157/mês); ~R$ 50/mês de receita perdida. Contexto: no segmento, a conta típica variou +1% → não parece sazonal; usava PagBank antes.",Ligar esta semana: entender a queda,,50.0,C
+C-0059,Beleza e estética,Win-back (queda forte),"TPV cartão caiu 87% (R$ 3.868 → R$ 500/mês); ~R$ 48/mês de receita perdida. Contexto: no segmento, a conta típica variou +12% → não parece sazonal.",Ligar esta semana: entender a queda,,48.0,C
+C-1576,Transporte (táxi e app),Win-back (queda forte),—,sem ação nesta rodada,,34.0,C
+C-0821,Transporte (táxi e app),Win-back (queda forte),"TPV cartão caiu 95% (R$ 2.496 → R$ 113/mês); ~R$ 33/mês de receita perdida. Contexto: no segmento, a conta típica variou +1% → não parece sazonal; usava PagBank antes.",Ligar esta semana: entender a queda,,33.0,C
+C-1506,Transporte (táxi e app),Win-back (queda forte),—,sem ação nesta rodada,,28.0,C
+C-1929,Transporte (táxi e app),Win-back (queda forte),"TPV cartão caiu 96% (R$ 2.138 → R$ 90/mês); ~R$ 26/mês de receita perdida. Contexto: no segmento, a conta típica variou +1% → não parece sazonal; usava Stone/Ton antes.",Ligar esta semana: entender a queda,,26.0,C
+C-0976,Ambulante e feira,Win-back (queda forte),"TPV cartão caiu 84% (R$ 620 → R$ 98/mês); ~R$ 8/mês de receita perdida. Contexto: no segmento, a conta típica variou -2% → não parece sazonal. Recebe mais por Pix (R$ 365/mês) do que passa no Tap: oferecer o cartão.",Ligar esta semana: entender a queda,,8.0,C
+C-0170,Ambulante e feira,Win-back (queda forte),—,sem ação nesta rodada,,5.0,C
+C-1482,Ambulante e feira,Win-back (queda forte),"TPV cartão caiu 88% (R$ 239 → R$ 29/mês); ~R$ 3/mês de receita perdida. Contexto: no segmento, a conta típica variou -2% → não parece sazonal; usava Stone/Ton antes.",Ligar esta semana: entender a queda,,3.0,C
+C-1934,Ambulante e feira,Win-back (queda forte),"TPV cartão caiu 85% (R$ 13 → R$ 2/mês); ~R$ 0/mês de receita perdida. Contexto: no segmento, a conta típica variou -2% → não parece sazonal.",Ligar esta semana: entender a queda,,0.0,C
+C-0946,Ambulante e feira,Win-back (queda forte),"TPV cartão caiu 87% (R$ 39 → R$ 5/mês); ~R$ 0/mês de receita perdida. Contexto: no segmento, a conta típica variou -2% → não parece sazonal; usava Mercado Pago antes.",Ligar esta semana: entender a queda,,0.0,C
+C-1520,Material de construção,Atenção (queda moderada),"TPV cartão caiu 36% (R$ 215.302 → R$ 138.053/mês); ~R$ 688/mês de receita perdida. Contexto: no segmento, a conta típica variou -7% → não parece sazonal; usava Stone/Ton antes.",Contato leve: checar se é sazonal,você,688.0,A
+C-0877,Educação e cursos,Atenção (queda moderada),"TPV cartão caiu 35% (R$ 152.446 → R$ 98.874/mês); ~R$ 338/mês de receita perdida. Contexto: no segmento, a conta típica variou +5% → não parece sazonal; usava Mercado Pago antes.",Contato leve: checar se é sazonal,,338.0,A
+C-0882,Alimentação fora do lar,Atenção (queda moderada),"TPV cartão caiu 58% (R$ 8.811 → R$ 3.665/mês); ~R$ 73/mês de receita perdida. Contexto: no segmento, a conta típica variou +2% → não parece sazonal.",Contato leve: checar se é sazonal,,73.0,B
+C-1218,Varejo de vestuário,Atenção (queda moderada),—,sem ação nesta rodada,,58.0,B
+C-1553,Transporte (táxi e app),Atenção (queda moderada),"TPV cartão caiu 49% (R$ 7.288 → R$ 3.714/mês); ~R$ 50/mês de receita perdida. Contexto: no segmento, a conta típica variou +1% → não parece sazonal; usava InfinitePay antes.",Contato leve: checar se é sazonal,,50.0,B
+C-0001,Varejo de vestuário,Atenção (queda moderada),—,sem ação nesta rodada,,26.0,C
+C-1397,Transporte (táxi e app),Atenção (queda moderada),"TPV cartão caiu 36% (R$ 3.726 → R$ 2.394/mês); ~R$ 17/mês de receita perdida. Contexto: no segmento, a conta típica variou +1% → não parece sazonal.",Contato leve: checar se é sazonal,,17.0,C
+C-0853,Transporte (táxi e app),Atenção (queda moderada),—,sem ação nesta rodada,,17.0,C
+C-1691,Transporte (táxi e app),Atenção (queda moderada),"TPV cartão caiu 44% (R$ 1.710 → R$ 965/mês); ~R$ 10/mês de receita perdida. Contexto: no segmento, a conta típica variou +1% → não parece sazonal; usava Stone/Ton antes.",Contato leve: checar se é sazonal,,10.0,C
+C-0899,Transporte (táxi e app),Atenção (queda moderada),"TPV cartão caiu 32% (R$ 2.423 → R$ 1.660/mês); ~R$ 10/mês de receita perdida. Contexto: no segmento, a conta típica variou +1% → não parece sazonal; usava Cielo antes.",Contato leve: checar se é sazonal,,10.0,C
+C-0146,Ambulante e feira,Atenção (queda moderada),"TPV cartão caiu 51% (R$ 1.029 → R$ 500/mês); ~R$ 8/mês de receita perdida. Contexto: no segmento, a conta típica variou -2% → não parece sazonal; ganhou desconto em jul/26 (citou Cielo); usava InfinitePay antes. Taxa 0,76pp abaixo da curva, mas negociou em jul/26 (citou Cielo): não reajustar agora.",Contato leve: checar se é sazonal,,8.0,C
+C-1668,Beleza e estética,Atenção (queda moderada),"TPV cartão caiu 31% (R$ 4.648 → R$ 3.201/mês); ~R$ 0/mês de receita perdida. Contexto: no segmento, a conta típica variou +12% → não parece sazonal; usava Stone/Ton antes.",Contato leve: checar se é sazonal,,0.0,C
+C-1404,Transporte (táxi e app),Atenção (queda moderada),"TPV cartão caiu 32% (R$ 61 → R$ 42/mês); ~R$ 0/mês de receita perdida. Contexto: no segmento, a conta típica variou +1% → não parece sazonal.",Contato leve: checar se é sazonal,,0.0,C
+C-1494,Transporte (táxi e app),Atenção (queda moderada),"TPV cartão caiu 38% (R$ 66 → R$ 41/mês); ~R$ 0/mês de receita perdida. Contexto: no segmento, a conta típica variou +1% → não parece sazonal.",Contato leve: checar se é sazonal,,0.0,C
+C-1434,Material de construção,Reativar cartão (voltou pro Pix),Usava o cartão e voltou a só receber Pix (R$ 150.366/mês); reativar o Tap (~R$ 1.760/mês).,Reativar o Tap (já conhece),você,1760.0,C
+C-0745,Material de construção,Reativar cartão (voltou pro Pix),Usava o cartão e voltou a só receber Pix (R$ 963.406/mês); reativar o Tap (~R$ 1.760/mês).,Reativar o Tap (já conhece),,1760.0,C
+C-0247,Varejo de vestuário,Reativar cartão (voltou pro Pix),Usava o cartão e voltou a só receber Pix (R$ 72.853/mês); reativar o Tap (~R$ 861/mês).,Reativar o Tap (já conhece),você,861.0,C
+C-1206,Varejo de vestuário,Reativar cartão (voltou pro Pix),Usava o cartão e voltou a só receber Pix (R$ 114.992/mês); reativar o Tap (~R$ 861/mês).,Reativar o Tap (já conhece),você,861.0,C
+C-0837,Alimentação fora do lar,Reativar cartão (voltou pro Pix),Usava o cartão e voltou a só receber Pix (R$ 571.226/mês); reativar o Tap (~R$ 820/mês).,Reativar o Tap (já conhece),,820.0,D
+C-1024,Alimentação fora do lar,Reativar cartão (voltou pro Pix),Usava o cartão e voltou a só receber Pix (R$ 52.749/mês); reativar o Tap (~R$ 748/mês).,Reativar o Tap (já conhece),,748.0,C
+C-1395,Varejo de vestuário,Reativar cartão (voltou pro Pix),Usava o cartão e voltou a só receber Pix (R$ 20.497/mês); reativar o Tap (~R$ 342/mês).,Reativar o Tap (já conhece),você,342.0,C
+C-0672,Varejo de vestuário,Reativar cartão (voltou pro Pix),Usava o cartão e voltou a só receber Pix (R$ 13.184/mês); reativar o Tap (~R$ 220/mês).,Reativar o Tap (já conhece),agente (WhatsApp),220.0,C
+C-1867,Material de construção,Cross-sell Pix→Tap,"Recebe R$ 203.018 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 1.760/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),você,1760.0,D
+C-0315,Mercearia e minimercado,Cross-sell Pix→Tap,—,sem ação nesta rodada,,937.0,D
+C-0503,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,43.0,D
+C-0441,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 2.420 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 44/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),44.0,D
+C-0199,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 2.406 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 44/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),44.0,D
+C-1514,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 2.336 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 42/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,42.0,D
+C-0950,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.432 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 42/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,42.0,D
+C-1560,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.435 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 42/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),42.0,D
+C-1655,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.440 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 42/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),42.0,D
+C-0264,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.397 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 42/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,42.0,D
+C-1182,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.326 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 40/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),40.0,D
+C-0623,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 2.203 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 40/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),40.0,D
+C-1416,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 2.357 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 41/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),41.0,D
+C-1534,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.254 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 39/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),39.0,D
+C-1008,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 2.241 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 39/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,39.0,D
+C-1673,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.356 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 41/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),41.0,D
+C-0258,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,41.0,D
+C-0227,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 2.271 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 41/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),41.0,D
+C-1852,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 2.231 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 41/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),41.0,D
+C-0780,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.392 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 41/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),41.0,D
+C-1284,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,38.0,D
+C-1587,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.208 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 38/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,38.0,D
+C-1373,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 2.065 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 37/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),37.0,D
+C-0396,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.117 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 37/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,37.0,D
+C-1639,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.046 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 35/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),35.0,D
+C-1709,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.131 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 37/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),37.0,D
+C-1829,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 2.162 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 37/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),37.0,D
+C-0081,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,35.0,D
+C-0065,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 2.057 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 36/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),36.0,D
+C-1227,Beleza e estética,Cross-sell Pix→Tap,—,sem ação nesta rodada,,34.0,D
+C-1299,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 1.968 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 34/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,34.0,D
+C-1548,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.969 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 34/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),34.0,D
+C-0301,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 1.957 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 34/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),34.0,D
+C-1795,Alimentação fora do lar,Cross-sell Pix→Tap,"Recebe R$ 2.390 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 34/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,34.0,D
+C-1244,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,33.0,D
+C-0608,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.898 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 33/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),33.0,D
+C-1428,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.749 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 32/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),32.0,D
+C-0425,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,33.0,D
+C-0424,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.758 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 32/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),32.0,D
+C-0904,Alimentação fora do lar,Cross-sell Pix→Tap,—,sem ação nesta rodada,,32.0,D
+C-1562,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.799 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 33/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),33.0,D
+C-0860,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 1.834 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 32/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),32.0,D
+C-0249,Beleza e estética,Cross-sell Pix→Tap,—,sem ação nesta rodada,,33.0,D
+C-1032,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.901 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 33/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),33.0,D
+C-1835,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,32.0,D
+C-0651,Alimentação fora do lar,Cross-sell Pix→Tap,"Recebe R$ 2.125 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 30/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,30.0,D
+C-0124,Alimentação fora do lar,Cross-sell Pix→Tap,—,sem ação nesta rodada,,30.0,D
+C-1164,Alimentação fora do lar,Cross-sell Pix→Tap,"Recebe R$ 1.895 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 27/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),27.0,D
+C-1344,Alimentação fora do lar,Cross-sell Pix→Tap,"Recebe R$ 2.000 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 28/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),28.0,D
+C-0528,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,28.0,D
+C-1496,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.538 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 27/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),27.0,D
+C-1648,Alimentação fora do lar,Cross-sell Pix→Tap,"Recebe R$ 2.000 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 28/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,28.0,D
+C-1669,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.543 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 28/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),28.0,D
+C-1720,Serviços automotivos,Cross-sell Pix→Tap,"Recebe R$ 2.051 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 29/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),29.0,D
+C-1850,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.542 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 27/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,27.0,D
+C-0752,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.507 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 27/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),27.0,D
+C-0721,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.478 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 26/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),26.0,D
+C-0621,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.434 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 26/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,26.0,D
+C-1183,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.350 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 23/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),23.0,D
+C-0562,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.410 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 24/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),24.0,D
+C-0524,Material de construção,Cross-sell Pix→Tap,"Recebe R$ 1.948 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 25/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,25.0,D
+C-0439,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.248 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 23/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,23.0,D
+C-0845,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.331 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 23/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),23.0,D
+C-1762,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.314 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 23/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),23.0,D
+C-0205,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 1.332 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 23/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),23.0,D
+C-1816,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.364 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 25/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),25.0,D
+C-0172,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.355 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 25/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,25.0,D
+C-0159,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.334 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 23/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,23.0,D
+C-0028,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.309 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 23/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),23.0,D
+C-0606,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,22.0,D
+C-0397,Beleza e estética,Cross-sell Pix→Tap,—,sem ação nesta rodada,,22.0,D
+C-1012,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.196 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 22/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),22.0,D
+C-1246,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.080 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 19/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),19.0,D
+C-0662,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.193 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 21/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),21.0,D
+C-0577,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 1.096 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 19/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),19.0,D
+C-0572,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.052 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 19/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),19.0,D
+C-0563,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.104 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 19/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),19.0,D
+C-1368,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.237 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 21/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),21.0,D
+C-0544,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.178 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 20/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,20.0,D
+C-0529,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.107 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 20/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,20.0,D
+C-1454,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.185 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 21/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),21.0,D
+C-1463,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 1.180 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 20/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),20.0,D
+C-0257,Beleza e estética,Cross-sell Pix→Tap,—,sem ação nesta rodada,,19.0,D
+C-1725,Material de construção,Cross-sell Pix→Tap,"Recebe R$ 1.503 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 19/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),19.0,D
+C-0846,Joalheria e ótica,Cross-sell Pix→Tap,"Recebe R$ 1.513 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 21/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),21.0,D
+C-1868,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,19.0,D
+C-0798,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 1.010 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 18/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),18.0,D
+C-0682,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,16.0,D
+C-1342,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 872 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 15/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,15.0,D
+C-0902,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 947 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 16/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,16.0,D
+C-0973,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 937 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 16/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),16.0,D
+C-0856,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 917 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 16/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),16.0,D
+C-0228,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 899 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 16/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),16.0,D
+C-0087,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,17.0,D
+C-0080,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 961 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 17/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),17.0,D
+C-1963,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 990 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 17/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,17.0,D
+C-1928,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,14.0,D
+C-0062,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 794 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 14/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),14.0,D
+C-0697,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 695 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 12/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),12.0,D
+C-1288,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 708 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 12/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),12.0,D
+C-0561,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 738 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 13/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),13.0,D
+C-0474,Beleza e estética,Cross-sell Pix→Tap,—,sem ação nesta rodada,,12.0,D
+C-1457,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 713 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 12/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),12.0,D
+C-1522,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 633 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 11/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),11.0,D
+C-0335,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 615 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 11/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),11.0,D
+C-1010,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 724 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 13/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),13.0,D
+C-0250,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 686 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 12/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,12.0,D
+C-0180,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 742 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 13/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),13.0,D
+C-0079,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 679 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 12/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,12.0,D
+C-1333,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,10.0,D
+C-0485,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 555 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 10/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),10.0,D
+C-0072,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 578 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 10/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),10.0,D
+C-1209,Ambulante e feira,Cross-sell Pix→Tap,—,sem ação nesta rodada,,8.0,D
+C-1382,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 501 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 9/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,9.0,D
+C-0489,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 455 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 8/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),8.0,D
+C-0476,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 526 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 9/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,9.0,D
+C-0452,Transporte (táxi e app),Cross-sell Pix→Tap,"Recebe R$ 447 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 8/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),8.0,D
+C-0889,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 472 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 9/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,9.0,D
+C-0303,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 519 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 9/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),,9.0,D
+C-1671,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 382 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 7/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),7.0,D
+C-1848,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 508 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 9/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),9.0,D
+C-0111,Beleza e estética,Cross-sell Pix→Tap,—,sem ação nesta rodada,,9.0,D
+C-1862,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 328 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 6/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),6.0,D
+C-1134,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 374 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 6/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),6.0,D
+C-0011,Ambulante e feira,Cross-sell Pix→Tap,"Recebe R$ 210 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 4/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),4.0,D
+C-0358,Alimentação fora do lar,Cross-sell Pix→Tap,"Recebe R$ 356 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 5/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),5.0,D
+C-1628,Varejo de vestuário,Cross-sell Pix→Tap,"Recebe R$ 195 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 3/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),3.0,D
+C-1701,Transporte (táxi e app),Cross-sell Pix→Tap,—,sem ação nesta rodada,,4.0,D
+C-1702,Beleza e estética,Cross-sell Pix→Tap,—,sem ação nesta rodada,,2.0,D
+C-1936,Beleza e estética,Cross-sell Pix→Tap,"Recebe R$ 123 de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, ~R$ 2/mês (estimado pelo tamanho do Pix).",Oferecer o Tap (maquininha),agente (WhatsApp),2.0,D
+C-0674,Material de construção,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 678/mês (mediana do segmento).,Ativar / entender bloqueio,,678.0,D
+C-1331,Saúde e clínicas,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 442/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),442.0,D
+C-0374,Saúde e clínicas,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 442/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),442.0,D
+C-0133,Saúde e clínicas,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 442/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),442.0,D
+C-1151,Saúde e clínicas,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 442/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),442.0,D
+C-1171,Serviços automotivos,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 238/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),238.0,D
+C-0851,Serviços automotivos,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 238/mês (mediana do segmento).,Ativar / entender bloqueio,,238.0,D
+C-1185,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),212.0,D
+C-0699,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),212.0,D
+C-1302,Alimentação fora do lar,Ativar (nunca vendeu),—,sem ação nesta rodada,,212.0,D
+C-1423,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,,212.0,D
+C-1449,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),212.0,D
+C-1444,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,,212.0,D
+C-1584,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),212.0,D
+C-0334,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,,212.0,D
+C-1642,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),212.0,D
+C-1734,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),212.0,D
+C-1731,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),212.0,D
+C-1054,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,,212.0,D
+C-0848,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),212.0,D
+C-1793,Alimentação fora do lar,Ativar (nunca vendeu),—,sem ação nesta rodada,,212.0,D
+C-0818,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),212.0,D
+C-0155,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),212.0,D
+C-0033,Alimentação fora do lar,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 212/mês (mediana do segmento).,Ativar / entender bloqueio,,212.0,D
+C-1044,Mercearia e minimercado,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 210/mês (mediana do segmento).,Ativar / entender bloqueio,,210.0,D
+C-0194,Mercearia e minimercado,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 210/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),210.0,D
+C-1903,Mercearia e minimercado,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 210/mês (mediana do segmento).,Ativar / entender bloqueio,,210.0,D
+C-0369,Varejo de vestuário,Ativar (nunca vendeu),—,sem ação nesta rodada,,152.0,D
+C-1717,Varejo de vestuário,Ativar (nunca vendeu),—,sem ação nesta rodada,,152.0,D
+C-0731,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1211,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,,43.0,D
+C-1210,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,,43.0,D
+C-1220,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0641,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1281,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,,43.0,D
+C-0616,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1346,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0569,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,,43.0,D
+C-0549,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0463,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0461,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1472,Beleza e estética,Ativar (nunca vendeu),—,sem ação nesta rodada,,43.0,D
+C-1970,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0935,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,,43.0,D
+C-0927,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,,43.0,D
+C-1533,Beleza e estética,Ativar (nunca vendeu),—,sem ação nesta rodada,,43.0,D
+C-0914,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,,43.0,D
+C-1550,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1559,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1554,Beleza e estética,Ativar (nunca vendeu),—,sem ação nesta rodada,,43.0,D
+C-0382,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0375,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1619,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,,43.0,D
+C-1657,Beleza e estética,Ativar (nunca vendeu),—,sem ação nesta rodada,,43.0,D
+C-0296,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1001,Beleza e estética,Ativar (nunca vendeu),—,sem ação nesta rodada,,43.0,D
+C-0878,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1687,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0862,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1697,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0271,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0245,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1763,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1781,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0828,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1817,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0138,Beleza e estética,Ativar (nunca vendeu),—,sem ação nesta rodada,,43.0,D
+C-1878,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-0042,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1995,Beleza e estética,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 43/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),43.0,D
+C-1177,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-0714,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,,31.0,D
+C-1245,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-0655,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,,31.0,D
+C-1274,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-1329,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,,31.0,D
+C-0512,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,,31.0,D
+C-0013,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-0430,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,,31.0,D
+C-0933,Transporte (táxi e app),Ativar (nunca vendeu),—,sem ação nesta rodada,,31.0,D
+C-1513,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-0963,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,,31.0,D
+C-1609,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-0298,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-1030,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-0809,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-1075,Transporte (táxi e app),Ativar (nunca vendeu),—,sem ação nesta rodada,,31.0,D
+C-1839,Transporte (táxi e app),Ativar (nunca vendeu),—,sem ação nesta rodada,,31.0,D
+C-0137,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,,31.0,D
+C-1880,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-1902,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-1116,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-1111,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,,31.0,D
+C-0088,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-1122,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,,31.0,D
+C-1968,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-0748,Transporte (táxi e app),Ativar (nunca vendeu),—,sem ação nesta rodada,,31.0,D
+C-1964,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),31.0,D
+C-0741,Transporte (táxi e app),Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 31/mês (mediana do segmento).,Ativar / entender bloqueio,,31.0,D
+C-1162,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1160,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0729,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-1179,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1200,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1213,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1232,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0670,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1253,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0633,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0632,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0631,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1293,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1312,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1311,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1307,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1300,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0600,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0594,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0593,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1349,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0548,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1386,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1383,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0526,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0488,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0469,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0464,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1453,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1442,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1471,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1465,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1969,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0448,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1473,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0419,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0417,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-1500,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0409,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0404,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0387,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-1541,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1555,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0376,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1583,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0967,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0991,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1572,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0364,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0360,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0359,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1599,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1591,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1590,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0986,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1585,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0351,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0894,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-1646,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1641,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0305,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0297,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-1678,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1022,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0855,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0278,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-1715,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1743,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1739,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1733,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1755,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1052,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0221,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0217,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0214,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0839,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1761,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-1062,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0825,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1809,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0810,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0803,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1073,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1832,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1826,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0149,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-1856,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0792,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-1859,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0113,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1895,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0110,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-1113,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0765,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0760,Ambulante e feira,Ativar (nunca vendeu),—,sem ação nesta rodada,,9.0,D
+C-0091,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0759,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1135,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1144,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-1138,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1137,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1955,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0007,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,,9.0,D
+C-0738,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-1954,Ambulante e feira,Ativar (nunca vendeu),Afiliou e nunca vendeu no cartão; potencial ~R$ 9/mês (mediana do segmento).,Ativar / entender bloqueio,agente (WhatsApp),9.0,D
+C-0367,Material de construção,Reprecificar (abaixo da curva),"Paga 1,70%, 0,67pp abaixo da mediana do segmento; meio gap rende ~R$ 3.625/mês.",Propor reajuste de meio gap,você,3625.0,A
+C-0723,Saúde e clínicas,Reprecificar (abaixo da curva),"Paga 1,72%, 0,63pp abaixo da mediana do segmento; meio gap rende ~R$ 713/mês.",Propor reajuste de meio gap,,713.0,A
+C-0874,Material de construção,Reprecificar (abaixo da curva),"Paga 1,68%, 0,69pp abaixo da mediana do segmento; meio gap rende ~R$ 682/mês.",Propor reajuste de meio gap,,682.0,A
+C-1193,Educação e cursos,Reprecificar (abaixo da curva),"Paga 1,89%, 0,51pp abaixo da mediana do segmento; meio gap rende ~R$ 402/mês.",Propor reajuste de meio gap,você,402.0,A
+C-0624,Serviços automotivos,Reprecificar (abaixo da curva),"Paga 1,90%, 0,49pp abaixo da mediana do segmento; meio gap rende ~R$ 268/mês.",Propor reajuste de meio gap,você,268.0,A
+C-1851,Saúde e clínicas,Reprecificar (abaixo da curva),"Paga 1,87%, 0,48pp abaixo da mediana do segmento; meio gap rende ~R$ 216/mês.",Propor reajuste de meio gap,você,216.0,A
+C-0659,Joalheria e ótica,Reprecificar (abaixo da curva),"Paga 2,07%, 0,50pp abaixo da mediana do segmento; meio gap rende ~R$ 154/mês.",Propor reajuste de meio gap,,154.0,A
+C-1296,Beleza e estética,Reprecificar (abaixo da curva),"Paga 1,18%, 1,22pp abaixo da mediana do segmento; meio gap rende ~R$ 119/mês.",Propor reajuste de meio gap,,119.0,B
+C-1168,Alimentação fora do lar,Reprecificar (abaixo da curva),"Paga 1,86%, 0,53pp abaixo da mediana do segmento; meio gap rende ~R$ 102/mês.",Propor reajuste de meio gap,,102.0,A
+C-0680,Varejo de vestuário,Reprecificar (abaixo da curva),—,sem ação nesta rodada,,79.0,A
+C-1096,Transporte (táxi e app),Reprecificar (abaixo da curva),"Paga 2,12%, 0,30pp abaixo da mediana do segmento; meio gap rende ~R$ 70/mês.",Propor reajuste de meio gap,,70.0,A
+C-1999,Transporte (táxi e app),Reprecificar (abaixo da curva),—,sem ação nesta rodada,,47.0,C
+C-0478,Ambulante e feira,Reprecificar (abaixo da curva),"Paga 1,41%, 1,02pp abaixo da mediana do segmento; meio gap rende ~R$ 41/mês.",Propor reajuste de meio gap,,41.0,C
+C-0074,Mercearia e minimercado,Reprecificar (abaixo da curva),"Paga 1,24%, 1,17pp abaixo da mediana do segmento; meio gap rende ~R$ 37/mês.",Propor reajuste de meio gap,,37.0,B
+C-0737,Serviços automotivos,Reprecificar (abaixo da curva),"Paga 2,06%, 0,33pp abaixo da mediana do segmento; meio gap rende ~R$ 34/mês.",Propor reajuste de meio gap,,34.0,B
+C-0117,Beleza e estética,Reprecificar (abaixo da curva),"Paga 1,37%, 1,03pp abaixo da mediana do segmento; meio gap rende ~R$ 26/mês.",Propor reajuste de meio gap,,26.0,C
+C-1611,Transporte (táxi e app),Reprecificar (abaixo da curva),"Paga 1,22%, 1,20pp abaixo da mediana do segmento; meio gap rende ~R$ 26/mês.",Propor reajuste de meio gap,,26.0,C
+C-1418,Alimentação fora do lar,Reprecificar (abaixo da curva),—,sem ação nesta rodada,,24.0,B
+C-0696,Varejo de vestuário,Reprecificar (abaixo da curva),—,sem ação nesta rodada,,19.0,B
+C-1223,Varejo de vestuário,Reprecificar (abaixo da curva),—,sem ação nesta rodada,,15.0,C
+C-0459,Ambulante e feira,Reprecificar (abaixo da curva),—,sem ação nesta rodada,,11.0,C
+C-1360,Mercearia e minimercado,Reprecificar (abaixo da curva),"Paga 1,92%, 0,49pp abaixo da mediana do segmento; meio gap rende ~R$ 9/mês.",Propor reajuste de meio gap,,9.0,C
+C-0395,Ambulante e feira,Reprecificar (abaixo da curva),"Paga 1,25%, 1,18pp abaixo da mediana do segmento; meio gap rende ~R$ 9/mês.",Propor reajuste de meio gap,,9.0,C
+C-1461,Mercearia e minimercado,Reprecificar (abaixo da curva),"Paga 1,85%, 0,56pp abaixo da mediana do segmento; meio gap rende ~R$ 8/mês.",Propor reajuste de meio gap,,8.0,C
+C-0105,Ambulante e feira,Reprecificar (abaixo da curva),—,sem ação nesta rodada,,3.0,C
+C-0791,Ambulante e feira,Reprecificar (abaixo da curva),"Paga 1,35%, 1,08pp abaixo da mediana do segmento; meio gap rende ~R$ 1/mês.",Propor reajuste de meio gap,,1.0,C
+C-0564,Transporte (táxi e app),Reprecificar (abaixo da curva),"Paga 1,43%, 0,99pp abaixo da mediana do segmento; meio gap rende ~R$ 1/mês.",Propor reajuste de meio gap,,1.0,C
+C-0982,Varejo de vestuário,Reprecificar (abaixo da curva),—,sem ação nesta rodada,,2.0,C
+C-1336,Alimentação fora do lar,Oferecer D0,D1 com 63% do TPV no cartão; migrar para D0 rende ~R$ 124/mês.,Oferecer recebimento D0,,124.0,A
+C-0607,Saúde e clínicas,Oferecer D0,—,sem ação nesta rodada,,111.0,A
+C-0870,Mercearia e minimercado,Oferecer D0,D1 com 64% do TPV no cartão; migrar para D0 rende ~R$ 65/mês.,Oferecer recebimento D0,agente (WhatsApp),65.0,A
+C-0337,Alimentação fora do lar,Oferecer D0,D1 com 62% do TPV no cartão; migrar para D0 rende ~R$ 58/mês.,Oferecer recebimento D0,agente (WhatsApp),58.0,A
+C-0196,Saúde e clínicas,Oferecer D0,D1 com 61% do TPV no cartão; migrar para D0 rende ~R$ 57/mês.,Oferecer recebimento D0,,57.0,A
+C-1260,Mercearia e minimercado,Oferecer D0,D1 com 61% do TPV no cartão; migrar para D0 rende ~R$ 54/mês.,Oferecer recebimento D0,agente (WhatsApp),54.0,A
+C-1783,Serviços automotivos,Oferecer D0,D1 com 61% do TPV no cartão; migrar para D0 rende ~R$ 48/mês.,Oferecer recebimento D0,agente (WhatsApp),48.0,A
+C-1570,Alimentação fora do lar,Oferecer D0,D1 com 62% do TPV no cartão; migrar para D0 rende ~R$ 37/mês.,Oferecer recebimento D0,,37.0,A
+C-0535,Transporte (táxi e app),Oferecer D0,D1 com 61% do TPV no cartão; migrar para D0 rende ~R$ 29/mês.,Oferecer recebimento D0,agente (WhatsApp),29.0,B
+C-1498,Alimentação fora do lar,Oferecer D0,D1 com 60% do TPV no cartão; migrar para D0 rende ~R$ 27/mês.,Oferecer recebimento D0,agente (WhatsApp),27.0,B
+C-1752,Material de construção,Oferecer D0,D1 com 76% do TPV no cartão; migrar para D0 rende ~R$ 18/mês.,Oferecer recebimento D0,agente (WhatsApp),18.0,B
+C-0527,Serviços automotivos,Oferecer D0,—,sem ação nesta rodada,,17.0,B
+C-1592,Educação e cursos,Oferecer D0,D1 com 64% do TPV no cartão; migrar para D0 rende ~R$ 12/mês.,Oferecer recebimento D0,agente (WhatsApp),12.0,B
+C-1805,Transporte (táxi e app),Oferecer D0,D1 com 67% do TPV no cartão; migrar para D0 rende ~R$ 12/mês.,Oferecer recebimento D0,,12.0,B
+C-0725,Alimentação fora do lar,Oferecer D0,D1 com 61% do TPV no cartão; migrar para D0 rende ~R$ 11/mês.,Oferecer recebimento D0,agente (WhatsApp),11.0,B
+C-1362,Transporte (táxi e app),Oferecer D0,D1 com 61% do TPV no cartão; migrar para D0 rende ~R$ 10/mês.,Oferecer recebimento D0,,10.0,B
+C-0757,Transporte (táxi e app),Oferecer D0,D1 com 65% do TPV no cartão; migrar para D0 rende ~R$ 9/mês.,Oferecer recebimento D0,agente (WhatsApp),9.0,B
+C-0823,Transporte (táxi e app),Oferecer D0,D1 com 65% do TPV no cartão; migrar para D0 rende ~R$ 8/mês.,Oferecer recebimento D0,agente (WhatsApp),8.0,B
+C-1987,Ambulante e feira,Oferecer D0,D1 com 61% do TPV no cartão; migrar para D0 rende ~R$ 7/mês.,Oferecer recebimento D0,agente (WhatsApp),7.0,B
+C-1771,Transporte (táxi e app),Oferecer D0,D1 com 62% do TPV no cartão; migrar para D0 rende ~R$ 6/mês.,Oferecer recebimento D0,,6.0,B
+C-1222,Beleza e estética,Oferecer D0,D1 com 65% do TPV no cartão; migrar para D0 rende ~R$ 6/mês.,Oferecer recebimento D0,,6.0,B
+C-0639,Transporte (táxi e app),Oferecer D0,D1 com 66% do TPV no cartão; migrar para D0 rende ~R$ 5/mês.,Oferecer recebimento D0,agente (WhatsApp),5.0,B
+C-0873,Ambulante e feira,Oferecer D0,D1 com 62% do TPV no cartão; migrar para D0 rende ~R$ 4/mês.,Oferecer recebimento D0,agente (WhatsApp),4.0,C
+C-1371,Transporte (táxi e app),Oferecer D0,D1 com 64% do TPV no cartão; migrar para D0 rende ~R$ 4/mês.,Oferecer recebimento D0,,4.0,C
+C-1364,Transporte (táxi e app),Oferecer D0,D1 com 62% do TPV no cartão; migrar para D0 rende ~R$ 3/mês.,Oferecer recebimento D0,,3.0,C
+C-0965,Transporte (táxi e app),Oferecer D0,—,sem ação nesta rodada,,3.0,C
+C-1033,Transporte (táxi e app),Oferecer D0,D1 com 68% do TPV no cartão; migrar para D0 rende ~R$ 3/mês.,Oferecer recebimento D0,agente (WhatsApp),3.0,C
+C-0323,Ambulante e feira,Oferecer D0,D1 com 61% do TPV no cartão; migrar para D0 rende ~R$ 3/mês.,Oferecer recebimento D0,agente (WhatsApp),3.0,C
+C-0189,Transporte (táxi e app),Oferecer D0,—,sem ação nesta rodada,,2.0,C
+C-0089,Transporte (táxi e app),Oferecer D0,D1 com 61% do TPV no cartão; migrar para D0 rende ~R$ 1/mês.,Oferecer recebimento D0,,1.0,C
+C-1847,Beleza e estética,Oferecer D0,—,sem ação nesta rodada,,1.0,C
+C-1298,Transporte (táxi e app),Oferecer D0,—,sem ação nesta rodada,,2.0,C
+C-1419,Transporte (táxi e app),Oferecer D0,D1 com 63% do TPV no cartão; migrar para D0 rende ~R$ 2/mês.,Oferecer recebimento D0,,2.0,C
+C-1027,Transporte (táxi e app),Oferecer D0,D1 com 69% do TPV no cartão; migrar para D0 rende ~R$ 1/mês.,Oferecer recebimento D0,agente (WhatsApp),1.0,C
+C-1045,Ambulante e feira,Oferecer D0,D1 com 63% do TPV no cartão; migrar para D0 rende ~R$ 1/mês.,Oferecer recebimento D0,,1.0,C
+C-1049,Alimentação fora do lar,Oferecer D0,—,sem ação nesta rodada,,1.0,C
+C-0719,Beleza e estética,Oferecer D0,D1 com 72% do TPV no cartão; migrar para D0 rende ~R$ 1/mês.,Oferecer recebimento D0,agente (WhatsApp),1.0,C
+C-0389,Mercearia e minimercado,Oferecer D0,D1 com 63% do TPV no cartão; migrar para D0 rende ~R$ 1/mês.,Oferecer recebimento D0,,1.0,C
+C-1540,Ambulante e feira,Oferecer D0,D1 com 63% do TPV no cartão; migrar para D0 rende ~R$ 1/mês.,Oferecer recebimento D0,agente (WhatsApp),1.0,C
+C-1286,Alimentação fora do lar,Oferecer D0,—,sem ação nesta rodada,,1.0,C
+C-0820,Ambulante e feira,Oferecer D0,D1 com 77% do TPV no cartão; migrar para D0 rende ~R$ 0/mês.,Oferecer recebimento D0,,0.0,C
+C-1965,Ambulante e feira,Oferecer D0,—,sem ação nesta rodada,,0.0,C
+C-1664,Ambulante e feira,Oferecer D0,D1 com 76% do TPV no cartão; migrar para D0 rende ~R$ 0/mês.,Oferecer recebimento D0,agente (WhatsApp),0.0,C
+C-1147,Ambulante e feira,Oferecer D0,D1 com 63% do TPV no cartão; migrar para D0 rende ~R$ 0/mês.,Oferecer recebimento D0,agente (WhatsApp),0.0,C
+C-0805,Ambulante e feira,Oferecer D0,D1 com 69% do TPV no cartão; migrar para D0 rende ~R$ 0/mês.,Oferecer recebimento D0,agente (WhatsApp),0.0,C
+C-1658,Transporte (táxi e app),Oferecer D0,D1 com 62% do TPV no cartão; migrar para D0 rende ~R$ 0/mês.,Oferecer recebimento D0,agente (WhatsApp),0.0,C
+C-1916,Ambulante e feira,Oferecer D0,—,sem ação nesta rodada,,0.0,C
+C-1833,Ambulante e feira,Oferecer D0,D1 com 61% do TPV no cartão; migrar para D0 rende ~R$ 0/mês.,Oferecer recebimento D0,,0.0,C
+C-1674,Beleza e estética,Oferecer D0,D1 com 61% do TPV no cartão; migrar para D0 rende ~R$ 0/mês.,Oferecer recebimento D0,,0.0,C
+C-0068,Serviços automotivos,Proteger (saudável),"Conta saudável, classe A; ~R$ 1.673/mês a preservar.",Relacionamento / fidelizar,,1673.0,A
+C-0128,Serviços automotivos,Proteger (saudável),"Conta saudável, classe A; ~R$ 1.607/mês a preservar.",Relacionamento / fidelizar,,1607.0,A
+C-0733,Saúde e clínicas,Proteger (saudável),"Conta saudável, classe A; ~R$ 1.357/mês a preservar.",Relacionamento / fidelizar,você,1357.0,A
+C-0498,Mercearia e minimercado,Proteger (saudável),"Conta saudável, classe A; ~R$ 1.196/mês a preservar.",Relacionamento / fidelizar,,1196.0,A
+C-1729,Saúde e clínicas,Proteger (saudável),—,sem ação nesta rodada,,1000.0,A
+C-0216,Varejo de vestuário,Proteger (saudável),—,sem ação nesta rodada,,972.0,A
+C-1704,Alimentação fora do lar,Proteger (saudável),"Conta saudável, classe A; ~R$ 900/mês a preservar.",Relacionamento / fidelizar,você,900.0,A
+C-0971,Varejo de vestuário,Proteger (saudável),"Conta saudável, classe A; ~R$ 849/mês a preservar.",Relacionamento / fidelizar,,849.0,A
+C-1888,Serviços automotivos,Proteger (saudável),"Conta saudável, classe A; ~R$ 753/mês a preservar.",Relacionamento / fidelizar,,753.0,A
+C-0768,Alimentação fora do lar,Proteger (saudável),—,sem ação nesta rodada,,713.0,A
+C-0605,Varejo de vestuário,Proteger (saudável),"Conta saudável, classe A; ~R$ 648/mês a preservar. Recebe mais por Pix (R$ 72.177/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,648.0,A
+C-1387,Educação e cursos,Proteger (saudável),"Conta saudável, classe A; ~R$ 625/mês a preservar.",Relacionamento / fidelizar,,625.0,A
+C-0585,Mercearia e minimercado,Proteger (saudável),"Conta saudável, classe A; ~R$ 616/mês a preservar.",Relacionamento / fidelizar,,616.0,A
+C-1854,Mercearia e minimercado,Proteger (saudável),"Conta saudável, classe A; ~R$ 587/mês a preservar.",Relacionamento / fidelizar,,587.0,A
+C-0627,Mercearia e minimercado,Proteger (saudável),"Conta saudável, classe A; ~R$ 504/mês a preservar.",Relacionamento / fidelizar,,504.0,A
+C-1337,Saúde e clínicas,Proteger (saudável),"Conta saudável, classe A; ~R$ 491/mês a preservar. Taxa 0,92pp abaixo da curva, mas negociou em mai/26 (citou InfinitePay): não reajustar agora.",Relacionamento / fidelizar,,491.0,A
+C-0694,Educação e cursos,Proteger (saudável),"Conta saudável, classe A; ~R$ 488/mês a preservar.",Relacionamento / fidelizar,,488.0,A
+C-1013,Educação e cursos,Proteger (saudável),"Conta saudável, classe A; ~R$ 473/mês a preservar.",Relacionamento / fidelizar,,473.0,A
+C-0457,Alimentação fora do lar,Proteger (saudável),"Conta saudável, classe A; ~R$ 424/mês a preservar.",Relacionamento / fidelizar,,424.0,A
+C-1622,Varejo de vestuário,Proteger (saudável),"Conta saudável, classe A; ~R$ 404/mês a preservar.",Relacionamento / fidelizar,,404.0,A
+C-0966,Joalheria e ótica,Proteger (saudável),"Conta saudável, classe A; ~R$ 404/mês a preservar.",Relacionamento / fidelizar,,404.0,A
+C-1192,Serviços automotivos,Proteger (saudável),"Conta saudável, classe A; ~R$ 401/mês a preservar.",Relacionamento / fidelizar,,401.0,A
+C-1953,Varejo de vestuário,Proteger (saudável),"Conta saudável, classe A; ~R$ 390/mês a preservar.",Relacionamento / fidelizar,,390.0,A
+C-0438,Serviços automotivos,Proteger (saudável),"Conta saudável, classe A; ~R$ 377/mês a preservar.",Relacionamento / fidelizar,,377.0,A
+C-0336,Alimentação fora do lar,Proteger (saudável),—,sem ação nesta rodada,,348.0,A
+C-1843,Alimentação fora do lar,Proteger (saudável),"Conta saudável, classe A; ~R$ 340/mês a preservar.",Relacionamento / fidelizar,,340.0,A
+C-0055,Educação e cursos,Proteger (saudável),"Conta saudável, classe A; ~R$ 326/mês a preservar.",Relacionamento / fidelizar,,326.0,A
+C-1124,Saúde e clínicas,Proteger (saudável),"Conta saudável, classe A; ~R$ 300/mês a preservar.",Relacionamento / fidelizar,,300.0,A
+C-1117,Saúde e clínicas,Proteger (saudável),"Conta saudável, classe A; ~R$ 301/mês a preservar.",Relacionamento / fidelizar,,301.0,A
+C-1184,Joalheria e ótica,Proteger (saudável),"Conta saudável, classe A; ~R$ 295/mês a preservar.",Relacionamento / fidelizar,,295.0,A
+C-0456,Varejo de vestuário,Proteger (saudável),"Conta saudável, classe A; ~R$ 285/mês a preservar.",Relacionamento / fidelizar,,285.0,A
+C-1578,Beleza e estética,Proteger (saudável),"Conta saudável, classe B; ~R$ 284/mês a preservar. Recebe mais por Pix (R$ 21.885/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,284.0,B
+C-0043,Varejo de vestuário,Proteger (saudável),—,sem ação nesta rodada,,285.0,B
+C-0910,Alimentação fora do lar,Proteger (saudável),"Conta saudável, classe B; ~R$ 267/mês a preservar.",Relacionamento / fidelizar,,267.0,B
+C-1811,Alimentação fora do lar,Proteger (saudável),"Conta saudável, classe A; ~R$ 261/mês a preservar.",Relacionamento / fidelizar,,261.0,A
+C-0412,Mercearia e minimercado,Proteger (saudável),"Conta saudável, classe A; ~R$ 262/mês a preservar.",Relacionamento / fidelizar,,262.0,A
+C-0467,Material de construção,Proteger (saudável),"Conta saudável, classe A; ~R$ 258/mês a preservar.",Relacionamento / fidelizar,,258.0,A
+C-1240,Joalheria e ótica,Proteger (saudável),—,sem ação nesta rodada,,251.0,A
+C-0567,Alimentação fora do lar,Proteger (saudável),"Conta saudável, classe A; ~R$ 247/mês a preservar.",Relacionamento / fidelizar,,247.0,A
+C-1011,Saúde e clínicas,Proteger (saudável),"Conta saudável, classe A; ~R$ 225/mês a preservar.",Relacionamento / fidelizar,,225.0,A
+C-0640,Transporte (táxi e app),Proteger (saudável),—,sem ação nesta rodada,,225.0,A
+C-1518,Saúde e clínicas,Proteger (saudável),"Conta saudável, classe B; ~R$ 226/mês a preservar.",Relacionamento / fidelizar,,226.0,B
+C-1710,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe A; ~R$ 221/mês a preservar.",Relacionamento / fidelizar,,221.0,A
+C-1708,Saúde e clínicas,Proteger (saudável),"Conta saudável, classe B; ~R$ 202/mês a preservar.",Relacionamento / fidelizar,,202.0,B
+C-0626,Mercearia e minimercado,Proteger (saudável),"Conta saudável, classe B; ~R$ 203/mês a preservar. Recebe mais por Pix (R$ 18.581/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,203.0,B
+C-0067,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 194/mês a preservar.",Relacionamento / fidelizar,,194.0,B
+C-1861,Varejo de vestuário,Proteger (saudável),"Conta saudável, classe A; ~R$ 178/mês a preservar.",Relacionamento / fidelizar,,178.0,A
+C-1280,Mercearia e minimercado,Proteger (saudável),"Conta saudável, classe B; ~R$ 178/mês a preservar.",Relacionamento / fidelizar,,178.0,B
+C-1381,Serviços automotivos,Proteger (saudável),"Conta saudável, classe B; ~R$ 182/mês a preservar.",Relacionamento / fidelizar,,182.0,B
+C-1770,Transporte (táxi e app),Proteger (saudável),—,sem ação nesta rodada,,165.0,B
+C-0892,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 151/mês a preservar.",Relacionamento / fidelizar,,151.0,B
+C-0176,Transporte (táxi e app),Proteger (saudável),—,sem ação nesta rodada,,154.0,B
+C-1446,Saúde e clínicas,Proteger (saudável),"Conta saudável, classe B; ~R$ 142/mês a preservar.",Relacionamento / fidelizar,,142.0,B
+C-1524,Ambulante e feira,Proteger (saudável),"Conta saudável, classe B; ~R$ 137/mês a preservar.",Relacionamento / fidelizar,,137.0,B
+C-1026,Transporte (táxi e app),Proteger (saudável),—,sem ação nesta rodada,,138.0,B
+C-0692,Serviços automotivos,Proteger (saudável),—,sem ação nesta rodada,,134.0,B
+C-0879,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 131/mês a preservar. Taxa 0,33pp abaixo da curva, mas negociou em mai/26 (citou Stone/Ton): não reajustar agora.",Relacionamento / fidelizar,,131.0,B
+C-0570,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 132/mês a preservar.",Relacionamento / fidelizar,,132.0,B
+C-0861,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 127/mês a preservar.",Relacionamento / fidelizar,,127.0,B
+C-1378,Ambulante e feira,Proteger (saudável),"Conta saudável, classe B; ~R$ 125/mês a preservar.",Relacionamento / fidelizar,,125.0,B
+C-1787,Serviços automotivos,Proteger (saudável),"Conta saudável, classe B; ~R$ 122/mês a preservar.",Relacionamento / fidelizar,,122.0,B
+C-0494,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 118/mês a preservar.",Relacionamento / fidelizar,,118.0,B
+C-0129,Transporte (táxi e app),Proteger (saudável),—,sem ação nesta rodada,,116.0,B
+C-0926,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 113/mês a preservar.",Relacionamento / fidelizar,,113.0,B
+C-0313,Alimentação fora do lar,Proteger (saudável),"Conta saudável, classe B; ~R$ 114/mês a preservar.",Relacionamento / fidelizar,,114.0,B
+C-1711,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 104/mês a preservar.",Relacionamento / fidelizar,,104.0,B
+C-1325,Varejo de vestuário,Proteger (saudável),"Conta saudável, classe B; ~R$ 105/mês a preservar.",Relacionamento / fidelizar,,105.0,B
+C-1782,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 99/mês a preservar.",Relacionamento / fidelizar,,99.0,B
+C-0750,Educação e cursos,Proteger (saudável),"Conta saudável, classe B; ~R$ 95/mês a preservar.",Relacionamento / fidelizar,,95.0,B
+C-1103,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 95/mês a preservar.",Relacionamento / fidelizar,,95.0,B
+C-0510,Beleza e estética,Proteger (saudável),"Conta saudável, classe B; ~R$ 85/mês a preservar.",Relacionamento / fidelizar,,85.0,B
+C-0391,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 85/mês a preservar.",Relacionamento / fidelizar,,85.0,B
+C-1842,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 78/mês a preservar.",Relacionamento / fidelizar,,78.0,B
+C-0122,Varejo de vestuário,Proteger (saudável),"Conta saudável, classe B; ~R$ 80/mês a preservar.",Relacionamento / fidelizar,,80.0,B
+C-1015,Alimentação fora do lar,Proteger (saudável),"Conta saudável, classe B; ~R$ 83/mês a preservar. Taxa 0,50pp abaixo da curva, mas negociou em mai/26 (citou InfinitePay): não reajustar agora.",Relacionamento / fidelizar,,83.0,B
+C-0163,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 78/mês a preservar.",Relacionamento / fidelizar,,78.0,B
+C-1291,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 81/mês a preservar.",Relacionamento / fidelizar,,81.0,B
+C-1051,Ambulante e feira,Proteger (saudável),"Conta saudável, classe B; ~R$ 73/mês a preservar.",Relacionamento / fidelizar,,73.0,B
+C-1163,Ambulante e feira,Proteger (saudável),"Conta saudável, classe B; ~R$ 76/mês a preservar.",Relacionamento / fidelizar,,76.0,B
+C-1243,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 70/mês a preservar.",Relacionamento / fidelizar,,70.0,B
+C-1017,Alimentação fora do lar,Proteger (saudável),—,sem ação nesta rodada,,64.0,B
+C-0635,Mercearia e minimercado,Proteger (saudável),"Conta saudável, classe B; ~R$ 67/mês a preservar.",Relacionamento / fidelizar,,67.0,B
+C-0366,Varejo de vestuário,Proteger (saudável),"Conta saudável, classe B; ~R$ 68/mês a preservar.",Relacionamento / fidelizar,,68.0,B
+C-0552,Beleza e estética,Proteger (saudável),"Conta saudável, classe B; ~R$ 65/mês a preservar.",Relacionamento / fidelizar,,65.0,B
+C-0183,Transporte (táxi e app),Proteger (saudável),—,sem ação nesta rodada,,68.0,B
+C-1429,Transporte (táxi e app),Proteger (saudável),—,sem ação nesta rodada,,69.0,B
+C-0311,Transporte (táxi e app),Proteger (saudável),—,sem ação nesta rodada,,65.0,B
+C-0533,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 57/mês a preservar.",Relacionamento / fidelizar,,57.0,B
+C-1659,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 57/mês a preservar.",Relacionamento / fidelizar,,57.0,B
+C-1546,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 53/mês a preservar.",Relacionamento / fidelizar,,53.0,B
+C-1047,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 52/mês a preservar.",Relacionamento / fidelizar,,52.0,B
+C-0429,Ambulante e feira,Proteger (saudável),"Conta saudável, classe B; ~R$ 48/mês a preservar.",Relacionamento / fidelizar,,48.0,B
+C-0437,Ambulante e feira,Proteger (saudável),"Conta saudável, classe B; ~R$ 43/mês a preservar.",Relacionamento / fidelizar,,43.0,B
+C-1372,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 43/mês a preservar.",Relacionamento / fidelizar,,43.0,B
+C-1623,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 36/mês a preservar.",Relacionamento / fidelizar,,36.0,B
+C-0642,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 34/mês a preservar.",Relacionamento / fidelizar,,34.0,B
+C-1087,Educação e cursos,Proteger (saudável),—,sem ação nesta rodada,,28.0,B
+C-0405,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 30/mês a preservar.",Relacionamento / fidelizar,,30.0,B
+C-0275,Ambulante e feira,Proteger (saudável),—,sem ação nesta rodada,,25.0,B
+C-1595,Transporte (táxi e app),Proteger (saudável),"Conta saudável, classe B; ~R$ 27/mês a preservar.",Relacionamento / fidelizar,,27.0,B
+C-1908,Transporte (táxi e app),Acompanhar,"Ativa, score 39; acompanhar.",Acompanhar,,74.0,C
+C-1190,Ambulante e feira,Acompanhar,"Ativa, score 38; acompanhar.",Acompanhar,,59.0,C
+C-1726,Ambulante e feira,Acompanhar,"Ativa, score 37; acompanhar.",Acompanhar,,52.0,C
+C-1310,Beleza e estética,Acompanhar,"Ativa, score 36; acompanhar. Recebe mais por Pix (R$ 4.740/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,42.0,C
+C-0578,Transporte (táxi e app),Acompanhar,—,sem ação nesta rodada,,37.0,C
+C-1105,Transporte (táxi e app),Acompanhar,"Ativa, score 34; acompanhar.",Acompanhar,,37.0,C
+C-0292,Transporte (táxi e app),Acompanhar,"Ativa, score 34; acompanhar.",Acompanhar,,37.0,C
+C-0385,Transporte (táxi e app),Acompanhar,"Ativa, score 33; acompanhar.",Acompanhar,,37.0,C
+C-0705,Transporte (táxi e app),Acompanhar,"Ativa, score 32; acompanhar.",Acompanhar,,32.0,C
+C-1634,Transporte (táxi e app),Acompanhar,"Ativa, score 32; acompanhar.",Acompanhar,,32.0,C
+C-0995,Ambulante e feira,Acompanhar,"Ativa, score 30; acompanhar.",Acompanhar,,28.0,C
+C-1440,Transporte (táxi e app),Acompanhar,"Ativa, score 40; acompanhar.",Acompanhar,,25.0,C
+C-1083,Transporte (táxi e app),Acompanhar,"Ativa, score 40; acompanhar.",Acompanhar,,25.0,C
+C-1123,Transporte (táxi e app),Acompanhar,"Ativa, score 39; acompanhar.",Acompanhar,,25.0,C
+C-1978,Transporte (táxi e app),Acompanhar,"Ativa, score 38; acompanhar.",Acompanhar,,23.0,C
+C-1251,Beleza e estética,Acompanhar,"Ativa, score 40; acompanhar.",Acompanhar,,21.0,C
+C-0066,Transporte (táxi e app),Acompanhar,"Ativa, score 37; acompanhar.",Acompanhar,,20.0,C
+C-1041,Transporte (táxi e app),Acompanhar,"Ativa, score 36; acompanhar. Recebe mais por Pix (R$ 1.385/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,19.0,C
+C-0057,Transporte (táxi e app),Acompanhar,—,sem ação nesta rodada,,18.0,C
+C-1776,Beleza e estética,Acompanhar,"Ativa, score 29; acompanhar.",Acompanhar,,22.0,C
+C-0107,Transporte (táxi e app),Acompanhar,—,sem ação nesta rodada,,21.0,C
+C-0625,Ambulante e feira,Acompanhar,"Ativa, score 37; acompanhar.",Acompanhar,,13.0,C
+C-1737,Alimentação fora do lar,Acompanhar,"Ativa, score 36; acompanhar.",Acompanhar,,15.0,C
+C-1104,Transporte (táxi e app),Acompanhar,"Ativa, score 36; acompanhar.",Acompanhar,,16.0,C
+C-1335,Transporte (táxi e app),Acompanhar,"Ativa, score 36; acompanhar.",Acompanhar,,15.0,C
+C-1079,Transporte (táxi e app),Acompanhar,"Ativa, score 35; acompanhar.",Acompanhar,,16.0,C
+C-0339,Transporte (táxi e app),Acompanhar,"Ativa, score 33; acompanhar.",Acompanhar,,14.0,C
+C-0104,Ambulante e feira,Acompanhar,"Ativa, score 27; acompanhar.",Acompanhar,,17.0,C
+C-0929,Transporte (táxi e app),Acompanhar,"Ativa, score 25; acompanhar. Recebe mais por Pix (R$ 1.140/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,14.0,C
+C-1575,Serviços automotivos,Acompanhar,—,sem ação nesta rodada,,12.0,C
+C-0900,Alimentação fora do lar,Acompanhar,"Ativa, score 37; acompanhar.",Acompanhar,,11.0,C
+C-0984,Ambulante e feira,Acompanhar,"Ativa, score 36; acompanhar.",Acompanhar,,12.0,C
+C-0726,Transporte (táxi e app),Acompanhar,"Ativa, score 34; acompanhar.",Acompanhar,,12.0,C
+C-0109,Transporte (táxi e app),Acompanhar,"Ativa, score 34; acompanhar.",Acompanhar,,9.0,C
+C-0052,Ambulante e feira,Acompanhar,"Ativa, score 34; acompanhar.",Acompanhar,,9.0,C
+C-0952,Transporte (táxi e app),Acompanhar,"Ativa, score 31; acompanhar. Recebe mais por Pix (R$ 657/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,9.0,C
+C-0222,Beleza e estética,Acompanhar,—,sem ação nesta rodada,,11.0,C
+C-0658,Transporte (táxi e app),Acompanhar,"Ativa, score 28; acompanhar. Taxa 0,36pp abaixo da curva, mas negociou em mai/26 (citou Stone/Ton): não reajustar agora.",Acompanhar,,11.0,C
+C-0687,Transporte (táxi e app),Acompanhar,"Ativa, score 26; acompanhar. Taxa 0,68pp abaixo da curva, mas negociou em jun/26 (citou Stone/Ton): não reajustar agora.",Acompanhar,,10.0,C
+C-1082,Ambulante e feira,Acompanhar,—,sem ação nesta rodada,,5.0,C
+C-0169,Ambulante e feira,Acompanhar,"Ativa, score 36; acompanhar.",Acompanhar,,3.0,C
+C-1230,Serviços automotivos,Acompanhar,—,sem ação nesta rodada,,7.0,C
+C-1366,Transporte (táxi e app),Acompanhar,"Ativa, score 34; acompanhar.",Acompanhar,,5.0,C
+C-1264,Transporte (táxi e app),Acompanhar,"Ativa, score 31; acompanhar.",Acompanhar,,6.0,C
+C-1606,Ambulante e feira,Acompanhar,"Ativa, score 22; acompanhar.",Acompanhar,,3.0,C
+C-0342,Material de construção,Acompanhar,"Ativa, score 16; acompanhar. Recebe mais por Pix (R$ 57.760/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,3.0,C
+C-1046,Material de construção,Acompanhar,—,sem ação nesta rodada,,3.0,C
+C-1502,Varejo de vestuário,Acompanhar,"Ativa, score 10; acompanhar. Recebe mais por Pix (R$ 19.899/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,3.0,C
+C-1107,Ambulante e feira,Acompanhar,"Ativa, score 36; acompanhar.",Acompanhar,,0.0,C
+C-0401,Transporte (táxi e app),Acompanhar,—,sem ação nesta rodada,,2.0,C
+C-1379,Transporte (táxi e app),Acompanhar,"Ativa, score 30; acompanhar.",Acompanhar,,1.0,C
+C-1529,Transporte (táxi e app),Acompanhar,"Ativa, score 30; acompanhar.",Acompanhar,,0.0,C
+C-0955,Ambulante e feira,Acompanhar,—,sem ação nesta rodada,,0.0,C
+C-0915,Ambulante e feira,Acompanhar,"Ativa, score 30; acompanhar.",Acompanhar,,0.0,C
+C-0151,Transporte (táxi e app),Acompanhar,—,sem ação nesta rodada,,1.0,C
+C-0790,Ambulante e feira,Acompanhar,"Ativa, score 27; acompanhar. Taxa 0,52pp abaixo da curva, mas negociou em jul/26 (citou InfinitePay): não reajustar agora.",Acompanhar,,0.0,C
+C-1375,Transporte (táxi e app),Acompanhar,"Ativa, score 25; acompanhar. Taxa 0,45pp abaixo da curva, mas negociou em jul/26 (citou Cielo): não reajustar agora.",Acompanhar,,0.0,C
+C-1262,Alimentação fora do lar,Acompanhar,"Ativa, score 24; acompanhar.",Acompanhar,,0.0,C
+C-0999,Ambulante e feira,Acompanhar,"Ativa, score 23; acompanhar. Taxa 0,65pp abaixo da curva, mas negociou em mai/26 (citou PagBank): não reajustar agora.",Acompanhar,,0.0,C
+C-0479,Transporte (táxi e app),Acompanhar,"Ativa, score 23; acompanhar.",Acompanhar,,2.0,C
+C-1672,Ambulante e feira,Acompanhar,"Ativa, score 22; acompanhar.",Acompanhar,,0.0,C
+C-0212,Beleza e estética,Acompanhar,"Ativa, score 21; acompanhar. Recebe mais por Pix (R$ 613/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,0.0,C
+C-0310,Beleza e estética,Acompanhar,—,sem ação nesta rodada,,0.0,C
+C-1040,Ambulante e feira,Acompanhar,"Ativa, score 20; acompanhar. Recebe mais por Pix (R$ 94/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,0.0,C
+C-1707,Ambulante e feira,Acompanhar,"Ativa, score 20; acompanhar. Recebe mais por Pix (R$ 198/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,0.0,C
+C-0913,Transporte (táxi e app),Acompanhar,"Ativa, score 11; acompanhar. Recebe mais por Pix (R$ 2.797/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,1.0,C
+C-0732,Alimentação fora do lar,Acompanhar,"Ativa, score 11; acompanhar. Recebe mais por Pix (R$ 162.767/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,1.0,C
+C-0996,Mercearia e minimercado,Acompanhar,"Ativa, score 10; acompanhar. Recebe mais por Pix (R$ 122.171/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,1.0,C
+C-0854,Alimentação fora do lar,Acompanhar,"Ativa, score 9; acompanhar. Recebe mais por Pix (R$ 267.799/mês) do que passa no Tap: oferecer o cartão.",Oferecer o Tap para o Pix que ele recebe,,1.0,C
+C-0959,Alimentação fora do lar,Acompanhar,—,sem ação nesta rodada,,2.0,C

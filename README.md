@@ -17,7 +17,7 @@ Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-m
 | **`examples/relatorio_mensal.ipynb`** | Relatório de performance (mensal, atualizável semanalmente): **Parte A — Conquista** (produtividade/ritmo por colaborador, TPV e receita por safra/vendedor/canal/parceiro) e **Parte B — Carteira** (tamanho, churn, TPV/receita por mês + acumulado, composição). Anexo "sem Pix / só cartão". |
 | **`examples/score.ipynb`** | Como o **score de conta** é calculado: indicadores, régua da mediana, nota mensal, acumulado médio × recente (EWMA), trajetórias e mapa de win-back. |
 | **`examples/lista_semanal.ipynb`** | A **lista de ação por vendedor** (o que chega na segunda): situação de cada conta, motivo, ação sugerida, valor em jogo e prioridade. |
-| **`src/agente.py`** + **`docs/agente_exemplo/`** | O **agente autônomo**: ciclo perceber → medir (D+30) → aprender → decidir → agir → lembrar. Exemplo real da caixa de saída (mensagens de set/26 por vendedor, resumo da liderança e diário). |
+| **`src/agente.py`** + **`docs/agente_exemplo/`** | O **agente autônomo**: ciclo perceber → medir (D+30) → aprender → decidir → agir → lembrar. Exemplo real da caixa de saída de set/26 (resumo diário e lista da semana por vendedor, carteira em planilha, mensagens do agente direto ao comerciante, resumo da liderança e diário). |
 | **`examples/arquitetura.ipynb`** | A "máquina" como **ciclo do agente** (perceber → medir → aprender → decidir → agir → lembrar), hoje × produção, e a saída real de set/26. |
 | **`examples/exemplo_db.ipynb`** | Exemplo de estudo com `db.q("...")` (SQL + pandas). |
 | **`docs/concorrencia.md`** | Concorrência nos segmentos priorizados: taxas públicas (InfinitePay, Stone/Ton, PagBank, Mercado Pago) com fonte e data + o que a base mostra (concorrente citado nas negociações, efeito de recusar desconto) + onde o Jota ganha. |
@@ -73,12 +73,15 @@ Depois, abra os notebooks em `examples/` (VS Code / Jupyter). O `db.q()` lê o c
 - **Acumulado:** `score_acum_medio` (média histórica) e `score_acum_recente` (EWMA, meia-vida 1 mês).
   Classes: **D = nunca passou cartão**; A/B/C = tercis das contas com histórico de cartão.
 - **Lista:** cada conta recebe uma situação (Win-back, Atenção, Reativar cartão, Cross-sell Pix→Tap,
-  Ativar, Reprecificar, Oferecer D0, Proteger, Acompanhar), com motivo em frase, ação sugerida,
+  Ativar, Reprecificar, Oferecer D0, Proteger, Acompanhar), com motivo em frase (no win-back, com o **contexto**:
+  sazonal?, desconto recusado?, maquininha anterior), ação sugerida,
   **valor em jogo** em receita líquida e **prioridade = valor × fator**. Uma lista por vendedor + "sem
   owner" para a liderança distribuir.
 - **Risco ≠ score:** o win-back é marcado pela **queda do TPV cartão** (>60% vs a média dos 2 meses
   anteriores; 97% dessas contas seguem abaixo da metade no mês seguinte). O score mede **valor**; no
   backtest ele ordena bem a receita futura, mas não antecipa quedas.
+- **Trava de preço:** quem negociou taxa nos últimos 6 meses não entra em Reprecificar (recusar desconto leva o TPV a
+  ~37% do nível); o motivo avisa "não reajustar agora".
 - **Holdout:** ~20% das contas acionáveis ficam como controle (sorteio fixo por hash do `conta_id`) e
   não vão para o vendedor. Em D+30, acionadas × holdout mostram o efeito da ação.
 
@@ -91,13 +94,16 @@ A análise vira **operação** sem depender de ninguém. A cada dado novo, `src/
 | **Perceber** | Lê a base até o mês corrente (score + situação de cada conta) e detecta o que **mudou**: contas que entraram em queda forte, que voltaram a só receber Pix, receita em risco. |
 | **Medir (D+30)** | Compara a receita das contas **acionadas** no ciclo anterior com a do **controle** sorteado (holdout), situação por situação. |
 | **Aprender** | Com amostra suficiente (≥ 30 × 10) e efeito claro (\|z\| ≥ 2), recalibra o **fator** de cada situação (quanto a ação muda o resultado). Sem evidência, mantém o fator de partida e diz por quê. |
-| **Decidir** | Prioridade = valor em jogo × fator aprendido; respeita a **capacidade** de cada vendedor (20 contatos) e não repete a mesma conta em seguida. |
-| **Agir** | Escreve a mensagem de cada vendedor (formato WhatsApp), o resumo da liderança com **alertas urgentes** e a lista "sem owner" para distribuir. O controle não é enviado. |
+| **Decidir** | Quem fala com quem. **Vendedor:** o topo da carteira (até 20 contas/semana; prioridade = valor em jogo × fator) — onde o contato humano muda o resultado. **Agente direto:** a cauda que uma mensagem resolve (cross-sell, ativação, reativar cartão, D0), falando com o comerciante no WhatsApp. **Controle:** ~20% sorteado não recebe nada. |
+| **Agir** | **Todo dia** ao vendedor: a carteira por situação (% e ▲▼) + até 3 novidades. **Segunda:** a lista por cliente (só o topo, com motivo, contexto e ação) + a carteira inteira em planilha anexa. **Liderança:** o que mudou, alertas (win-back grande, parceiro que não ativa, conta grande sem dono), o que foi feito e se funcionou. |
 | **Lembrar** | Grava memória (ações, medições, fatores) e um **diário** do que viu, mediu e decidiu. |
 
 - **Roda sozinho e de graça:** `.github/workflows/agente.yml` (GitHub Actions) toda segunda 08:00 e sob demanda. Em
   produção, o gatilho é a chegada do TPV diário (alerta de queda forte no dia seguinte, não no fim do mês).
-- **Exemplo real:** `docs/agente_exemplo/` (set/26): `lideranca.md`, uma mensagem por vendedor e o `diario.md` do replay.
+- **Escala:** a unidade de envio é o **vendedor**, não o cliente — 1 resumo por dia + 1 lista por semana, tenha ele 400 ou
+  80 mil clientes. O que não cabe na agenda humana vai para o agente direto.
+- **Exemplo real:** `docs/agente_exemplo/` (set/26): `lideranca.md`, `<vendedor>_diario.md`, `<vendedor>_semana.md`, a
+  planilha `vendedor_b_carteira.csv`, `agente_direto.md` (o que o comerciante recebe) e o `diario.md` técnico do replay.
 - **Decisão auditável, redação plugável:** a lógica de decisão é código + dados (dá para explicar cada conta). As
   funções `redigir_*` são o ponto onde um LLM entra para escrever e conversar com o vendedor (no Jota, o próprio
   agente de WhatsApp) — sem tirar a decisão do que é medido.
