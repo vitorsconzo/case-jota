@@ -14,7 +14,7 @@ Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-m
 | Arquivo | O que é |
 |---|---|
 | **`docs/Jota_Case_Vitor_v2.pdf`** (+ `.pptx`) | A **apresentação**: diagnóstico → oportunidades → forecast até fev/27 → o agente (ciclo, o que cada um recebe, holdout, AS IS → TO BE, 30/60/90) + anexo de apoio. |
-| **`examples/diagnostico.ipynb`** | Diagnóstico da carteira → 2 dores, oportunidades dimensionadas (Op1 realocar aquisição, Op2 ativar estoque, Op3 expansão, Op D0, Op E reprecificação) e **forecast até fev/27** (horizonte da meta) em dois cenários alternativos (inércia × com ações a partir de dez/26; retenção em receita; sazonalidade de fim de ano e verão por setor). Cada slide tem título-conclusão + "Raciocínio" + "A conta". |
+| **`examples/diagnostico.ipynb`** | Diagnóstico da carteira → 2 dores, oportunidades dimensionadas (Op1 realocar aquisição, Op2 ativar estoque, Op3 expansão com praça-piloto que replica AL, Op D0, Op E reprecificação), preço e win-back (política de desconto invertida, desconto sem retorno, faixa de recuperação) e **forecast até fev/27** (horizonte da meta) em dois cenários alternativos (inércia × com ações a partir de dez/26; retenção em receita; sazonalidade de fim de ano e verão por setor). Cada slide tem título-conclusão + "Raciocínio" + "A conta". |
 | **`examples/relatorio_mensal.ipynb`** | Relatório de performance (mensal, atualizável semanalmente): **Parte A — Conquista** (produtividade/ritmo por colaborador, TPV e receita por safra/vendedor/canal/parceiro) e **Parte B — Carteira** (tamanho, churn, TPV/receita por mês + acumulado, composição). Anexo "sem Pix / só cartão". |
 | **`examples/score.ipynb`** | Como o **score de conta** é calculado: indicadores, régua da mediana, nota mensal, acumulado médio × recente (EWMA), trajetórias e mapa de win-back. |
 | **`examples/lista_semanal.ipynb`** | A **lista de ação por vendedor** (o que chega na segunda): situação de cada conta, motivo, ação sugerida, valor em jogo e prioridade. |
@@ -96,7 +96,7 @@ A análise vira **operação** sem depender de ninguém. A cada dado novo, `src/
 | **Medir (D+30)** | Compara a receita das contas **acionadas** no ciclo anterior com a do **controle** sorteado (holdout), situação por situação. |
 | **Aprender** | Com amostra suficiente (≥ 30 × 10) e efeito claro (\|z\| ≥ 2), recalibra o **fator** de cada situação (quanto a ação muda o resultado). Sem evidência, mantém o fator de partida e diz por quê. |
 | **Decidir** | Quem fala com quem. **Vendedor:** o topo da carteira (até 20 contas/semana; prioridade = valor em jogo × fator) — onde o contato humano muda o resultado. **Agente direto:** a cauda que uma mensagem resolve (cross-sell, ativação, reativar cartão, D0), falando com o comerciante no WhatsApp. **Controle:** ~20% sorteado não recebe nada. |
-| **Agir** | **Todo dia** ao vendedor: a carteira por situação (% e ▲▼) + até 3 novidades. **Segunda:** a lista por cliente (só o topo, com motivo, contexto e ação) + a carteira inteira em planilha anexa. **Liderança:** o que mudou, alertas (win-back grande, parceiro que não ativa, conta grande sem dono), o que foi feito e se funcionou. |
+| **Agir** | **Todo dia** ao vendedor: a carteira por situação (% e ▲▼) + até 3 novidades. **Segunda:** a lista por cliente (só o topo, com motivo, contexto e ação) + a carteira inteira em planilha anexa. **Parceiro (mensal):** seus indicados, % no cartão, remuneração e quem ainda não vende no cartão (ele ajuda a ativar e, no rebate, ganha junto). **Liderança:** o que mudou, alertas (win-back grande, parceiro que não ativa, conta grande sem dono), o que foi feito e se funcionou. |
 | **Lembrar** | Grava memória (ações, medições, fatores) e um **diário** do que viu, mediu e decidiu. |
 
 - **Roda sozinho e de graça:** `.github/workflows/agente.yml` (GitHub Actions) toda segunda 08:00 e sob demanda. Em
@@ -104,7 +104,8 @@ A análise vira **operação** sem depender de ninguém. A cada dado novo, `src/
 - **Escala:** a unidade de envio é o **vendedor**, não o cliente — 1 resumo por dia + 1 lista por semana, tenha ele 400 ou
   80 mil clientes. O que não cabe na agenda humana vai para o agente direto.
 - **Exemplo real:** `docs/agente_exemplo/` (set/26): `lideranca.md`, `<vendedor>_diario.md`, `<vendedor>_semana.md`, a
-  planilha `vendedor_b_carteira.csv`, `agente_direto.md` (o que o comerciante recebe) e o `diario.md` técnico do replay.
+  planilha `vendedor_b_carteira.csv`, `agente_direto.md` (o que o comerciante recebe), `parceiro_abraselal.md` e
+  `parceiro_clubebonus.md` (o que o parceiro recebe) e o `diario.md` técnico do replay.
 - **Decisão auditável, redação plugável:** a lógica de decisão é código + dados (dá para explicar cada conta). As
   funções `redigir_*` são o ponto onde um LLM entra para escrever e conversar com o vendedor (no Jota, o próprio
   agente de WhatsApp) — sem tirar a decisão do que é medido.

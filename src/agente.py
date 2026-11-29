@@ -21,6 +21,8 @@ A cada dado novo, o agente fecha o ciclo:
    - `<vendedor>_semana.md`  : **lista da semana** por cliente (só o topo, com motivo e ação);
    - `<vendedor>_carteira.csv`: a carteira inteira ordenada por prioridade (planilha anexa à mensagem da semana);
    - `agente_direto.csv` + `agente_direto.md`: as mensagens que o agente manda direto aos comerciantes;
+   - `parceiro_<codigo>.md`: **resumo mensal ao parceiro** (indicados, % no cartão, remuneração e quem ainda não
+     vende no cartão — o parceiro ajuda a ativar e, no rebate/overpricing, ganha junto);
    - `lideranca.md`: o que mudou, alertas (win-back grande, parceiro que não ativa, conta grande sem dono), o que
      foi feito e se funcionou — em linguagem de negócio.
 6. **Lembrar:** memória (ações, medições, fatores, último resumo) e um **diário** técnico do que viu, mediu e decidiu.
@@ -305,6 +307,40 @@ def redigir_comerciante(r) -> str:
     return ""
 
 
+def resumo_parceiros(mes: int) -> pd.DataFrame:
+    """Uma linha por parceiro no mês: modelo de remuneração, indicados, ativos no cartão, receita e remuneração."""
+    return q(f"""SELECT invite_code ic, ANY_VALUE(parceiro_tipo) tipo, ANY_VALUE(parceiro_modelo) modelo,
+                        ANY_VALUE(parceiro_regra) regra, COUNT(*) n, SUM(ativo_mes::INT) ativas,
+                        SUM(receita_liquida) receita, SUM(remuneracao_parceiro) remuneracao
+                 FROM cubo WHERE CD_MES = {mes} AND canal = 'Parceiro' GROUP BY 1 ORDER BY n DESC""")
+
+
+def redigir_parceiro(p, g: pd.DataFrame, mes: int) -> str:
+    """Resumo mensal ao parceiro: como estão os indicados dele e quem ele pode ajudar a ativar.
+    Só entram contas acionáveis (o controle sorteado fica fora também aqui)."""
+    ganha_com_tpv = p.modelo in ("Rebate", "Overpricing")          # parceiro recebe % do TPV de cartão
+    linhas = [f"*Fala Tap · seus indicados em {nome_mes(mes)} — {p.ic}*", "",
+              f"- {p.n} indicados · *{p.ativas / p.n:.0%} vendem no cartão* · sua remuneração no mês: *{rs(p.remuneracao)}* "
+              f"({p.regra})."]
+    acao = g[g["grupo"] == "acionar"]
+    parados = acao[acao["situacao"].isin([L.ATIV, L.REAT_PIX, L.CROSS])].sort_values("valor_em_jogo_rs", ascending=False)
+    quedas = acao[acao["situacao"].isin([L.WIN, L.QUEDA])]
+    if len(parados):
+        extra = (f" Se elas ativarem, são ~{rs(parados['valor_em_jogo_rs'].sum())}/mês de receita a mais no Jota"
+                 + (" — e a sua remuneração sobe junto, porque ela é sobre o TPV de cartão." if ganha_com_tpv else "."))
+        linhas.append(f"- 🚀 *{contas(len(parados))} indicadas ainda não vendem no cartão* (abriram a conta ou só recebem Pix)."
+                      + extra)
+        linhas += ["", "*Quem vale um lembrete seu esta semana* (nós também mandamos mensagem):"]
+        for r in parados.head(10).itertuples():
+            linhas.append(f"• {r.conta_id} · {r.segmento} · {CURTO[r.situacao]}")
+        if len(parados) > 10:
+            linhas.append(f"• e mais {len(parados) - 10} na planilha anexa.")
+    if len(quedas):
+        linhas += ["", f"- 🔴 {contas(len(quedas))} indicadas caíram no cartão este mês; o vendedor da praça já está cuidando."]
+    linhas += ["", "_Responda com o nome de quem você já contatou e eu atualizo a lista._"]
+    return "\n".join(linhas) + "\n"
+
+
 def redigir_lideranca(mes: int, sinais: dict, df: pd.DataFrame, medicoes: list[dict],
                       decisoes: list[dict], mem: dict) -> str:
     env = df[(df["canal_acao"] == "vendedor") & (df["grupo"] == "acionar")]
@@ -400,6 +436,15 @@ def agir(mes: int, df: pd.DataFrame, texto_lideranca: str, mem: dict) -> Path:
     for sit, g in ag.groupby("situacao", sort=False):
         exemplos += [f"{MARCA[sit]} *{sit}* — {contas(len(g))}", f"> {g['mensagem'].iloc[0]}", ""]
     (pasta / "agente_direto.md").write_text("\n".join(exemplos), encoding="utf-8")
+    ic = q(f"SELECT conta_id, invite_code ic FROM cubo WHERE CD_MES = {mes} AND canal = 'Parceiro'")
+    dp = df.merge(ic, on="conta_id")
+    for p in resumo_parceiros(mes).itertuples():
+        g = dp[dp["ic"] == p.ic]
+        (pasta / f"parceiro_{L._slug(p.ic)}.md").write_text(redigir_parceiro(p, g, mes), encoding="utf-8")
+        anexo = g[(g["grupo"] == "acionar") & g["situacao"].isin([L.ATIV, L.REAT_PIX, L.CROSS])] \
+            .sort_values("valor_em_jogo_rs", ascending=False)
+        anexo[["conta_id", "segmento", "situacao", "acao_sugerida"]] \
+            .to_csv(pasta / f"parceiro_{L._slug(p.ic)}.csv", index=False, encoding="utf-8-sig")
     (pasta / "lideranca.md").write_text(texto_lideranca, encoding="utf-8")
     mem["ultimo_resumo"] = resumo
     return pasta

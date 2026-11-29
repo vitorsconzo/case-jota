@@ -18,6 +18,10 @@ As negociações da base (`negociacoes`, 114 pedidos de mai–set/26) trazem o *
 
 - **Recusar custa caro:** quando o desconto é **recusado**, o TPV de cartão da conta em set/26 fica em **37%** do nível do
   mês do pedido (mediana); quando é **aprovado**, fica em **108%**. Recusas com InfinitePay citada caem para **28%**.
+- **A política hoje está invertida:** com pedidos parecidos (~0,4 pp), a conta **aprovada** típica rendia **R$ 78/mês** no
+  pedido e a **recusada R$ 434/mês**; entre as contas de ≥ R$ 300/mês, **19 recusadas × 6 aprovadas**. As recusas custaram
+  **~R$ 22 mil/mês** de receita líquida (set × mês do pedido). E **metade das aprovadas (32 de 66) perdeu receita mesmo com o
+  desconto**: o **desconto sem retorno** custa ~R$ 1,8 mil/mês. Detalhe: `examples/diagnostico.ipynb`, slide 22e.
 - O gap é parecido entre concorrentes (~0,5 pp sobre uma taxa média ponderada de ~2,4%): a disputa é de **preço no
   cartão**, e **InfinitePay** é a ameaça mais frequente.
 - `maquininha_anterior` (contas): InfinitePay 407 · Stone/Ton 359 · PagBank 269 · Mercado Pago 247 · Cielo 124 · SumUp
@@ -49,8 +53,8 @@ Platinum 1,70% — **D0** Bronze 2,89% · Prata 2,59% · Ouro 2,39% · Platinum 
   (ABRASELAL + vendedor) ativam bem nos segmentos quentes — é onde a escala do concorrente digital não chega.
 - **Ganha no produto:** o comerciante já **recebe Pix no Jota pelo WhatsApp** (352 contas só-Pix na base). Vender o Tap para
   quem já está dentro é cross-sell com custo de aquisição ~zero — nenhum concorrente tem essa porta de entrada.
-- **Política de preço sugerida:** em vez de recusar e perder (37%) ou aprovar sem critério, **alçada com contrapartida**:
-  igualar até o gap citado (~0,5 pp) só para conta com TPV acima de um piso e mix de cartão alto, condicionado a volume;
+- **Política de preço sugerida:** em vez de recusar e perder (37%) ou aprovar sem critério, **alçada por tamanho de conta, com
+  contrapartida**: igualar até o gap citado (~0,5 pp) só para conta com TPV acima de um piso e mix de cartão alto, condicionado a volume;
   fora disso, oferecer **D0/benefício de produto** em vez de taxa. Medir com holdout (a máquina já faz isso).
 
 ## Fontes (acesso em 28/11/2026)
