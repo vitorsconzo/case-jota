@@ -1,12 +1,18 @@
 *Agente direto — o que o comerciante recebe no WhatsApp*
 
-🔁 *Reativar cartão (voltou pro Pix)* — 7 contas
+🆕 *Ativar no M0 (janela de ativação)* — 106 contas
+> Oi! Bem-vindo ao Fala Tap 👋 Sua conta já está pronta para receber cartão no próprio celular. Quer fazer a primeira venda comigo agora? Te guio em 2 minutos, por aqui mesmo.
+
+🎯 *Ativar no M1 (última chamada)* — 16 contas
+> Oi! Faz um mês que você abriu a conta e ainda não recebeu nenhum cartão pelo Tap. Travou em alguma coisa? Me conta que eu resolvo com você agora.
+
+🔁 *Reativar cartão (voltou pro Pix)* — 6 contas
 > Oi! Notei que este mês você recebeu só Pix, sem vendas no cartão pelo Tap. Aconteceu alguma coisa? Se quiser, te ajudo a voltar a aceitar cartão em 1 minuto.
 
-💳 *Cross-sell Pix→Tap* — 172 contas
-> Oi! Vi que você recebeu R$ 13.617 em Pix pelo Jota este mês. Sabia que dá para aceitar cartão no mesmo celular, sem maquininha? Quer que eu ative o Fala Tap para você agora?
+💳 *Cross-sell Pix→Tap* — 113 contas
+> Oi! Vi que você recebeu R$ 2.336 em Pix pelo Jota este mês. Sabia que dá para aceitar cartão no mesmo celular, sem maquininha? Quer que eu ative o Fala Tap para você agora?
 
-🚀 *Ativar (nunca vendeu)* — 231 contas
+🚀 *Ativar (nunca vendeu)* — 161 contas
 > Oi! Sua conta Fala Tap está pronta, mas ainda não teve a primeira venda no cartão. Posso te mostrar como fazer a primeira agora? Leva 2 minutos.
 
 ⚡ *Oferecer D0* — 71 contas

@@ -11,6 +11,9 @@ A cada dado novo, o agente fecha o ciclo:
 3. **Aprender:** com amostra suficiente e efeito claro (|z| ≥ 2), recalibra o **fator** de cada situação (a
    "chance de a ação do vendedor mudar o resultado"). Sem evidência, mantém o fator de partida e registra o porquê.
 4. **Decidir — quem fala com quem:**
+   - **Ativação primeiro (a janela é o M0):** na base, só ~3% de quem não ativa no mês em que abre a conta ativa depois. Conta nova
+     sem cartão → o **Jota** guia a 1ª venda no WhatsApp; passou o M0 sem ativar → vai para **quem trouxe a venda**
+     (vendedor: entra na lista dele sem disputar capacidade; parceiro: no resumo dele; Ads/indicação: segue com o Jota).
    - **Vendedor (topo):** até `CAPACIDADE` contas por carteira, onde o contato humano muda o resultado
      (prioridade = valor em jogo × fator; lista balanceada; sem repetir a conta no ciclo seguinte).
    - **Agente direto (cauda):** o resto das contas acionáveis em situações que uma mensagem resolve (cross-sell,
@@ -70,12 +73,13 @@ PARCEIRO_MIN_CONTAS = 20 # alerta de parceiro: ≥ 20 afiliados nos 3 meses ante
 PARCEIRO_MAX_ATIV = 0.40 # ...e ativação abaixo de 40%
 NOVIDADES_DIA = 3
 
-SITUACOES_ACAO = [L.WIN, L.QUEDA, L.REAT_PIX, L.REAT, L.CROSS, L.ATIV, L.REPRECO, L.D0, L.PROT]
+SITUACOES_ACAO = [L.ATIV_M0, L.ATIV_M1, L.WIN, L.QUEDA, L.REAT_PIX, L.REAT, L.CROSS, L.ATIV, L.REPRECO, L.D0, L.PROT]
 CAUDA = {L.CROSS, L.ATIV, L.REAT_PIX, L.D0}                 # uma mensagem do agente resolve
 NOVIDADE = {L.WIN: "ligar hoje", L.QUEDA: "checar esta semana", L.REAT_PIX: "voltou a só receber Pix"}
-MARCA = {L.WIN: "🔴", L.QUEDA: "🟠", L.REAT_PIX: "🔁", L.REAT: "🔁", L.CROSS: "💳", L.ATIV: "🚀",
-         L.REPRECO: "🏷️", L.D0: "⚡", L.PROT: "🛡️", L.ACOMP: "👀", L.BAIXA: "·"}
-CURTO = {L.WIN: "Win-back", L.QUEDA: "Atenção", L.REAT_PIX: "Reativar cartão", L.REAT: "Reativar",
+MARCA = {L.ATIV_M0: "🆕", L.ATIV_M1: "🎯", L.WIN: "🔴", L.QUEDA: "🟠", L.REAT_PIX: "🔁", L.REAT: "🔁", L.CROSS: "💳",
+         L.ATIV: "🚀", L.REPRECO: "🏷️", L.D0: "⚡", L.PROT: "🛡️", L.ACOMP: "👀", L.BAIXA: "·"}
+CURTO = {L.ATIV_M0: "Ativar no M0", L.ATIV_M1: "Ativar no M1",
+         L.WIN: "Win-back", L.QUEDA: "Atenção", L.REAT_PIX: "Reativar cartão", L.REAT: "Reativar",
          L.CROSS: "Cross-sell", L.ATIV: "Ativar", L.REPRECO: "Reprecificar", L.D0: "D0",
          L.PROT: "Proteger", L.ACOMP: "Acompanhar", L.BAIXA: "Baixa"}
 nome_mes = L.nome_mes
@@ -224,7 +228,11 @@ def aprender(mem: dict, mes: int) -> list[dict]:
 
 # ------------------------------------------------------------------ 4. decidir
 def decidir(df: pd.DataFrame, mem: dict, mes: int) -> pd.DataFrame:
-    """Marca cada conta com o canal: 'vendedor' (topo), 'agente' (cauda) ou '' (sem ação neste ciclo)."""
+    """Marca cada conta com o canal: 'vendedor' (topo), 'agente' (Jota direto), 'parceiro' ou '' (sem ação).
+
+    Ativação primeiro (é a janela que não volta): no M0 quem age é o Jota; no M1 a conta passa para quem trouxe a
+    venda — vendedor (entra na lista dele fora da disputa por capacidade) ou parceiro; Ads/indicação, sem dono
+    humano, seguem com o Jota. O resto disputa a capacidade do vendedor por valor × fator."""
     df = df.copy()
     df["prioridade"] = (df["valor_em_jogo_rs"] * df["situacao"].map(mem["fatores"]).fillna(0.1)).round(0)
     recentes = {(a["conta_id"], a["situacao"]) for a in mem["acoes"] if a["mes"] >= L._mes_menos(mes, COOLDOWN)}
@@ -232,10 +240,15 @@ def decidir(df: pd.DataFrame, mem: dict, mes: int) -> pd.DataFrame:
                               index=df.index)
     pode = df["situacao"].isin(SITUACOES_ACAO) & (df["grupo"] != "fora") & fora_cooldown
     df["canal_acao"] = ""
-    for _, g in df[pode].groupby("vendedor"):
+    m0 = pode & (df["situacao"] == L.ATIV_M0)
+    m1 = pode & (df["situacao"] == L.ATIV_M1)
+    df.loc[m0, "canal_acao"] = "agente"
+    df.loc[m1, "canal_acao"] = df.loc[m1, "canal"].map({"Vendedor": "vendedor", "Parceiro": "parceiro"}).fillna("agente")
+    for vend, g in df[pode & (df["canal_acao"] == "")].groupby("vendedor"):
+        vagas = max(CAPACIDADE - int(((df["vendedor"] == vend) & (df["canal_acao"] == "vendedor")).sum()), 0)
         topo = (g.sort_values("prioridade", ascending=False)
                   .groupby("situacao", sort=False).head(L.POR_SITUACAO)       # lista balanceada
-                  .sort_values("prioridade", ascending=False).head(CAPACIDADE))
+                  .sort_values("prioridade", ascending=False).head(vagas))
         df.loc[topo.index, "canal_acao"] = "vendedor"
     cauda = pode & (df["canal_acao"] == "") & df["situacao"].isin(CAUDA)
     df.loc[cauda, "canal_acao"] = "agente"
@@ -292,6 +305,12 @@ def redigir_semana(vend: str, g: pd.DataFrame, n_carteira: int, n_agente: int, m
 
 def redigir_comerciante(r) -> str:
     """Mensagem do agente direto ao comerciante (cauda). Ponto de troca por um LLM conversacional."""
+    if r.situacao == L.ATIV_M0:
+        return ("Oi! Bem-vindo ao Fala Tap 👋 Sua conta já está pronta para receber cartão no próprio celular. "
+                "Quer fazer a primeira venda comigo agora? Te guio em 2 minutos, por aqui mesmo.")
+    if r.situacao == L.ATIV_M1:
+        return ("Oi! Faz um mês que você abriu a conta e ainda não recebeu nenhum cartão pelo Tap. "
+                "Travou em alguma coisa? Me conta que eu resolvo com você agora.")
     if r.situacao == L.CROSS:
         return (f"Oi! Vi que você recebeu {rs(r.pix_fim)} em Pix pelo Jota este mês. Sabia que dá para aceitar "
                 "cartão no mesmo celular, sem maquininha? Quer que eu ative o Fala Tap para você agora?")
@@ -323,18 +342,30 @@ def redigir_parceiro(p, g: pd.DataFrame, mes: int) -> str:
               f"- {p.n} indicados · *{p.ativas / p.n:.0%} vendem no cartão* · sua remuneração no mês: *{rs(p.remuneracao)}* "
               f"({p.regra})."]
     acao = g[g["grupo"] == "acionar"]
+    m1 = acao[acao["canal_acao"] == "parceiro"].sort_values("valor_em_jogo_rs", ascending=False)
+    m0 = acao[acao["situacao"] == L.ATIV_M0]
+    if len(m1):
+        linhas += ["", f"🎯 *{contas(len(m1))} que você indicou passaram o 1º mês sem vender no cartão — agora é com você.* "
+                   "Quem não ativa no começo quase nunca ativa depois: vale uma visita para fazer a 1ª venda junto "
+                   f"(~{rs(m1['valor_em_jogo_rs'].sum())}/mês"
+                   + (", e a sua remuneração sobe junto" if ganha_com_tpv else "") + "):"]
+        for r in m1.head(10).itertuples():
+            linhas.append(f"• {r.conta_id} · {r.segmento}")
+        if len(m1) > 10:
+            linhas.append(f"• e mais {len(m1) - 10} na planilha anexa.")
+    if len(m0):
+        linhas += ["", f"🆕 O Jota está guiando a 1ª venda de {contas(len(m0))} que você indicou e abriram conta este mês. "
+                   "Quem não ativar até o fim do mês volta para você."]
     parados = acao[acao["situacao"].isin([L.ATIV, L.REAT_PIX, L.CROSS])].sort_values("valor_em_jogo_rs", ascending=False)
     quedas = acao[acao["situacao"].isin([L.WIN, L.QUEDA])]
     if len(parados):
         extra = (f" Se elas ativarem, são ~{rs(parados['valor_em_jogo_rs'].sum())}/mês de receita a mais no Jota"
                  + (" — e a sua remuneração sobe junto, porque ela é sobre o TPV de cartão." if ganha_com_tpv else "."))
-        linhas.append(f"- 🚀 *{contas(len(parados))} indicadas ainda não vendem no cartão* (abriram a conta ou só recebem Pix)."
-                      + extra)
-        linhas += ["", "*Quem vale um lembrete seu esta semana* (nós também mandamos mensagem):"]
-        for r in parados.head(10).itertuples():
-            linhas.append(f"• {r.conta_id} · {r.segmento} · {CURTO[r.situacao]}")
-        if len(parados) > 10:
-            linhas.append(f"• e mais {len(parados) - 10} na planilha anexa.")
+        linhas += ["", f"🚀 *Outras {contas(len(parados))} indicadas, mais antigas, ainda não vendem no cartão* (abriram a "
+                   "conta há mais tempo ou só recebem Pix)." + extra]
+        linhas.append("Se puder, um lembrete seu (nós também mandamos mensagem): "
+                      + ", ".join(r.conta_id for r in parados.head(5).itertuples())
+                      + (f" e mais {len(parados) - 5} na planilha." if len(parados) > 5 else "."))
     if len(quedas):
         linhas += ["", f"- 🔴 {contas(len(quedas))} indicadas caíram no cartão este mês; o vendedor da praça já está cuidando."]
     linhas += ["", "_Responda com o nome de quem você já contatou e eu atualizo a lista._"]
@@ -373,6 +404,14 @@ def redigir_lideranca(mes: int, sinais: dict, df: pd.DataFrame, medicoes: list[d
     L_.append("")
 
     L_.append("*3. O que foi feito*")
+    a0 = df[(df["situacao"] == L.ATIV_M0) & (df["grupo"] == "acionar") & (df["canal_acao"] != "")]
+    a1 = df[(df["situacao"] == L.ATIV_M1) & (df["grupo"] == "acionar") & (df["canal_acao"] != "")]
+    if len(a0) or len(a1):
+        dono = a1["canal_acao"].value_counts()
+        L_.append(f"- *Ativação (a janela é o 1º mês):* {contas(len(a0))} novas sem cartão com o Jota no WhatsApp; "
+                  f"{contas(len(a1))} passaram o 1º mês sem ativar e foram para quem trouxe: vendedor {dono.get('vendedor', 0)}, "
+                  f"parceiro {dono.get('parceiro', 0)}, Jota {dono.get('agente', 0)} (Ads/indicação, sem dono) — "
+                  f"{rs(a1['valor_em_jogo_rs'].sum())}/mês em jogo.")
     L_.append(f"- *Vendedores:* {contas(len(env))} na lista da semana ({rs(env['valor_em_jogo_rs'].sum())}/mês em jogo): "
               + ", ".join(f"{CURTO[s]} {n}" for s, n in env["situacao"].value_counts().items()) + ".")
     L_.append(f"- *Agente direto (WhatsApp):* {contas(len(ag))} contatadas ({rs(ag['valor_em_jogo_rs'].sum())}/mês "
@@ -422,7 +461,8 @@ def agir(mes: int, df: pd.DataFrame, texto_lideranca: str, mem: dict) -> Path:
         cart = g.sort_values(["ordem", "prioridade"], ascending=[True, False]).copy()
         ctl = cart["grupo"] == "holdout"             # controle: o vendedor não vê motivo nem ação
         cart.loc[ctl, ["motivo", "acao_sugerida"]] = ["—", "sem ação nesta rodada"]
-        cart["quem_age"] = cart["canal_acao"].map({"vendedor": "você", "agente": "agente (WhatsApp)"}).fillna("")
+        cart["quem_age"] = cart["canal_acao"].map({"vendedor": "você", "agente": "agente (WhatsApp)",
+                                                   "parceiro": "parceiro"}).fillna("")
         cart.loc[ctl, "quem_age"] = ""
         cart[["conta_id", "segmento", "situacao", "motivo", "acao_sugerida", "quem_age", "valor_em_jogo_rs",
               "classe_recente"]].to_csv(pasta / f"{s}_carteira.csv", index=False, encoding="utf-8-sig")
@@ -441,8 +481,9 @@ def agir(mes: int, df: pd.DataFrame, texto_lideranca: str, mem: dict) -> Path:
     for p in resumo_parceiros(mes).itertuples():
         g = dp[dp["ic"] == p.ic]
         (pasta / f"parceiro_{L._slug(p.ic)}.md").write_text(redigir_parceiro(p, g, mes), encoding="utf-8")
-        anexo = g[(g["grupo"] == "acionar") & g["situacao"].isin([L.ATIV, L.REAT_PIX, L.CROSS])] \
-            .sort_values("valor_em_jogo_rs", ascending=False)
+        anexo = g[(g["grupo"] == "acionar") & (g["situacao"].isin([L.ATIV, L.REAT_PIX, L.CROSS])
+                                               | (g["canal_acao"] == "parceiro"))] \
+            .sort_values(["ordem", "valor_em_jogo_rs"], ascending=[True, False])
         anexo[["conta_id", "segmento", "situacao", "acao_sugerida"]] \
             .to_csv(pasta / f"parceiro_{L._slug(p.ic)}.csv", index=False, encoding="utf-8-sig")
     (pasta / "lideranca.md").write_text(texto_lideranca, encoding="utf-8")

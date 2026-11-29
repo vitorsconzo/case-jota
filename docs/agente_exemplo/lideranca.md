@@ -15,16 +15,18 @@
 👤 *Conta grande sem dono* — 21 contas sem vendedor com receita ≥ R$ 760/mês (R$ 24.342/mês). Distribuir: C-1791 (R$ 2.843), C-0167 (R$ 1.597), C-0165 (R$ 1.442), C-1074 (R$ 1.292), C-1912 (R$ 1.285).
 
 *3. O que foi feito*
-- *Vendedores:* 65 contas na lista da semana (R$ 56.316/mês em jogo): Reprecificar 17, Win-back 16, Reativar cartão 10, Cross-sell 9, Proteger 6, Ativar 4, Atenção 3.
-- *Agente direto (WhatsApp):* 481 contas contatadas (R$ 37.860/mês em potencial): Ativar 231, Cross-sell 172, D0 71, Reativar cartão 7.
+- *Ativação (a janela é o 1º mês):* 106 contas novas sem cartão com o Jota no WhatsApp; 119 contas passaram o 1º mês sem ativar e foram para quem trouxe: vendedor 10, parceiro 93, Jota 16 (Ads/indicação, sem dono) — R$ 7.865/mês em jogo.
+- *Vendedores:* 66 contas na lista da semana (R$ 53.348/mês em jogo): Win-back 18, Reprecificar 14, Reativar cartão 11, Ativar no M1 10, Cross-sell 5, Proteger 5, Atenção 2, Ativar 1.
+- *Agente direto (WhatsApp):* 473 contas contatadas (R$ 42.761/mês em potencial): Ativar 161, Cross-sell 113, Ativar no M0 106, D0 71, Ativar no M1 16, Reativar cartão 6.
 - *Sem owner:* 15 contas prioritárias em `sem_owner_semana.md` aguardando um dono.
-- *Controle:* 145 contas sorteadas ficaram sem contato, para medir o efeito.
+- *Controle:* 171 contas sorteadas ficaram sem contato, para medir o efeito.
 
 *4. Funcionou?*
-- Ativar (agente direto): as acionadas renderam R$ 1/mês a menos por conta que o controle — ainda *dentro do ruído*.
+- Ativar (agente direto): as acionadas renderam R$ 0/mês a mais por conta que o controle — ainda *dentro do ruído*.
+- Ativar no M0 (agente direto): as acionadas renderam R$ 0/mês a menos por conta que o controle — ainda *dentro do ruído*.
 - Cross-sell (agente direto): as acionadas renderam R$ 0/mês a mais por conta que o controle — ainda *dentro do ruído*.
 - D0 (agente direto): as acionadas renderam R$ 23/mês a mais por conta que o controle — ainda *dentro do ruído*.
-- Reativar cartão (vendedor): as acionadas renderam R$ 0/mês a mais por conta que o controle — ainda *dentro do ruído*.
-- Win-back (vendedor): as acionadas renderam R$ 35/mês a mais por conta que o controle — ainda *dentro do ruído*.
-- Em 7 frentes ainda não há amostra para concluir (precisa de ≥ 30 acionadas e 10 de controle acumuladas).
+- Ativar no M1 (agente direto): as acionadas renderam R$ 0/mês a mais por conta que o controle — ainda *dentro do ruído*.
+- Reativar cartão (vendedor): as acionadas renderam R$ 0/mês a menos por conta que o controle — ainda *dentro do ruído*.
+- Em 10 frentes ainda não há amostra para concluir (precisa de ≥ 30 acionadas e 10 de controle acumuladas).
 - Prioridades: mantidas (sem evidência para mudar).

@@ -73,6 +73,9 @@ Depois, abra os notebooks em `examples/` (VS Code / Jupyter). O `db.q()` lê o c
   não entra como valor; vira a `flag_cross_sell` (Pix recente > cartão recente).
 - **Acumulado:** `score_acum_medio` (média histórica) e `score_acum_recente` (EWMA, meia-vida 1 mês).
   Classes: **D = nunca passou cartão**; A/B/C = tercis das contas com histórico de cartão.
+- **Ativação primeiro (a janela é o M0):** das contas que não ativam no mês em que abrem, só ~3% ativam depois. Por isso
+  a lista começa por **Ativar no M0** (o Jota guia a 1ª venda no WhatsApp) e **Ativar no M1 · última chamada** (a conta
+  passa para quem trouxe a venda: vendedor na lista dele, parceiro no resumo dele; Ads/indicação seguem com o Jota).
 - **Lista:** cada conta recebe uma situação (Win-back, Atenção, Reativar cartão, Cross-sell Pix→Tap,
   Ativar, Reprecificar, Oferecer D0, Proteger, Acompanhar), com motivo em frase (no win-back, com o **contexto**:
   sazonal?, desconto recusado?, maquininha anterior), ação sugerida,
@@ -95,7 +98,7 @@ A análise vira **operação** sem depender de ninguém. A cada dado novo, `src/
 | **Perceber** | Lê a base até o mês corrente (score + situação de cada conta) e detecta o que **mudou**: contas que entraram em queda forte, que voltaram a só receber Pix, receita em risco. |
 | **Medir (D+30)** | Compara a receita das contas **acionadas** no ciclo anterior com a do **controle** sorteado (holdout), situação por situação. |
 | **Aprender** | Com amostra suficiente (≥ 30 × 10) e efeito claro (\|z\| ≥ 2), recalibra o **fator** de cada situação (quanto a ação muda o resultado). Sem evidência, mantém o fator de partida e diz por quê. |
-| **Decidir** | Quem fala com quem. **Vendedor:** o topo da carteira (até 20 contas/semana; prioridade = valor em jogo × fator) — onde o contato humano muda o resultado. **Agente direto:** a cauda que uma mensagem resolve (cross-sell, ativação, reativar cartão, D0), falando com o comerciante no WhatsApp. **Controle:** ~20% sorteado não recebe nada. |
+| **Decidir** | Quem fala com quem. **Ativação primeiro:** conta nova sem cartão → o Jota; passou o M0 sem ativar → quem trouxe a venda (vendedor ou parceiro). **Vendedor:** o topo da carteira (até 20 contas/semana; prioridade = valor em jogo × fator) — onde o contato humano muda o resultado. **Agente direto:** a cauda que uma mensagem resolve (cross-sell, ativação, reativar cartão, D0), falando com o comerciante no WhatsApp. **Controle:** ~20% sorteado não recebe nada. |
 | **Agir** | **Todo dia** ao vendedor: a carteira por situação (% e ▲▼) + até 3 novidades. **Segunda:** a lista por cliente (só o topo, com motivo, contexto e ação) + a carteira inteira em planilha anexa. **Parceiro (mensal):** seus indicados, % no cartão, remuneração e quem ainda não vende no cartão (ele ajuda a ativar e, no rebate, ganha junto). **Liderança:** o que mudou, alertas (win-back grande, parceiro que não ativa, conta grande sem dono), o que foi feito e se funcionou. |
 | **Lembrar** | Grava memória (ações, medições, fatores) e um **diário** do que viu, mediu e decidiu. |
 

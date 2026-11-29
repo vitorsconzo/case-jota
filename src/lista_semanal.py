@@ -6,6 +6,12 @@ e prioridade. A lista de cada vendedor é **agrupada por situação** (da mais u
 menos) e, dentro de cada grupo, ordenada por prioridade.
 
 Situações (uma por conta, na ordem de precedência):
+- **Ativar no M0 (janela)**         : abriu a conta no mês e ainda não vendeu no cartão. Na base, **a ativação
+                                      acontece no M0**: das 421 contas (safras mai–ago) que não ativaram no M0, só 12
+                                      (~3%) ativaram depois (8 no M1) → é a janela.
+                                      Dono: o **Jota** (agente direto no WhatsApp guia a 1ª venda).
+- **Ativar no M1 (última chamada)** : passou o M0 sem vender no cartão. A responsabilidade passa para **quem
+                                      trouxe a venda** (vendedor ou parceiro; Ads/indicação seguem com o Jota).
 - **Win-back (queda forte)**        : ativa no cartão, mas o TPV cartão caiu >60% vs a média dos 2 meses
                                       anteriores. É sinal, não ruído: 97% seguem abaixo da metade no mês seguinte.
 - **Atenção (queda moderada)**      : TPV cartão caiu 30–60% (39% voltam sozinhas → fator menor).
@@ -29,7 +35,7 @@ valor_em_jogo_rs (receita líquida/mês):
 - proteger / acompanhar  → receita líquida recente (média dos 2 últimos meses).
 - cross-sell / reativar-cartão → pelo **tamanho do Pix**: Pix × (cartão/Pix típico de quem usa os dois no segmento)
                            × margem do segmento, limitado ao p90 da receita do segmento.
-- ativar                 → mediana da receita dos ativos do **segmento** (P11).
+- ativar (M0, M1 ou depois) → mediana da receita dos ativos do **segmento** (P11); se já recebe Pix, pelo tamanho do Pix.
 prioridade = valor_em_jogo × fator (probabilidade de a ação da semana mudar o resultado).
 Win-back/Atenção trazem o **contexto** da queda: variação da conta típica do segmento (sazonal?), última negociação
 (desconto recusado/aprovado e concorrente citado) e maquininha anterior.
@@ -72,19 +78,25 @@ WIN, QUEDA, REAT_PIX, REAT, CROSS, ATIV, REPRECO, D0, PROT, ACOMP, BAIXA = (
     "Win-back (queda forte)", "Atenção (queda moderada)", "Reativar cartão (voltou pro Pix)",
     "Reativar (parou de vez)", "Cross-sell Pix→Tap", "Ativar (nunca vendeu)",
     "Reprecificar (abaixo da curva)", "Oferecer D0", "Proteger (saudável)", "Acompanhar", "Baixa prioridade")
+ATIV_M0, ATIV_M1 = "Ativar no M0 (janela de ativação)", "Ativar no M1 (última chamada)"
 
-ORDEM = {s: i for i, s in enumerate([WIN, QUEDA, REAT_PIX, REAT, CROSS, ATIV, REPRECO, D0, PROT, ACOMP, BAIXA])}
-FATOR = {WIN: 1.0, QUEDA: 0.4, REAT_PIX: 0.6, REAT: 0.5, CROSS: 0.5, ATIV: 0.3,
+ORDEM = {s: i for i, s in enumerate([ATIV_M0, ATIV_M1, WIN, QUEDA, REAT_PIX, REAT, CROSS, ATIV, REPRECO, D0,
+                                     PROT, ACOMP, BAIXA])}
+FATOR = {ATIV_M0: 0.6, ATIV_M1: 0.5, WIN: 1.0, QUEDA: 0.4, REAT_PIX: 0.6, REAT: 0.5, CROSS: 0.5, ATIV: 0.3,
          REPRECO: 0.65, D0: 0.65, PROT: 0.15, ACOMP: 0.2, BAIXA: 0.1}
-ACAO = {WIN: "Ligar esta semana: entender a queda", QUEDA: "Contato leve: checar se é sazonal",
+ACAO = {ATIV_M0: "Jota no WhatsApp: guiar a 1ª venda no cartão",
+        ATIV_M1: "Quem trouxe a venda: ir até o cliente e fazer a 1ª venda junto",
+        WIN: "Ligar esta semana: entender a queda", QUEDA: "Contato leve: checar se é sazonal",
         REAT_PIX: "Reativar o Tap (já conhece)", REAT: "Reativar / resgatar",
         CROSS: "Oferecer o Tap (maquininha)", ATIV: "Ativar / entender bloqueio",
         REPRECO: "Propor reajuste de meio gap", D0: "Oferecer recebimento D0",
         PROT: "Relacionamento / fidelizar", ACOMP: "Acompanhar", BAIXA: "—"}
-OPORTUNIDADE = {REAT_PIX, CROSS, ATIV}   # valor em jogo = potencial (mediana do segmento)
+OPORTUNIDADE = {REAT_PIX, CROSS, ATIV, ATIV_M0, ATIV_M1}   # valor em jogo = potencial (mediana do segmento)
 
 
 def _situacao(r) -> str:
+    if r.ativou == 0 and r.idade in (0, 1):      # nunca vendeu no cartão e ainda está na janela (M0) ou logo depois
+        return ATIV_M0 if r.idade == 0 else ATIV_M1
     if r.so_pix_fim == 1:
         return REAT_PIX if r.ativou == 1 else CROSS
     if r.base_ativa_fim == 0:
@@ -170,6 +182,12 @@ def _motivo_base(r) -> str:
     if r.situacao == CROSS:
         return (f"Recebe {_rs(r.pix_fim)} de Pix/mês e nunca passou cartão; se o cartão dele vier para o Tap, "
                 f"~{_rs(v)}/mês (estimado pelo tamanho do Pix).")
+    if r.situacao == ATIV_M0:
+        return (f"Abriu a conta em {nome_mes(r.safra)} e ainda não vendeu no cartão. Na base, só ~3% de quem não ativa "
+                f"no 1º mês ativa depois: a janela é agora (~{_rs(v)}/mês).")
+    if r.situacao == ATIV_M1:
+        return (f"Abriu em {nome_mes(r.safra)} e passou o 1º mês sem vender no cartão: última chamada, agora com quem "
+                f"trouxe a venda (~{_rs(v)}/mês).")
     if r.situacao == ATIV:
         return f"Afiliou e nunca vendeu no cartão; potencial ~{_rs(v)}/mês (mediana do segmento)."
     if r.situacao == REPRECO:
@@ -206,6 +224,8 @@ def montar_lista() -> pd.DataFrame:
                MAX(CASE WHEN rn=1 THEN taxa_vigente_pct END)       taxa_fim,
                MAX(CASE WHEN rn=1 THEN liquidacao END)             liq_fim,
                ANY_VALUE(maquininha_anterior)                      maq_anterior,
+               MAX(CASE WHEN rn=1 THEN M_AFILIACAO END)            idade,      -- 0 = mês em que abriu a conta
+               MIN(CD_SAFRA_AFILIACAO)                             safra,
                AVG(receita_liquida) FILTER (WHERE rn <= 2)         receita_recente,
                -- nível de referência: média dos 2 meses anteriores com cartão, fora do M0 de ativação
                AVG(tpv_cartao)      FILTER (WHERE rn IN (2,3) AND ativo_mes AND M_ATIVACAO >= 1) t_ref,
@@ -249,7 +269,8 @@ def montar_lista() -> pd.DataFrame:
     oport = s.isin(OPORTUNIDADE)
     df.loc[oport, "valor_em_jogo_rs"] = df.loc[oport, "med_seg"].fillna(0)
     # quem já recebe Pix: potencial proporcional ao tamanho (não a mediana do segmento para todos)
-    pelo_pix = s.isin([CROSS, REAT_PIX]) & df["razao_cp"].notna()
+    pelo_pix = (s.isin([CROSS, REAT_PIX]) | (s.isin([ATIV_M0, ATIV_M1]) & (df["pix_fim"].fillna(0) > 0))) \
+        & df["razao_cp"].notna()
     est_pix = (df["pix_fim"].fillna(0) * df["razao_cp"] * df["margem"]).clip(upper=df["teto"])
     df.loc[pelo_pix, "valor_em_jogo_rs"] = est_pix[pelo_pix]
     df["valor_em_jogo_rs"] = df["valor_em_jogo_rs"].round(0)

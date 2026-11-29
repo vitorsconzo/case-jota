@@ -1,20 +1,11 @@
 *Fala Tap · seus indicados em set/26 — ABRASELAL*
 
 - 124 indicados · *87% vendem no cartão* · sua remuneração no mês: *R$ 4.832* (0,10% do TPV de cartão).
-- 🚀 *11 contas indicadas ainda não vendem no cartão* (abriram a conta ou só recebem Pix). Se elas ativarem, são ~R$ 782/mês de receita a mais no Jota — e a sua remuneração sobe junto, porque ela é sobre o TPV de cartão.
 
-*Quem vale um lembrete seu esta semana* (nós também mandamos mensagem):
-• C-0319 · Alimentação fora do lar · Ativar
-• C-1837 · Alimentação fora do lar · Ativar
-• C-1790 · Alimentação fora do lar · Ativar
-• C-0883 · Alimentação fora do lar · Cross-sell
-• C-1204 · Alimentação fora do lar · Cross-sell
-• C-0093 · Alimentação fora do lar · Cross-sell
-• C-0811 · Alimentação fora do lar · Cross-sell
-• C-0286 · Alimentação fora do lar · Cross-sell
-• C-1508 · Alimentação fora do lar · Cross-sell
-• C-0954 · Alimentação fora do lar · Cross-sell
-• e mais 1 na planilha anexa.
+🆕 O Jota está guiando a 1ª venda de 4 contas que você indicou e abriram conta este mês. Quem não ativar até o fim do mês volta para você.
+
+🚀 *Outras 7 contas indicadas, mais antigas, ainda não vendem no cartão* (abriram a conta há mais tempo ou só recebem Pix). Se elas ativarem, são ~R$ 500/mês de receita a mais no Jota — e a sua remuneração sobe junto, porque ela é sobre o TPV de cartão.
+Se puder, um lembrete seu (nós também mandamos mensagem): C-1837, C-1790, C-1204, C-0093, C-1508 e mais 2 na planilha.
 
 - 🔴 4 contas indicadas caíram no cartão este mês; o vendedor da praça já está cuidando.
 
