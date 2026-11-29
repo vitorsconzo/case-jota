@@ -3,7 +3,7 @@
 Análise de Sales Ops sobre a base do case da **Jota** (produto **Fala Tap** — transforma o celular em
 maquininha tap-to-pay). Tudo **roda sobre os dados**: um cubo analítico `conta × mês` alimenta queries
 em SQL (DuckDB), um **score de conta**, a **lista de ação por vendedor** e um **agente** que fecha o ciclo
-sozinho — percebe o que mudou, mede o que funcionou (acionadas × controle), aprende, decide e manda a
+sozinho — pontua cada conta (score), percebe o que mudou, mede o que funcionou (acionadas × controle), aprende, decide e manda a
 mensagem de cada vendedor. Nada de dashboard: a saída é **ação na caixa de entrada**, não um gráfico para alguém abrir.
 
 Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-me*: `TPV cartão × (taxa − custo)
@@ -18,8 +18,8 @@ Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-m
 | **`examples/relatorio_mensal.ipynb`** | Relatório de performance (mensal, atualizável semanalmente): **Parte A — Conquista** (produtividade/ritmo por colaborador, TPV e receita por safra/vendedor/canal/parceiro) e **Parte B — Carteira** (tamanho, churn, TPV/receita por mês + acumulado, composição). Anexo "sem Pix / só cartão". |
 | **`examples/score.ipynb`** | Como o **score de conta** é calculado: indicadores, régua da mediana, nota mensal, acumulado médio × recente (EWMA), trajetórias e mapa de win-back. |
 | **`examples/lista_semanal.ipynb`** | A **lista de ação por vendedor** (o que chega na segunda): situação de cada conta, motivo, ação sugerida, valor em jogo e prioridade. |
-| **`src/agente.py`** + **`docs/agente_exemplo/`** | O **agente autônomo**: ciclo perceber → medir (D+30) → aprender → decidir → agir → lembrar. Exemplo real da caixa de saída de set/26 (resumo diário e lista da semana por vendedor, carteira em planilha, mensagens do agente direto ao comerciante, resumo da liderança e diário). |
-| **`examples/arquitetura.ipynb`** | A "máquina" como **ciclo do agente** (perceber → medir → aprender → decidir → agir → lembrar), o **AS IS → TO BE** (MVP de custo zero × como deve operar no Jota) e a saída real de set/26. |
+| **`src/agente.py`** + **`docs/agente_exemplo/`** | O **agente autônomo**: ciclo **pontuar (score)** → perceber → medir (D+30) → aprender → decidir → agir → lembrar. Exemplo real da caixa de saída de set/26 (score de cada conta, resumo diário e lista da semana por vendedor, carteira em planilha, mensagens do agente direto ao comerciante, resumo da liderança e diário). |
+| **`examples/arquitetura.ipynb`** | A "máquina" como **ciclo do agente** (pontuar → perceber → medir → aprender → decidir → agir → lembrar), o **AS IS → TO BE** (MVP de custo zero × como deve operar no Jota) e a saída real de set/26. |
 | **`examples/exemplo_db.ipynb`** | Exemplo de estudo com `db.q("...")` (SQL + pandas). |
 | **`docs/concorrencia.md`** | Concorrência nos segmentos priorizados: taxas públicas (InfinitePay, Stone/Ton, PagBank, Mercado Pago) com fonte e data + o que a base mostra (concorrente citado nas negociações, efeito de recusar desconto) + onde o Jota ganha. |
 | **`docs/GLOSSARIO.md`** | Dicionário das colunas do cubo + queries dos indicadores. |
@@ -35,7 +35,7 @@ src/
   diagnostics.py   # tabelas-base do diagnóstico
   score.py         # score de conta: nota mensal + acumulado médio e recente (EWMA)
   lista_semanal.py # lista de ação por vendedor a partir do score + estado da conta
-  agente.py        # agente: perceber → medir D+30 → aprender → decidir → agir → lembrar
+  agente.py        # agente: pontuar (score) → perceber → medir D+30 → aprender → decidir → agir → lembrar
 .github/workflows/ # agente.yml: roda o agente toda segunda (GitHub Actions, gratuito)
 sql/               # queries de estudo comentadas (indicadores, temporais, conquista_carteira, ritmo)
 docs/              # apresentação (pdf/pptx), GLOSSARIO.md, concorrencia.md, agente_exemplo/
@@ -102,7 +102,8 @@ A análise vira **operação** sem depender de ninguém. A cada dado novo, `src/
 
 | Etapa | O que faz |
 |---|---|
-| **Perceber** | Lê a base até o mês corrente (score + situação de cada conta) e detecta o que **mudou**: contas que entraram em queda forte, que voltaram a só receber Pix, receita em risco. |
+| **Pontuar** (primeiro) | Lê a base até o mês corrente (sem olhar o futuro) e calcula o **score** de cada conta: nota mensal → acumulado → classe A/B/C/D + flag de cross-sell. Grava `score_contas.csv` e compara a classe com o ciclo anterior (quem subiu, quem caiu). Tudo depois usa esse score. |
+| **Perceber** | Com o score pronto, monta a situação de cada conta e detecta o que **mudou**: contas que entraram em queda forte, que voltaram a só receber Pix, receita em risco. |
 | **Medir (D+30)** | Compara a receita das contas **acionadas** no ciclo anterior com a do **controle** sorteado (holdout), situação por situação. |
 | **Aprender** | Com amostra suficiente (≥ 30 × 10) e efeito claro (\|z\| ≥ 2), recalibra o **fator** de cada situação (quanto a ação muda o resultado). Sem evidência, mantém o fator de partida e diz por quê. |
 | **Decidir** | Quem fala com quem. **Valor em jogo × fator define a ordem; o score define o canal:** classe A/B no histórico vai para o vendedor (no win-back de set/26, A/B são 66 de 111 contas e 96% do valor em jogo), C/D para o Jota direto. **Ativação primeiro:** conta nova sem cartão → o Jota; passou o M0 sem ativar → quem trouxe a venda (vendedor ou parceiro). **Vendedor:** o topo da carteira (até 20 contas/semana; prioridade = valor em jogo × fator) — onde o contato humano muda o resultado. **Agente direto:** a cauda que uma mensagem resolve (cross-sell, ativação, reativar cartão, D0), falando com o comerciante no WhatsApp. **Controle:** ~20% sorteado não recebe nada. |
@@ -113,7 +114,7 @@ A análise vira **operação** sem depender de ninguém. A cada dado novo, `src/
   produção, o gatilho é a chegada do TPV diário (alerta de queda forte no dia seguinte, não no fim do mês).
 - **Escala:** a unidade de envio é o **vendedor**, não o cliente — 1 resumo por dia + 1 lista por semana, tenha ele 400 ou
   80 mil clientes. O que não cabe na agenda humana vai para o agente direto.
-- **Exemplo real:** `docs/agente_exemplo/` (set/26): `lideranca.md`, `<vendedor>_diario.md`, `<vendedor>_semana.md`, a
+- **Exemplo real:** `docs/agente_exemplo/` (set/26): `score_contas.csv` (o score de cada conta, produto do 1º passo), `lideranca.md`, `<vendedor>_diario.md`, `<vendedor>_semana.md`, a
   planilha `vendedor_b_carteira.csv`, `agente_direto.md` (o que o comerciante recebe), `parceiro_abraselal.md` e
   `parceiro_clubebonus.md` (o que o parceiro recebe) e o `diario.md` técnico do replay.
 - **Decisão auditável, redação plugável:** a lógica de decisão é código + dados (dá para explicar cada conta). As

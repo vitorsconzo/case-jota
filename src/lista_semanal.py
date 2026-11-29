@@ -216,9 +216,11 @@ def _holdout(conta_id: str) -> bool:
     return h % 100 < HOLDOUT_PCT
 
 
-def montar_lista() -> pd.DataFrame:
-    mensal, _, _ = nota_mensal()
-    acc = consolidar(mensal)                 # score por conta (+ segmento/canal/vendedor)
+def montar_lista(acc: pd.DataFrame | None = None) -> pd.DataFrame:
+    """`acc` = score por conta já calculado (o agente pontua primeiro e passa aqui); sem ele, calcula na hora."""
+    if acc is None:
+        mensal, _, _ = nota_mensal()
+        acc = consolidar(mensal)             # score por conta (+ segmento/canal/vendedor)
     mesf = int(q("SELECT MAX(CD_MES) m FROM cubo")["m"][0])
 
     est = q("""

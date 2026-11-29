@@ -20,6 +20,6 @@
 🚀 *Outras 66 contas indicadas, mais antigas, ainda não vendem no cartão* (abriram a conta há mais tempo ou só recebem Pix). Se elas ativarem, são ~R$ 2.276/mês de receita a mais no Jota.
 Se puder, um lembrete seu (nós também mandamos mensagem): C-0818, C-0848, C-1584, C-0033, C-0155 e mais 61 na planilha.
 
-- 🔴 5 contas indicadas caíram no cartão este mês; o vendedor da praça já está cuidando.
+- 🔴 5 contas indicadas caíram no cartão este mês; nós já estamos cuidando (vendedor ou Jota).
 
 _Responda com o nome de quem você já contatou e eu atualizo a lista._

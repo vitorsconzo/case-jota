@@ -2,11 +2,15 @@
 
 ## Ciclo jun/26
 
+**Pontuei:** score de 1136 contas → A 264 · B 259 · C 268 · D 345; 0 subiram e 0 caíram de classe desde o ciclo anterior.
+
 **Vi:** 1136 contas; 0 novas quedas fortes, 0 voltas ao Pix; R$ 16.758/mês em risco; 0 parceiro(s) abaixo de 40% de ativação.
 
 **Fiz:** 70 contas para 4 carteiras (R$ 60.567/mês) + 399 contatos diretos do agente; 114 no controle.
 
 ## Ciclo jul/26
+
+**Pontuei:** score de 1412 contas → A 306 · B 306 · C 307 · D 493; 69 subiram e 40 caíram de classe desde o ciclo anterior.
 
 **Vi:** 1412 contas; 30 novas quedas fortes, 16 voltas ao Pix; R$ 22.876/mês em risco; 0 parceiro(s) abaixo de 40% de ativação.
 
@@ -18,6 +22,8 @@
 
 ## Ciclo ago/26
 
+**Pontuei:** score de 1735 contas → A 362 · B 366 · C 364 · D 643; 97 subiram e 66 caíram de classe desde o ciclo anterior.
+
 **Vi:** 1735 contas; 53 novas quedas fortes, 13 voltas ao Pix; R$ 41.690/mês em risco; 1 parceiro(s) abaixo de 40% de ativação.
 
 **Medi (D+30 do ciclo anterior, Δ receita acionadas − controle, ±2 erros-padrão):** agente/Atenção n=7×0; agente/Ativar n=63×14 Δ=-1±2; agente/Ativar no M0 n=115×38 Δ=-1±3; agente/Ativar no M1 n=15×4 Δ=+0±0; agente/Cross-sell n=72×11 Δ=+1±2; agente/D0 n=64×13 Δ=-43±90; agente/Reativar cartão n=11×5 Δ=+0±0; agente/Win-back n=6×2 Δ=-1±2; parceiro/Ativar no M1 n=21×4 Δ=+3±6; vendedor/Atenção n=11×4 Δ=-188±290; vendedor/Ativar no M1 n=9×2 Δ=+0±1; vendedor/Proteger n=17×2 Δ=-1511±3110; vendedor/Reprecificar n=16×3 Δ=+510±704; vendedor/Win-back n=11×5 Δ=-40±56.
@@ -27,6 +33,8 @@
 **Fiz:** 67 contas para 4 carteiras (R$ 57.154/mês) + 498 contatos diretos do agente; 178 no controle.
 
 ## Ciclo set/26
+
+**Pontuei:** score de 2000 contas → A 405 · B 405 · C 406 · D 784; 68 subiram e 89 caíram de classe desde o ciclo anterior.
 
 **Vi:** 2000 contas; 60 novas quedas fortes, 15 voltas ao Pix; R$ 38.996/mês em risco; 1 parceiro(s) abaixo de 40% de ativação.
 

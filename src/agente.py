@@ -2,10 +2,14 @@
 
 A cada dado novo, o agente fecha o ciclo:
 
-    PERCEBER → MEDIR (D+30) → APRENDER → DECIDIR → AGIR → LEMBRAR
+    PONTUAR → PERCEBER → MEDIR (D+30) → APRENDER → DECIDIR → AGIR → LEMBRAR
 
-1. **Perceber:** lê a base até o mês corrente (score + situação de cada conta, via `lista_semanal`) e
-   detecta o que **mudou** desde o ciclo anterior (contas que entraram em queda forte, voltaram pro Pix...).
+0. **Pontuar (o produto vem primeiro):** lê a base até o mês corrente (sem olhar o futuro) e calcula o **score** de
+   cada conta (`src/score.py`: nota mensal → acumulado histórico e recente → classe A/B/C/D + flag de cross-sell).
+   Grava `score_contas.csv` na caixa de saída e compara a classe com a do ciclo anterior (quem subiu, quem caiu).
+   Tudo o que vem depois usa esse score.
+1. **Perceber:** com o score pronto, monta a situação de cada conta (via `lista_semanal`) e detecta o que **mudou**
+   desde o ciclo anterior (contas que entraram em queda forte, voltaram pro Pix...).
 2. **Medir (D+30):** compara a receita das contas **acionadas** no ciclo anterior com a do **controle** sorteado
    (mesma situação, mesmo canal). A diferença é o efeito da ação.
 3. **Aprender:** com amostra suficiente e efeito claro (|z| ≥ 2), recalibra o **fator** de cada situação (a
@@ -55,6 +59,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from db import q, recortar          # noqa: E402
 import lista_semanal as L           # noqa: E402
+from score import nota_mensal, consolidar  # noqa: E402
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -112,14 +117,15 @@ def meses_da_base() -> list[int]:
 
 # ------------------------------------------------------------------ memória
 def memoria_nova() -> dict:
-    return {"ultimo_mes": None, "fatores": dict(L.FATOR), "ultima_situacao": {}, "ultimo_resumo": {},
-            "acoes": [], "medicoes": [], "aprendizado": [], "ciclos": []}
+    return {"ultimo_mes": None, "fatores": dict(L.FATOR), "ultima_situacao": {}, "ultima_classe": {},
+            "ultimo_resumo": {}, "acoes": [], "medicoes": [], "aprendizado": [], "ciclos": []}
 
 
 def carregar() -> dict:
     if MEM.exists():
         mem = json.loads(MEM.read_text(encoding="utf-8"))
         mem.setdefault("ultimo_resumo", {})
+        mem.setdefault("ultima_classe", {})
         return mem
     return memoria_nova()
 
@@ -129,10 +135,31 @@ def salvar(mem: dict) -> None:
     MEM.write_text(json.dumps(mem, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-# ------------------------------------------------------------------ 1. perceber
-def perceber(mes: int, mem: dict) -> tuple[pd.DataFrame, dict]:
+# ------------------------------------------------------------------ 0. pontuar (o score vem primeiro)
+VALOR_CLASSE = {"A": 3, "B": 2, "C": 1, "D": 0}
+
+
+def pontuar(mes: int, mem: dict) -> tuple[pd.DataFrame, dict]:
+    """Calcula o score de cada conta só com dados até `mes` e compara a classe com a do ciclo anterior."""
     recortar(mes)
-    df = L.montar_lista()
+    mensal, _, _ = nota_mensal()
+    acc = consolidar(mensal)
+    antes = acc["conta_id"].map(mem.get("ultima_classe", {}))
+    agora = acc["classe_recente"].astype(str)
+    tem = antes.notna()
+    v_agora, v_antes = agora.map(VALOR_CLASSE).astype(float), antes.map(VALOR_CLASSE).astype(float)
+    subiu = tem & (v_agora > v_antes)
+    caiu = tem & (v_agora < v_antes)
+    sinais = {"classes": {k: int(v) for k, v in agora.value_counts().reindex(list("ABCD"), fill_value=0).items()},
+              "subiram_classe": int(subiu.sum()), "cairam_classe": int(caiu.sum()),
+              "cairam_de_ab": int((caiu & antes.isin(["A", "B"])).sum())}
+    return acc, sinais
+
+
+# ------------------------------------------------------------------ 1. perceber
+def perceber(mes: int, mem: dict, acc: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+    """Com o score pronto, monta a situação de cada conta e vê o que mudou desde o ciclo anterior."""
+    df = L.montar_lista(acc)
     df["situacao_antes"] = df["conta_id"].map(mem.get("ultima_situacao", {}))
     df["novidade"] = df["situacao_antes"].notna() & (df["situacao"] != df["situacao_antes"]) \
         & df["situacao"].isin(NOVIDADE)
@@ -384,7 +411,7 @@ def redigir_parceiro(p, g: pd.DataFrame, mes: int) -> str:
                       + ", ".join(r.conta_id for r in parados.head(5).itertuples())
                       + (f" e mais {len(parados) - 5} na planilha." if len(parados) > 5 else "."))
     if len(quedas):
-        linhas += ["", f"- 🔴 {contas(len(quedas))} indicadas caíram no cartão este mês; o vendedor da praça já está cuidando."]
+        linhas += ["", f"- 🔴 {contas(len(quedas))} indicadas caíram no cartão este mês; nós já estamos cuidando (vendedor ou Jota)."]
     linhas += ["", "_Responda com o nome de quem você já contatou e eu atualizo a lista._"]
     return "\n".join(linhas) + "\n"
 
@@ -401,6 +428,10 @@ def redigir_lideranca(mes: int, sinais: dict, df: pd.DataFrame, medicoes: list[d
     L_ = [f"*Fala Tap · resumo do agente — {nome_mes(mes)}*", ""]
 
     L_.append("*1. O que mudou*")
+    cl = sinais["classes"]
+    mov = (f"; desde o último ciclo, {sinais['subiram_classe']} subiram e {sinais['cairam_classe']} caíram de classe "
+           f"({sinais['cairam_de_ab']} saíram de A/B)") if mem.get("ultima_classe") else ""
+    L_.append(f"- *Score da carteira:* A {cl['A']} · B {cl['B']} · C {cl['C']} · D {cl['D']} (D = nunca passou cartão){mov}.")
     L_.append(f"- {contas(sinais['novos_winback'])} entraram em queda forte no cartão e "
               f"{sinais['novos_volta_pix']} voltaram a só receber Pix desde o último ciclo.")
     L_.append(f"- Receita em risco (quedas forte e moderada): *{rs(sinais['receita_em_risco'])}/mês*.")
@@ -472,6 +503,11 @@ def agir(mes: int, df: pd.DataFrame, texto_lideranca: str, mem: dict) -> Path:
     pasta.mkdir(parents=True, exist_ok=True)
     for f in list(pasta.glob("*.md")) + list(pasta.glob("*.csv")):
         f.unlink()
+    # o produto do passo 0: o score de cada conta neste mês (base das decisões abaixo)
+    df[["conta_id", "vendedor", "canal", "segmento", "score_acum_medio", "score_acum_recente", "classe_medio",
+        "classe_recente", "flag_cross_sell", "situacao", "canal_acao"]] \
+        .sort_values("score_acum_medio", ascending=False).round(1) \
+        .to_csv(pasta / "score_contas.csv", index=False, encoding="utf-8-sig")
     resumo = {}
     for vend, g in df.groupby("vendedor"):
         s = slug(vend)
@@ -526,7 +562,10 @@ def registrar_acoes(mem: dict, df: pd.DataFrame, mes: int) -> None:
 def escrever_diario(mes: int, sinais: dict, df: pd.DataFrame, medicoes: list[dict], decisoes: list[dict]) -> str:
     vend = df[(df["canal_acao"] == "vendedor") & (df["grupo"] == "acionar")]
     ag = df[(df["canal_acao"] == "agente") & (df["grupo"] == "acionar")]
+    cl = sinais["classes"]
     partes = [f"## Ciclo {nome_mes(mes)}",
+              f"**Pontuei:** score de {sinais['contas']} contas → A {cl['A']} · B {cl['B']} · C {cl['C']} · D {cl['D']}; "
+              f"{sinais['subiram_classe']} subiram e {sinais['cairam_classe']} caíram de classe desde o ciclo anterior.",
               f"**Vi:** {sinais['contas']} contas; {sinais['novos_winback']} novas quedas fortes, "
               f"{sinais['novos_volta_pix']} voltas ao Pix; {rs(sinais['receita_em_risco'])}/mês em risco; "
               f"{len(sinais['parceiros'])} parceiro(s) abaixo de {PARCEIRO_MAX_ATIV:.0%} de ativação."]
@@ -548,7 +587,9 @@ def escrever_diario(mes: int, sinais: dict, df: pd.DataFrame, medicoes: list[dic
 
 
 def ciclo(mes: int, mem: dict) -> dict:
-    df, sinais = perceber(mes, mem)
+    acc, sinais_score = pontuar(mes, mem)          # 0. o score vem primeiro: tudo depois usa ele
+    df, sinais = perceber(mes, mem, acc)
+    sinais.update(sinais_score)
     medicoes = medir(mes, mem)
     mem["medicoes"].extend(medicoes)
     decisoes = aprender(mem, mes)
@@ -558,6 +599,7 @@ def ciclo(mes: int, mem: dict) -> dict:
     pasta = agir(mes, df, texto, mem)
     registrar_acoes(mem, df, mes)
     mem["ultima_situacao"] = dict(zip(df["conta_id"], df["situacao"]))
+    mem["ultima_classe"] = dict(zip(acc["conta_id"], acc["classe_recente"].astype(str)))
     mem["ultimo_mes"] = mes
     diario = escrever_diario(mes, sinais, df, medicoes, decisoes)
     mem["ciclos"].append({"mes": mes,

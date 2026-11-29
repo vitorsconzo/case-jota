@@ -1,0 +1,2001 @@
+﻿conta_id,vendedor,canal,segmento,score_acum_medio,score_acum_recente,classe_medio,classe_recente,flag_cross_sell,situacao,canal_acao
+C-1197,Vendedor A,Vendedor,Material de construção,89.5,86.9,A,A,True,Atenção (queda moderada),
+C-1235,Vendedor C,Vendedor,Joalheria e ótica,88.6,90.1,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-0822,Vendedor A,Parceiro,Material de construção,87.6,87.7,A,A,False,Proteger (saudável),
+C-1385,Vendedor A,Vendedor,Saúde e clínicas,87.4,86.1,A,A,False,Atenção (queda moderada),
+C-1801,Vendedor A,Parceiro,Material de construção,87.2,88.6,A,A,False,Proteger (saudável),vendedor
+C-1422,Vendedor A,Parceiro,Material de construção,86.1,87.4,A,A,False,Proteger (saudável),
+C-1602,Vendedor C,Vendedor,Mercearia e minimercado,86.1,87.2,A,A,False,Proteger (saudável),
+C-0167,sem owner,Indicação de cliente,Varejo de vestuário,85.8,88.0,A,A,False,Proteger (saudável),
+C-0128,Vendedor B,Vendedor,Serviços automotivos,85.6,86.9,A,A,False,Proteger (saudável),
+C-1996,Vendedor A,Vendedor,Serviços automotivos,85.6,87.0,A,A,False,Proteger (saudável),
+C-0068,Vendedor B,Vendedor,Serviços automotivos,85.4,87.4,A,A,False,Proteger (saudável),
+C-1927,Vendedor C,Vendedor,Material de construção,84.9,84.8,A,A,False,Proteger (saudável),vendedor
+C-0498,Vendedor B,Vendedor,Mercearia e minimercado,84.7,86.6,A,A,False,Proteger (saudável),
+C-0490,sem owner,Ads,Saúde e clínicas,84.4,84.9,A,A,False,Proteger (saudável),
+C-1282,Vendedor C,Parceiro,Alimentação fora do lar,84.4,83.5,A,A,True,Proteger (saudável),vendedor
+C-1314,Vendedor C,Vendedor,Material de construção,84.4,83.5,A,A,False,Proteger (saudável),
+C-1618,Vendedor C,Vendedor,Material de construção,84.3,85.3,A,A,False,Proteger (saudável),vendedor
+C-1729,Vendedor B,Vendedor,Saúde e clínicas,84.3,85.4,A,A,False,Proteger (saudável),
+C-1899,Vendedor C,Vendedor,Mercearia e minimercado,84.2,83.9,A,A,False,Proteger (saudável),vendedor
+C-1897,Vendedor C,Vendedor,Mercearia e minimercado,84.2,84.1,A,A,False,Proteger (saudável),
+C-0450,Vendedor A,Vendedor,Alimentação fora do lar,84.2,85.0,A,A,False,Proteger (saudável),
+C-0356,Vendedor A,Vendedor,Varejo de vestuário,84.0,84.2,A,A,False,Proteger (saudável),vendedor
+C-0771,Vendedor A,Vendedor,Beleza e estética,84.0,83.6,A,A,False,Proteger (saudável),
+C-0733,Vendedor B,Vendedor,Saúde e clínicas,83.8,87.3,A,A,False,Proteger (saudável),vendedor
+C-1424,Vendedor A,Parceiro,Mercearia e minimercado,83.7,86.3,A,A,False,Proteger (saudável),
+C-0216,Vendedor B,Vendedor,Varejo de vestuário,83.6,84.5,A,A,False,Proteger (saudável),vendedor
+C-0895,Vendedor A,Parceiro,Joalheria e ótica,83.5,83.5,A,A,False,Proteger (saudável),
+C-1876,Vendedor A,Vendedor,Saúde e clínicas,83.3,84.3,A,A,False,Proteger (saudável),vendedor
+C-1441,Vendedor A,Parceiro,Mercearia e minimercado,83.3,83.3,A,A,False,Proteger (saudável),
+C-0299,sem owner,Ads,Saúde e clínicas,83.2,84.4,A,A,False,Proteger (saudável),vendedor
+C-0605,Vendedor B,Vendedor,Varejo de vestuário,83.0,80.2,A,A,True,Proteger (saudável),
+C-1462,Vendedor A,Parceiro,Material de construção,83.0,82.3,A,A,False,Proteger (saudável),
+C-0547,Vendedor A,Vendedor,Saúde e clínicas,82.6,83.3,A,A,False,Proteger (saudável),
+C-0200,Vendedor C,Parceiro,Alimentação fora do lar,82.4,84.3,A,A,False,Proteger (saudável),
+C-0367,Vendedor B,Vendedor,Material de construção,82.4,83.4,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1509,Vendedor A,Vendedor,Saúde e clínicas,82.4,83.5,A,A,False,Proteger (saudável),
+C-0681,Vendedor A,Vendedor,Alimentação fora do lar,82.4,82.1,A,A,False,Proteger (saudável),
+C-0582,Vendedor C,Vendedor,Material de construção,82.3,84.4,A,A,False,Proteger (saudável),vendedor
+C-0027,Vendedor A,Parceiro,Varejo de vestuário,82.2,84.0,A,A,False,Proteger (saudável),
+C-0971,Vendedor B,Vendedor,Varejo de vestuário,82.1,83.5,A,A,False,Proteger (saudável),vendedor
+C-0814,Vendedor A,Parceiro,Joalheria e ótica,82.1,83.2,A,A,False,Proteger (saudável),
+C-1773,Vendedor A,Parceiro,Material de construção,81.9,83.3,A,A,False,Proteger (saudável),
+C-0481,Vendedor C,Vendedor,Saúde e clínicas,81.9,83.4,A,A,False,Proteger (saudável),
+C-0285,Vendedor A,Parceiro,Material de construção,81.8,82.7,A,A,False,Proteger (saudável),
+C-0585,Vendedor B,Vendedor,Mercearia e minimercado,81.7,81.7,A,A,False,Proteger (saudável),
+C-1774,Vendedor A,Vendedor,Saúde e clínicas,81.6,79.3,A,A,False,Atenção (queda moderada),
+C-0723,Vendedor B,Vendedor,Saúde e clínicas,81.4,82.1,A,A,False,Reprecificar (abaixo da curva),
+C-1906,Vendedor C,Parceiro,Alimentação fora do lar,81.4,84.0,A,A,False,Proteger (saudável),
+C-1241,Vendedor A,Vendedor,Saúde e clínicas,81.2,80.2,A,A,False,Proteger (saudável),
+C-1603,sem owner,Ads,Saúde e clínicas,81.2,82.1,A,A,False,Proteger (saudável),
+C-1573,Vendedor C,Parceiro,Alimentação fora do lar,81.1,81.3,A,A,False,Proteger (saudável),
+C-0121,Vendedor C,Parceiro,Alimentação fora do lar,81.1,82.6,A,A,False,Proteger (saudável),vendedor
+C-1478,Vendedor C,Vendedor,Serviços automotivos,81.0,81.0,A,A,True,Proteger (saudável),
+C-1854,Vendedor B,Vendedor,Mercearia e minimercado,80.8,82.1,A,A,False,Proteger (saudável),
+C-1439,Vendedor C,Vendedor,Material de construção,80.8,84.0,A,A,False,Proteger (saudável),
+C-0867,Vendedor A,Vendedor,Material de construção,80.8,83.2,A,A,False,Proteger (saudável),
+C-1427,sem owner,Ads,Mercearia e minimercado,80.8,80.7,A,A,False,Proteger (saudável),
+C-0523,Vendedor A,Vendedor,Transporte (táxi e app),80.7,81.2,A,A,False,Proteger (saudável),
+C-1481,Vendedor B,Vendedor,Serviços automotivos,80.6,76.3,A,A,False,Win-back (queda forte),vendedor
+C-1993,Vendedor A,Parceiro,Saúde e clínicas,80.5,81.5,A,A,False,Proteger (saudável),
+C-1944,Vendedor A,Vendedor,Material de construção,80.5,80.5,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1094,Vendedor A,Parceiro,Joalheria e ótica,80.5,81.8,A,A,False,Proteger (saudável),
+C-0148,Vendedor C,Vendedor,Saúde e clínicas,80.4,82.9,A,A,False,Proteger (saudável),
+C-1071,Vendedor A,Vendedor,Saúde e clínicas,80.2,83.5,A,A,False,Proteger (saudável),
+C-0371,sem owner,Ads,Material de construção,80.2,80.6,A,A,False,Proteger (saudável),
+C-0064,Vendedor A,Vendedor,Alimentação fora do lar,80.2,79.8,A,A,False,Proteger (saudável),
+C-1924,Vendedor A,Parceiro,Mercearia e minimercado,79.8,79.8,A,A,False,Proteger (saudável),
+C-0408,sem owner,Ads,Material de construção,79.8,81.1,A,A,False,Proteger (saudável),
+C-1975,Vendedor C,Vendedor,Joalheria e ótica,79.8,80.6,A,A,False,Proteger (saudável),
+C-0766,Vendedor C,Vendedor,Alimentação fora do lar,79.7,79.7,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-0003,Vendedor A,Vendedor,Joalheria e ótica,79.6,80.9,A,A,False,Reprecificar (abaixo da curva),
+C-0589,Vendedor C,Vendedor,Alimentação fora do lar,79.6,81.4,A,A,False,Proteger (saudável),
+C-1791,sem owner,Ads,Serviços automotivos,79.5,80.5,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1074,sem owner,Ads,Material de construção,79.5,79.4,A,A,False,Reprecificar (abaixo da curva),
+C-1289,sem owner,Indicação de cliente,Varejo de vestuário,79.5,81.7,A,A,False,Proteger (saudável),vendedor
+C-0932,Vendedor C,Vendedor,Saúde e clínicas,79.4,79.0,A,A,False,Proteger (saudável),
+C-1156,sem owner,Ads,Material de construção,79.4,79.4,A,A,False,Reprecificar (abaixo da curva),
+C-0101,Vendedor C,Vendedor,Alimentação fora do lar,79.3,80.9,A,A,False,Proteger (saudável),
+C-1860,sem owner,Indicação de cliente,Serviços automotivos,79.3,79.1,A,A,False,Proteger (saudável),
+C-1013,Vendedor B,Vendedor,Educação e cursos,79.2,79.7,A,A,False,Proteger (saudável),
+C-0555,Vendedor A,Vendedor,Serviços automotivos,79.2,79.5,A,A,False,Proteger (saudável),
+C-1143,sem owner,Ads,Alimentação fora do lar,79.2,80.1,A,A,False,Proteger (saudável),vendedor
+C-1270,Vendedor A,Parceiro,Varejo de vestuário,79.1,80.1,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1888,Vendedor B,Vendedor,Serviços automotivos,79.1,80.9,A,A,False,Proteger (saudável),
+C-0041,Vendedor C,Vendedor,Material de construção,79.0,79.5,A,A,False,Proteger (saudável),
+C-0252,Vendedor A,Vendedor,Mercearia e minimercado,78.9,79.2,A,A,False,Proteger (saudável),
+C-1704,Vendedor B,Vendedor,Alimentação fora do lar,78.9,81.4,A,A,False,Proteger (saudável),vendedor
+C-0874,Vendedor B,Vendedor,Material de construção,78.9,80.6,A,A,False,Reprecificar (abaixo da curva),
+C-0887,Vendedor A,Parceiro,Material de construção,78.8,79.3,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-0263,sem owner,Ads,Saúde e clínicas,78.7,79.2,A,A,False,Proteger (saudável),vendedor
+C-0958,Vendedor A,Parceiro,Mercearia e minimercado,78.6,79.4,A,A,False,Oferecer D0,agente
+C-1637,Vendedor C,Parceiro,Alimentação fora do lar,78.6,78.4,A,A,False,Proteger (saudável),
+C-0261,sem owner,Indicação de cliente,Material de construção,78.6,79.6,A,A,False,Proteger (saudável),
+C-1925,Vendedor A,Vendedor,Serviços automotivos,78.5,80.1,A,A,False,Proteger (saudável),
+C-1401,sem owner,Ads,Varejo de vestuário,78.5,80.1,A,A,False,Proteger (saudável),
+C-0321,Vendedor C,Parceiro,Alimentação fora do lar,78.4,78.7,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1108,sem owner,Ads,Educação e cursos,78.4,77.9,A,A,False,Proteger (saudável),
+C-1258,sem owner,Ads,Mercearia e minimercado,78.2,79.3,A,A,False,Proteger (saudável),
+C-0773,Vendedor A,Vendedor,Varejo de vestuário,78.2,78.9,A,A,False,Reprecificar (abaixo da curva),
+C-0165,sem owner,Ads,Mercearia e minimercado,78.1,77.4,A,A,False,Reprecificar (abaixo da curva),
+C-0972,Vendedor A,Parceiro,Material de construção,78.1,78.1,A,A,False,Atenção (queda moderada),vendedor
+C-1788,Vendedor A,Parceiro,Material de construção,78.1,77.0,A,A,True,Proteger (saudável),
+C-1493,Vendedor A,Parceiro,Mercearia e minimercado,78.0,80.7,A,A,False,Reprecificar (abaixo da curva),
+C-0383,Vendedor C,Vendedor,Joalheria e ótica,78.0,78.0,A,A,False,Proteger (saudável),
+C-1654,Vendedor C,Vendedor,Alimentação fora do lar,78.0,78.8,A,A,False,Reprecificar (abaixo da curva),
+C-0789,Vendedor A,Vendedor,Serviços automotivos,77.9,65.2,A,A,False,Win-back (queda forte),vendedor
+C-1059,Vendedor C,Parceiro,Alimentação fora do lar,77.9,80.7,A,A,False,Proteger (saudável),
+C-0730,Vendedor A,Vendedor,Mercearia e minimercado,77.8,79.3,A,A,False,Proteger (saudável),
+C-1196,Vendedor C,Vendedor,Alimentação fora do lar,77.8,79.6,A,A,False,Proteger (saudável),
+C-1295,sem owner,Ads,Alimentação fora do lar,77.7,80.3,A,A,False,Proteger (saudável),vendedor
+C-1845,Vendedor C,Vendedor,Joalheria e ótica,77.4,79.8,A,A,False,Proteger (saudável),
+C-0377,sem owner,Ads,Alimentação fora do lar,77.3,77.3,A,A,False,Proteger (saudável),
+C-1922,sem owner,Ads,Saúde e clínicas,77.3,77.3,A,A,False,Proteger (saudável),
+C-1336,Vendedor B,Vendedor,Alimentação fora do lar,77.3,76.9,A,A,False,Oferecer D0,
+C-1242,Vendedor A,Parceiro,Alimentação fora do lar,77.3,79.5,A,A,False,Atenção (queda moderada),
+C-0693,Vendedor C,Vendedor,Joalheria e ótica,77.2,79.2,A,A,False,Proteger (saudável),
+C-0607,Vendedor B,Vendedor,Saúde e clínicas,77.2,74.8,A,A,False,Oferecer D0,
+C-0557,Vendedor B,Vendedor,Material de construção,77.2,63.8,A,B,False,Win-back (queda forte),vendedor
+C-1007,sem owner,Ads,Mercearia e minimercado,77.1,78.8,A,A,False,Reprecificar (abaixo da curva),
+C-0444,Vendedor C,Parceiro,Alimentação fora do lar,77.0,77.2,A,A,False,Proteger (saudável),
+C-1480,Vendedor C,Parceiro,Alimentação fora do lar,77.0,78.4,A,A,False,Reprecificar (abaixo da curva),
+C-0706,Vendedor A,Vendedor,Material de construção,76.9,77.0,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1387,Vendedor B,Vendedor,Educação e cursos,76.9,79.9,A,A,False,Proteger (saudável),
+C-0573,sem owner,Ads,Serviços automotivos,76.8,80.4,A,A,False,Proteger (saudável),
+C-0877,Vendedor B,Vendedor,Educação e cursos,76.8,75.7,A,A,False,Atenção (queda moderada),vendedor
+C-1803,Vendedor C,Parceiro,Alimentação fora do lar,76.7,76.3,A,A,False,Reprecificar (abaixo da curva),
+C-1234,Vendedor A,Parceiro,Material de construção,76.7,77.1,A,A,False,Proteger (saudável),
+C-1732,sem owner,Ads,Serviços automotivos,76.6,77.5,A,A,False,Proteger (saudável),
+C-1193,Vendedor B,Vendedor,Educação e cursos,76.6,77.3,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-0023,Vendedor A,Parceiro,Educação e cursos,76.6,68.3,A,A,False,Win-back (queda forte),vendedor
+C-0559,Vendedor A,Vendedor,Mercearia e minimercado,76.5,76.4,A,A,False,Reprecificar (abaixo da curva),
+C-0435,sem owner,Ads,Serviços automotivos,76.5,79.0,A,A,False,Proteger (saudável),
+C-1520,Vendedor B,Vendedor,Material de construção,76.2,78.5,A,A,False,Atenção (queda moderada),vendedor
+C-1917,Vendedor A,Vendedor,Alimentação fora do lar,76.2,69.5,A,A,False,Win-back (queda forte),vendedor
+C-1261,Vendedor A,Parceiro,Joalheria e ótica,76.2,76.6,A,A,False,Reprecificar (abaixo da curva),
+C-1272,sem owner,Ads,Joalheria e ótica,76.2,77.6,A,A,True,Proteger (saudável),
+C-0753,sem owner,Ads,Alimentação fora do lar,76.1,77.0,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-0141,sem owner,Ads,Beleza e estética,76.1,76.4,A,A,False,Proteger (saudável),
+C-1727,sem owner,Ads,Beleza e estética,76.0,78.4,A,A,False,Proteger (saudável),
+C-1912,sem owner,Ads,Saúde e clínicas,76.0,76.1,A,A,False,Reprecificar (abaixo da curva),
+C-0126,sem owner,Ads,Educação e cursos,76.0,77.5,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1645,Vendedor C,Parceiro,Alimentação fora do lar,76.0,76.3,A,A,False,Reprecificar (abaixo da curva),
+C-1713,sem owner,Ads,Saúde e clínicas,75.9,77.2,A,A,False,Atenção (queda moderada),
+C-1851,Vendedor B,Vendedor,Saúde e clínicas,75.8,76.8,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1090,Vendedor C,Parceiro,Alimentação fora do lar,75.8,76.4,A,A,False,Reprecificar (abaixo da curva),
+C-1812,Vendedor C,Parceiro,Alimentação fora do lar,75.7,75.1,A,A,False,Atenção (queda moderada),vendedor
+C-0778,Vendedor A,Vendedor,Alimentação fora do lar,75.5,76.9,A,A,False,Proteger (saudável),
+C-0438,Vendedor B,Vendedor,Serviços automotivos,75.5,76.7,A,A,False,Proteger (saudável),
+C-1192,Vendedor B,Vendedor,Serviços automotivos,75.4,77.1,A,A,False,Proteger (saudável),
+C-0784,Vendedor C,Parceiro,Alimentação fora do lar,75.4,78.2,A,A,False,Proteger (saudável),
+C-0881,Vendedor C,Vendedor,Alimentação fora do lar,75.4,79.0,A,A,False,Proteger (saudável),
+C-0179,Vendedor C,Parceiro,Alimentação fora do lar,75.3,75.7,A,A,False,Proteger (saudável),
+C-0813,Vendedor A,Vendedor,Alimentação fora do lar,75.2,75.3,A,A,False,Reprecificar (abaixo da curva),
+C-1212,Vendedor A,Vendedor,Mercearia e minimercado,75.0,76.8,A,A,False,Oferecer D0,agente
+C-0140,Vendedor C,Vendedor,Saúde e clínicas,75.0,77.8,A,A,False,Reprecificar (abaixo da curva),
+C-1048,Vendedor A,Parceiro,Varejo de vestuário,74.9,76.6,A,A,False,Proteger (saudável),
+C-1940,sem owner,Ads,Saúde e clínicas,74.8,69.7,A,A,False,Win-back (queda forte),
+C-1477,Vendedor C,Vendedor,Mercearia e minimercado,74.8,79.5,A,A,False,Proteger (saudável),
+C-1069,Vendedor C,Parceiro,Alimentação fora do lar,74.8,76.0,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1605,Vendedor C,Parceiro,Alimentação fora do lar,74.7,76.0,A,A,False,Reprecificar (abaixo da curva),
+C-0694,Vendedor B,Vendedor,Educação e cursos,74.7,74.7,A,A,False,Proteger (saudável),
+C-1948,sem owner,Ads,Joalheria e ótica,74.7,71.3,A,A,False,Atenção (queda moderada),
+C-1060,Vendedor C,Vendedor,Material de construção,74.6,74.7,A,A,False,Reprecificar (abaixo da curva),
+C-0145,Vendedor A,Parceiro,Joalheria e ótica,74.6,76.3,A,A,False,Proteger (saudável),
+C-0627,Vendedor B,Vendedor,Mercearia e minimercado,74.6,77.2,A,A,False,Proteger (saudável),
+C-1117,Vendedor B,Vendedor,Saúde e clínicas,74.5,74.5,A,A,False,Proteger (saudável),
+C-0150,Vendedor C,Parceiro,Alimentação fora do lar,74.4,76.3,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-0979,Vendedor B,Vendedor,Mercearia e minimercado,74.4,62.3,A,B,False,Win-back (queda forte),vendedor
+C-1612,Vendedor C,Vendedor,Saúde e clínicas,74.4,75.1,A,A,False,Reprecificar (abaixo da curva),
+C-1532,Vendedor A,Vendedor,Mercearia e minimercado,74.4,77.5,A,A,False,Reprecificar (abaixo da curva),
+C-0944,Vendedor C,Vendedor,Serviços automotivos,74.4,75.9,A,A,False,Reprecificar (abaixo da curva),
+C-0596,Vendedor A,Parceiro,Material de construção,74.2,74.7,A,A,False,Proteger (saudável),
+C-0652,sem owner,Ads,Joalheria e ótica,74.2,74.2,A,A,False,Proteger (saudável),
+C-1769,Vendedor A,Parceiro,Varejo de vestuário,74.2,76.0,A,A,False,Proteger (saudável),
+C-1384,Vendedor C,Vendedor,Saúde e clínicas,74.2,74.3,A,A,False,Reprecificar (abaixo da curva),
+C-0763,Vendedor A,Parceiro,Mercearia e minimercado,74.1,74.1,A,A,False,Oferecer D0,agente
+C-1622,Vendedor B,Vendedor,Varejo de vestuário,74.1,76.7,A,A,False,Proteger (saudável),
+C-1561,Vendedor C,Vendedor,Joalheria e ótica,74.0,76.2,A,A,False,Reprecificar (abaixo da curva),
+C-0337,Vendedor B,Vendedor,Alimentação fora do lar,74.0,74.8,A,A,False,Oferecer D0,agente
+C-1411,sem owner,Indicação de cliente,Mercearia e minimercado,73.9,75.7,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-0717,sem owner,Ads,Beleza e estética,73.8,75.6,A,A,False,Proteger (saudável),
+C-1039,sem owner,Ads,Educação e cursos,73.8,74.1,A,A,False,Proteger (saudável),
+C-0492,Vendedor C,Parceiro,Alimentação fora do lar,73.8,73.8,A,A,False,Proteger (saudável),
+C-0966,Vendedor B,Vendedor,Joalheria e ótica,73.8,74.0,A,A,False,Proteger (saudável),
+C-0289,Vendedor C,Vendedor,Educação e cursos,73.7,74.5,A,A,False,Proteger (saudável),
+C-1275,sem owner,Ads,Material de construção,73.6,76.6,A,A,False,Oferecer D0,
+C-0953,Vendedor A,Parceiro,Mercearia e minimercado,73.6,73.2,A,A,False,Proteger (saudável),
+C-0938,Vendedor C,Vendedor,Serviços automotivos,73.6,76.8,A,A,False,Proteger (saudável),
+C-1452,Vendedor A,Vendedor,Varejo de vestuário,73.5,74.5,A,A,False,Reprecificar (abaixo da curva),
+C-0812,Vendedor C,Parceiro,Alimentação fora do lar,73.5,73.6,A,A,False,Proteger (saudável),
+C-1431,Vendedor C,Vendedor,Mercearia e minimercado,73.4,75.4,A,A,False,Proteger (saudável),
+C-1315,sem owner,Ads,Varejo de vestuário,73.3,74.2,A,A,False,Reprecificar (abaixo da curva),
+C-0225,sem owner,Ads,Material de construção,73.2,68.7,A,A,False,Win-back (queda forte),vendedor
+C-0629,Vendedor C,Parceiro,Alimentação fora do lar,73.2,75.9,A,A,False,Reprecificar (abaixo da curva),
+C-0152,Vendedor C,Vendedor,Beleza e estética,73.1,76.4,A,A,False,Proteger (saudável),
+C-0816,sem owner,Indicação de cliente,Varejo de vestuário,73.0,76.6,A,A,False,Proteger (saudável),
+C-0579,Vendedor A,Vendedor,Material de construção,73.0,74.0,A,A,False,Reprecificar (abaixo da curva),
+C-1451,Vendedor A,Parceiro,Mercearia e minimercado,72.8,72.3,A,A,False,Oferecer D0,
+C-0624,Vendedor B,Vendedor,Serviços automotivos,72.8,75.2,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1269,Vendedor C,Parceiro,Alimentação fora do lar,72.8,73.9,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1174,Vendedor C,Vendedor,Mercearia e minimercado,72.6,74.7,A,A,False,Proteger (saudável),
+C-0649,Vendedor A,Vendedor,Mercearia e minimercado,72.6,75.0,A,A,False,Proteger (saudável),
+C-0069,Vendedor A,Vendedor,Material de construção,72.6,66.7,A,A,True,Atenção (queda moderada),
+C-0537,Vendedor A,Parceiro,Mercearia e minimercado,72.5,74.0,A,A,False,Proteger (saudável),
+C-0326,Vendedor A,Vendedor,Serviços automotivos,72.5,72.6,A,A,False,Proteger (saudável),
+C-1159,Vendedor C,Parceiro,Alimentação fora do lar,72.4,72.4,A,A,False,Oferecer D0,
+C-1455,Vendedor A,Vendedor,Educação e cursos,72.4,72.2,A,A,False,Proteger (saudável),
+C-1202,sem owner,Ads,Serviços automotivos,72.4,70.8,A,A,False,Atenção (queda moderada),vendedor
+C-1808,Vendedor A,Parceiro,Mercearia e minimercado,72.3,73.6,A,A,False,Proteger (saudável),
+C-0998,sem owner,Ads,Serviços automotivos,72.3,74.5,A,A,False,Proteger (saudável),
+C-0336,Vendedor B,Vendedor,Alimentação fora do lar,72.2,73.6,A,A,False,Proteger (saudável),
+C-1155,Vendedor C,Parceiro,Alimentação fora do lar,72.2,73.6,A,A,False,Proteger (saudável),
+C-0449,Vendedor A,Parceiro,Varejo de vestuário,72.2,73.6,A,A,False,Proteger (saudável),
+C-1633,Vendedor C,Parceiro,Alimentação fora do lar,72.2,72.2,A,A,False,Reprecificar (abaixo da curva),
+C-0602,Vendedor A,Vendedor,Alimentação fora do lar,72.1,73.6,A,A,False,Reprecificar (abaixo da curva),
+C-0768,Vendedor B,Vendedor,Alimentação fora do lar,72.0,72.2,A,A,False,Proteger (saudável),
+C-0349,Vendedor A,Vendedor,Saúde e clínicas,72.0,71.2,A,A,False,Proteger (saudável),
+C-1126,Vendedor C,Parceiro,Alimentação fora do lar,71.9,71.9,A,A,False,Proteger (saudável),
+C-0567,Vendedor B,Vendedor,Alimentação fora do lar,71.9,70.7,A,A,False,Proteger (saudável),
+C-1338,sem owner,Ads,Alimentação fora do lar,71.9,74.6,A,A,False,Reprecificar (abaixo da curva),
+C-0870,Vendedor B,Vendedor,Mercearia e minimercado,71.8,72.9,A,A,False,Oferecer D0,agente
+C-0243,sem owner,Ads,Saúde e clínicas,71.8,74.2,A,A,False,Reprecificar (abaixo da curva),
+C-1997,Vendedor C,Vendedor,Mercearia e minimercado,71.8,73.2,A,A,False,Reprecificar (abaixo da curva),
+C-1053,Vendedor C,Vendedor,Alimentação fora do lar,71.8,74.2,A,A,False,Proteger (saudável),
+C-0718,Vendedor C,Vendedor,Varejo de vestuário,71.7,72.2,A,A,False,Proteger (saudável),
+C-1078,Vendedor C,Parceiro,Alimentação fora do lar,71.7,71.6,A,A,False,Proteger (saudável),
+C-1207,Vendedor C,Parceiro,Alimentação fora do lar,71.6,72.7,A,A,False,Proteger (saudável),
+C-0458,Vendedor A,Parceiro,Varejo de vestuário,71.6,70.1,A,A,False,Atenção (queda moderada),
+C-0514,Vendedor C,Vendedor,Alimentação fora do lar,71.6,72.9,A,A,False,Proteger (saudável),
+C-0075,Vendedor A,Vendedor,Mercearia e minimercado,71.5,73.1,A,A,False,Reprecificar (abaixo da curva),
+C-0097,Vendedor C,Vendedor,Mercearia e minimercado,71.5,73.0,A,A,False,Oferecer D0,
+C-0769,sem owner,Ads,Educação e cursos,71.5,71.7,A,A,False,Atenção (queda moderada),
+C-1827,sem owner,Ads,Material de construção,71.5,71.8,A,A,False,Reprecificar (abaixo da curva),
+C-0372,Vendedor A,Vendedor,Educação e cursos,71.5,73.4,A,A,False,Proteger (saudável),
+C-0804,Vendedor A,Parceiro,Serviços automotivos,71.5,72.4,A,A,False,Proteger (saudável),
+C-1486,Vendedor C,Vendedor,Varejo de vestuário,71.4,72.3,A,A,False,Proteger (saudável),
+C-1124,Vendedor B,Vendedor,Saúde e clínicas,71.4,74.7,A,A,False,Proteger (saudável),
+C-0712,Vendedor A,Vendedor,Serviços automotivos,71.4,71.3,A,A,False,Reprecificar (abaixo da curva),
+C-0060,Vendedor A,Parceiro,Saúde e clínicas,71.3,71.5,A,A,False,Oferecer D0,agente
+C-1863,Vendedor C,Parceiro,Alimentação fora do lar,71.3,72.9,A,A,False,Proteger (saudável),
+C-1624,Vendedor C,Parceiro,Alimentação fora do lar,71.0,73.1,A,A,False,Proteger (saudável),
+C-1061,Vendedor A,Vendedor,Transporte (táxi e app),71.0,72.8,A,A,False,Proteger (saudável),
+C-0764,Vendedor A,Vendedor,Mercearia e minimercado,71.0,71.0,A,A,True,Reprecificar (abaixo da curva),
+C-0325,Vendedor A,Parceiro,Saúde e clínicas,71.0,74.1,A,A,False,Oferecer D0,
+C-0022,sem owner,Indicação de cliente,Alimentação fora do lar,71.0,73.1,A,A,False,Oferecer D0,
+C-1966,Vendedor C,Vendedor,Alimentação fora do lar,70.9,71.2,A,A,False,Proteger (saudável),
+C-0787,Vendedor A,Parceiro,Joalheria e ótica,70.9,70.9,A,A,False,Proteger (saudável),
+C-0648,Vendedor A,Vendedor,Transporte (táxi e app),70.7,70.6,A,A,False,Atenção (queda moderada),
+C-0118,sem owner,Ads,Joalheria e ótica,70.7,70.9,A,A,False,Reprecificar (abaixo da curva),
+C-0770,sem owner,Ads,Serviços automotivos,70.6,74.0,A,A,False,Reprecificar (abaixo da curva),
+C-1570,Vendedor B,Vendedor,Alimentação fora do lar,70.6,72.5,A,A,False,Oferecer D0,
+C-0306,Vendedor A,Vendedor,Serviços automotivos,70.6,72.7,A,A,False,Oferecer D0,agente
+C-1913,Vendedor A,Parceiro,Joalheria e ótica,70.6,70.6,A,A,True,Proteger (saudável),
+C-0495,Vendedor A,Parceiro,Serviços automotivos,70.5,73.9,A,A,False,Proteger (saudável),
+C-1483,sem owner,Ads,Material de construção,70.5,71.3,A,A,False,Proteger (saudável),
+C-1260,Vendedor B,Vendedor,Mercearia e minimercado,70.5,72.9,A,A,False,Oferecer D0,agente
+C-1884,Vendedor C,Parceiro,Alimentação fora do lar,70.4,71.5,A,A,False,Proteger (saudável),
+C-1096,Vendedor B,Parceiro,Transporte (táxi e app),70.4,71.4,A,A,False,Reprecificar (abaixo da curva),
+C-1025,sem owner,Indicação de cliente,Alimentação fora do lar,70.4,72.0,A,A,False,Atenção (queda moderada),
+C-0659,Vendedor B,Vendedor,Joalheria e ótica,70.4,71.5,A,A,False,Reprecificar (abaixo da curva),
+C-0191,Vendedor C,Parceiro,Alimentação fora do lar,70.4,74.7,A,A,False,Proteger (saudável),
+C-1527,sem owner,Indicação de cliente,Alimentação fora do lar,70.4,72.5,A,A,False,Reprecificar (abaixo da curva),
+C-1091,Vendedor C,Parceiro,Alimentação fora do lar,70.3,71.1,A,A,False,Reprecificar (abaixo da curva),
+C-1617,Vendedor A,Parceiro,Varejo de vestuário,70.3,72.8,A,A,False,Reprecificar (abaixo da curva),
+C-1960,Vendedor C,Parceiro,Alimentação fora do lar,70.3,73.4,A,A,False,Proteger (saudável),
+C-0782,sem owner,Ads,Alimentação fora do lar,70.2,71.0,A,A,False,Atenção (queda moderada),vendedor
+C-0930,Vendedor C,Parceiro,Alimentação fora do lar,70.2,70.4,A,A,False,Oferecer D0,
+C-0270,Vendedor A,Vendedor,Beleza e estética,70.2,69.0,A,A,False,Oferecer D0,
+C-1252,Vendedor A,Vendedor,Material de construção,70.1,73.9,A,A,False,Reprecificar (abaixo da curva),
+C-0196,Vendedor B,Vendedor,Saúde e clínicas,70.1,71.6,A,A,False,Oferecer D0,
+C-1820,Vendedor A,Parceiro,Joalheria e ótica,70.1,70.1,A,A,False,Proteger (saudável),
+C-1544,Vendedor C,Vendedor,Material de construção,70.0,71.6,A,A,False,Proteger (saudável),
+C-1221,Vendedor C,Vendedor,Beleza e estética,70.0,57.5,A,B,False,Win-back (queda forte),vendedor
+C-0774,sem owner,Indicação de cliente,Mercearia e minimercado,69.9,69.3,A,A,False,Atenção (queda moderada),
+C-1706,Vendedor C,Parceiro,Alimentação fora do lar,69.8,71.5,A,A,False,Reprecificar (abaixo da curva),
+C-0302,sem owner,Indicação de cliente,Saúde e clínicas,69.8,69.9,A,A,False,Reprecificar (abaixo da curva),
+C-1279,Vendedor A,Parceiro,Mercearia e minimercado,69.8,71.8,A,A,False,Oferecer D0,
+C-0427,sem owner,Ads,Alimentação fora do lar,69.8,70.9,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-1199,Vendedor C,Vendedor,Saúde e clínicas,69.7,72.3,A,A,False,Proteger (saudável),
+C-1407,sem owner,Indicação de cliente,Alimentação fora do lar,69.7,54.7,A,B,False,Win-back (queda forte),vendedor
+C-0515,sem owner,Ads,Alimentação fora do lar,69.7,73.2,A,A,False,Reprecificar (abaixo da curva),
+C-0071,sem owner,Indicação de cliente,Varejo de vestuário,69.7,71.5,A,A,False,Oferecer D0,
+C-1656,sem owner,Ads,Alimentação fora do lar,69.7,72.3,A,A,False,Reprecificar (abaixo da curva),vendedor
+C-0293,Vendedor C,Vendedor,Alimentação fora do lar,69.6,72.5,A,A,False,Reprecificar (abaixo da curva),
+C-0701,Vendedor A,Parceiro,Alimentação fora do lar,69.6,69.9,A,A,False,Reprecificar (abaixo da curva),
+C-0265,sem owner,Ads,Joalheria e ótica,69.6,71.1,A,A,True,Proteger (saudável),
+C-1337,Vendedor B,Vendedor,Saúde e clínicas,69.6,70.8,A,A,False,Proteger (saudável),
+C-1821,Vendedor A,Parceiro,Mercearia e minimercado,69.5,72.4,A,A,False,Proteger (saudável),
+C-1436,sem owner,Indicação de cliente,Beleza e estética,69.5,70.6,A,A,False,Proteger (saudável),
+C-1009,Vendedor A,Vendedor,Alimentação fora do lar,69.5,71.3,A,A,False,Proteger (saudável),
+C-1861,Vendedor B,Vendedor,Varejo de vestuário,69.3,66.1,A,A,False,Proteger (saudável),
+C-0090,Vendedor A,Vendedor,Serviços automotivos,69.3,71.7,A,A,False,Reprecificar (abaixo da curva),
+C-1142,Vendedor C,Parceiro,Alimentação fora do lar,69.3,72.0,A,A,False,Proteger (saudável),
+C-1556,Vendedor C,Vendedor,Saúde e clínicas,69.3,70.8,A,A,False,Reprecificar (abaixo da curva),
+C-1757,sem owner,Ads,Serviços automotivos,69.2,69.8,A,A,False,Proteger (saudável),
+C-0056,sem owner,Ads,Alimentação fora do lar,69.2,71.3,A,A,False,Proteger (saudável),vendedor
+C-1823,Vendedor C,Vendedor,Mercearia e minimercado,69.2,71.9,A,A,False,Proteger (saudável),
+C-0471,Vendedor A,Vendedor,Mercearia e minimercado,69.1,72.1,A,A,False,Proteger (saudável),
+C-1728,Vendedor A,Vendedor,Alimentação fora do lar,69.0,69.9,A,A,False,Reprecificar (abaixo da curva),
+C-1184,Vendedor B,Vendedor,Joalheria e ótica,69.0,69.6,A,A,False,Proteger (saudável),
+C-1843,Vendedor B,Vendedor,Alimentação fora do lar,69.0,70.6,A,A,False,Proteger (saudável),
+C-1181,sem owner,Ads,Saúde e clínicas,68.9,65.8,A,A,False,Win-back (queda forte),vendedor
+C-1625,sem owner,Indicação de cliente,Alimentação fora do lar,68.9,66.4,A,A,False,Proteger (saudável),
+C-0055,Vendedor B,Vendedor,Educação e cursos,68.9,72.5,A,A,False,Proteger (saudável),
+C-0755,Vendedor C,Vendedor,Alimentação fora do lar,68.9,69.9,A,A,True,Proteger (saudável),
+C-1881,sem owner,Ads,Alimentação fora do lar,68.8,72.9,A,A,False,Proteger (saudável),
+C-1168,Vendedor B,Vendedor,Alimentação fora do lar,68.8,68.8,A,A,False,Reprecificar (abaixo da curva),
+C-0202,Vendedor A,Vendedor,Educação e cursos,68.8,74.9,A,A,False,Proteger (saudável),
+C-1303,Vendedor C,Vendedor,Alimentação fora do lar,68.8,69.2,A,A,False,Proteger (saudável),
+C-1339,sem owner,Ads,Alimentação fora do lar,68.7,68.7,A,A,True,Reprecificar (abaixo da curva),
+C-1910,sem owner,Ads,Material de construção,68.6,71.4,A,A,False,Proteger (saudável),
+C-1305,Vendedor A,Parceiro,Material de construção,68.6,63.0,A,B,False,Win-back (queda forte),
+C-0619,Vendedor C,Parceiro,Alimentação fora do lar,68.6,69.4,A,A,False,Reprecificar (abaixo da curva),
+C-0272,Vendedor C,Vendedor,Joalheria e ótica,68.6,70.4,A,A,False,Proteger (saudável),
+C-1187,Vendedor C,Vendedor,Mercearia e minimercado,68.5,73.9,A,A,False,Proteger (saudável),
+C-0201,Vendedor C,Parceiro,Alimentação fora do lar,68.4,70.1,A,A,False,Proteger (saudável),
+C-0276,sem owner,Indicação de cliente,Joalheria e ótica,68.4,52.9,A,B,False,Proteger (saudável),
+C-0947,Vendedor C,Parceiro,Alimentação fora do lar,68.2,68.1,A,A,False,Oferecer D0,
+C-0922,Vendedor C,Vendedor,Educação e cursos,68.1,68.3,A,A,False,Proteger (saudável),
+C-1923,sem owner,Ads,Beleza e estética,68.1,69.6,A,A,False,Oferecer D0,
+C-0236,Vendedor C,Parceiro,Alimentação fora do lar,68.1,69.8,A,A,False,Reprecificar (abaixo da curva),
+C-1810,Vendedor A,Vendedor,Saúde e clínicas,68.0,68.0,A,A,False,Proteger (saudável),
+C-0761,sem owner,Ads,Alimentação fora do lar,68.0,67.4,A,A,False,Reprecificar (abaixo da curva),
+C-0070,sem owner,Indicação de cliente,Alimentação fora do lar,67.9,72.5,A,A,False,Reprecificar (abaixo da curva),
+C-1753,sem owner,Ads,Mercearia e minimercado,67.8,69.0,A,A,False,Proteger (saudável),
+C-0412,Vendedor B,Vendedor,Mercearia e minimercado,67.7,69.6,A,A,False,Proteger (saudável),
+C-1470,Vendedor A,Parceiro,Varejo de vestuário,67.7,67.7,A,A,False,Oferecer D0,agente
+C-0171,Vendedor A,Parceiro,Alimentação fora do lar,67.7,67.7,A,A,False,Oferecer D0,agente
+C-0269,Vendedor C,Vendedor,Mercearia e minimercado,67.7,71.1,A,A,False,Proteger (saudável),
+C-1249,sem owner,Ads,Mercearia e minimercado,67.6,56.5,A,B,False,Win-back (queda forte),
+C-1596,sem owner,Ads,Material de construção,67.6,69.2,A,A,False,Reprecificar (abaixo da curva),
+C-0467,Vendedor B,Vendedor,Material de construção,67.6,67.5,A,A,False,Proteger (saudável),
+C-1811,Vendedor B,Vendedor,Alimentação fora do lar,67.5,71.2,A,A,False,Proteger (saudável),
+C-1676,Vendedor A,Vendedor,Mercearia e minimercado,67.5,67.5,A,A,False,Proteger (saudável),
+C-1883,sem owner,Ads,Varejo de vestuário,67.4,67.4,A,A,False,Reprecificar (abaixo da curva),
+C-1946,sem owner,Indicação de cliente,Alimentação fora do lar,67.4,51.5,A,B,False,Win-back (queda forte),
+C-1334,Vendedor A,Parceiro,Mercearia e minimercado,67.4,70.0,A,A,False,Proteger (saudável),
+C-0215,Vendedor C,Parceiro,Alimentação fora do lar,67.4,67.5,A,A,False,Oferecer D0,
+C-0863,sem owner,Ads,Serviços automotivos,67.3,67.3,A,A,False,Proteger (saudável),
+C-0456,Vendedor B,Vendedor,Varejo de vestuário,67.3,71.5,A,A,False,Proteger (saudável),
+C-1991,Vendedor C,Parceiro,Alimentação fora do lar,67.2,71.4,A,A,False,Proteger (saudável),
+C-1722,sem owner,Ads,Transporte (táxi e app),67.2,69.1,A,A,False,Proteger (saudável),
+C-1938,Vendedor A,Parceiro,Material de construção,67.2,68.7,A,A,False,Proteger (saudável),
+C-1154,Vendedor A,Parceiro,Transporte (táxi e app),67.1,67.1,A,A,False,Proteger (saudável),
+C-0826,Vendedor A,Parceiro,Saúde e clínicas,67.0,69.7,A,A,False,Proteger (saudável),
+C-0102,Vendedor A,Parceiro,Varejo de vestuário,67.0,68.6,A,A,False,Proteger (saudável),
+C-0668,sem owner,Ads,Varejo de vestuário,67.0,70.7,A,A,False,Proteger (saudável),
+C-0801,Vendedor A,Parceiro,Beleza e estética,67.0,68.3,A,A,False,Reprecificar (abaixo da curva),
+C-0355,Vendedor A,Parceiro,Joalheria e ótica,67.0,69.0,A,A,False,Proteger (saudável),
+C-0480,sem owner,Ads,Mercearia e minimercado,66.9,53.9,A,B,False,Win-back (queda forte),
+C-0833,Vendedor C,Vendedor,Alimentação fora do lar,66.8,67.5,A,A,False,Proteger (saudável),
+C-0457,Vendedor B,Vendedor,Alimentação fora do lar,66.8,66.8,A,A,False,Proteger (saudável),
+C-1710,Vendedor B,Parceiro,Transporte (táxi e app),66.8,67.4,A,A,False,Proteger (saudável),
+C-1855,sem owner,Indicação de cliente,Serviços automotivos,66.7,68.3,A,A,False,Proteger (saudável),
+C-0640,Vendedor B,Vendedor,Transporte (táxi e app),66.6,65.9,A,A,False,Proteger (saudável),
+C-1783,Vendedor B,Vendedor,Serviços automotivos,66.6,68.4,A,A,False,Oferecer D0,agente
+C-1011,Vendedor B,Vendedor,Saúde e clínicas,66.5,67.4,A,A,False,Proteger (saudável),
+C-0012,sem owner,Ads,Mercearia e minimercado,66.4,69.6,A,A,False,Oferecer D0,
+C-1914,Vendedor C,Vendedor,Serviços automotivos,66.4,67.8,A,A,False,Reprecificar (abaixo da curva),
+C-0880,sem owner,Ads,Educação e cursos,66.4,69.7,A,A,False,Proteger (saudável),
+C-1389,Vendedor C,Parceiro,Alimentação fora do lar,66.4,66.4,A,A,False,Proteger (saudável),
+C-0756,Vendedor C,Vendedor,Serviços automotivos,66.3,67.0,A,A,True,Reprecificar (abaixo da curva),
+C-0507,sem owner,Ads,Varejo de vestuário,66.3,67.5,A,A,False,Reprecificar (abaixo da curva),
+C-1409,sem owner,Indicação de cliente,Mercearia e minimercado,66.2,69.9,A,A,False,Proteger (saudável),
+C-0061,sem owner,Ads,Alimentação fora do lar,66.2,67.5,A,A,False,Proteger (saudável),
+C-0592,Vendedor A,Parceiro,Varejo de vestuário,66.2,68.3,A,A,False,Proteger (saudável),
+C-1240,Vendedor B,Vendedor,Joalheria e ótica,66.1,70.4,A,A,False,Proteger (saudável),
+C-0436,sem owner,Indicação de cliente,Alimentação fora do lar,66.0,68.8,A,A,False,Oferecer D0,agente
+C-1456,sem owner,Ads,Varejo de vestuário,65.9,70.1,A,A,False,Proteger (saudável),
+C-1254,Vendedor C,Parceiro,Alimentação fora do lar,65.9,67.0,A,A,False,Reprecificar (abaixo da curva),
+C-1327,Vendedor A,Parceiro,Joalheria e ótica,65.9,70.2,A,A,False,Oferecer D0,
+C-0229,Vendedor C,Vendedor,Saúde e clínicas,65.8,64.9,A,B,False,Proteger (saudável),
+C-0530,Vendedor A,Parceiro,Material de construção,65.8,58.0,A,B,True,Proteger (saudável),
+C-1802,Vendedor C,Parceiro,Alimentação fora do lar,65.7,68.2,A,A,False,Proteger (saudável),
+C-1582,sem owner,Indicação de cliente,Alimentação fora do lar,65.7,68.7,A,A,False,Oferecer D0,
+C-1322,Vendedor A,Vendedor,Varejo de vestuário,65.6,70.2,A,A,False,Oferecer D0,
+C-0092,Vendedor C,Parceiro,Alimentação fora do lar,65.5,66.6,A,A,False,Reprecificar (abaixo da curva),
+C-0857,sem owner,Ads,Saúde e clínicas,65.3,66.4,A,A,False,Proteger (saudável),
+C-0331,sem owner,Ads,Alimentação fora do lar,65.3,63.2,A,B,False,Atenção (queda moderada),
+C-1085,Vendedor C,Parceiro,Alimentação fora do lar,65.3,67.1,A,A,False,Proteger (saudável),
+C-0985,sem owner,Ads,Transporte (táxi e app),65.2,64.3,A,B,False,Proteger (saudável),
+C-0260,sem owner,Indicação de cliente,Saúde e clínicas,65.2,65.2,A,A,False,Proteger (saudável),
+C-0690,Vendedor A,Parceiro,Mercearia e minimercado,65.1,68.3,A,A,False,Oferecer D0,agente
+C-0411,Vendedor C,Vendedor,Alimentação fora do lar,65.0,66.4,A,A,False,Atenção (queda moderada),
+C-1394,sem owner,Indicação de cliente,Alimentação fora do lar,65.0,64.7,A,B,False,Reprecificar (abaixo da curva),
+C-0231,Vendedor A,Vendedor,Alimentação fora do lar,64.9,67.1,A,A,False,Reprecificar (abaixo da curva),
+C-1953,Vendedor B,Vendedor,Varejo de vestuário,64.9,65.9,A,A,False,Proteger (saudável),
+C-1784,sem owner,Indicação de cliente,Alimentação fora do lar,64.9,64.5,A,B,False,Atenção (queda moderada),
+C-0508,sem owner,Ads,Mercearia e minimercado,64.9,66.3,A,A,False,Proteger (saudável),
+C-0357,Vendedor A,Vendedor,Serviços automotivos,64.8,64.8,A,B,True,Proteger (saudável),
+C-1939,sem owner,Indicação de cliente,Beleza e estética,64.8,68.0,A,A,False,Proteger (saudável),
+C-0522,sem owner,Indicação de cliente,Alimentação fora do lar,64.7,65.6,A,A,False,Oferecer D0,
+C-1377,Vendedor A,Parceiro,Varejo de vestuário,64.6,68.5,A,A,False,Proteger (saudável),
+C-0983,sem owner,Indicação de cliente,Alimentação fora do lar,64.6,67.1,A,A,False,Oferecer D0,agente
+C-1547,sem owner,Ads,Varejo de vestuário,64.5,67.3,A,A,False,Proteger (saudável),
+C-1278,Vendedor C,Parceiro,Alimentação fora do lar,64.5,67.2,A,A,False,Proteger (saudável),
+C-0595,Vendedor C,Parceiro,Alimentação fora do lar,64.5,65.1,A,B,False,Oferecer D0,
+C-1708,Vendedor B,Vendedor,Saúde e clínicas,64.4,64.4,A,B,False,Proteger (saudável),
+C-0727,Vendedor C,Vendedor,Joalheria e ótica,64.4,66.1,A,A,False,Proteger (saudável),
+C-1742,Vendedor B,Vendedor,Mercearia e minimercado,64.4,51.0,A,B,False,Win-back (queda forte),vendedor
+C-1735,Vendedor C,Vendedor,Varejo de vestuário,64.4,67.6,A,A,False,Proteger (saudável),
+C-0626,Vendedor B,Vendedor,Mercearia e minimercado,64.3,64.3,A,B,True,Proteger (saudável),
+C-0473,sem owner,Ads,Mercearia e minimercado,64.3,67.1,A,A,False,Proteger (saudável),
+C-0680,Vendedor B,Vendedor,Varejo de vestuário,64.3,67.2,A,A,False,Reprecificar (abaixo da curva),
+C-1093,sem owner,Indicação de cliente,Alimentação fora do lar,64.2,66.4,A,A,False,Oferecer D0,
+C-0477,sem owner,Indicação de cliente,Varejo de vestuário,64.2,65.1,A,B,False,Reprecificar (abaixo da curva),
+C-0516,sem owner,Ads,Joalheria e ótica,64.2,65.8,A,A,False,Reprecificar (abaixo da curva),
+C-0443,sem owner,Ads,Varejo de vestuário,64.2,66.3,A,A,False,Proteger (saudável),
+C-1909,sem owner,Ads,Mercearia e minimercado,64.2,55.2,A,B,False,Proteger (saudável),
+C-0518,Vendedor B,Vendedor,Varejo de vestuário,64.1,45.6,B,B,True,Win-back (queda forte),
+C-1695,Vendedor A,Vendedor,Mercearia e minimercado,64.1,66.9,B,A,False,Oferecer D0,agente
+C-1700,sem owner,Ads,Serviços automotivos,64.1,65.5,B,A,False,Proteger (saudável),
+C-0545,Vendedor C,Parceiro,Alimentação fora do lar,64.0,53.6,B,B,False,Win-back (queda forte),vendedor
+C-0233,Vendedor C,Vendedor,Alimentação fora do lar,64.0,64.0,B,B,False,Proteger (saudável),
+C-0161,Vendedor C,Vendedor,Mercearia e minimercado,64.0,55.1,B,B,False,Win-back (queda forte),
+C-1662,sem owner,Ads,Alimentação fora do lar,64.0,68.0,B,A,False,Reprecificar (abaixo da curva),
+C-1158,Vendedor A,Parceiro,Transporte (táxi e app),64.0,66.0,B,A,False,Proteger (saudável),
+C-0426,Vendedor C,Parceiro,Alimentação fora do lar,63.9,67.7,B,A,False,Proteger (saudável),
+C-0162,Vendedor C,Vendedor,Material de construção,63.8,63.8,B,B,False,Oferecer D0,agente
+C-0077,Vendedor C,Vendedor,Varejo de vestuário,63.8,63.8,B,B,False,Proteger (saudável),
+C-1180,Vendedor A,Vendedor,Serviços automotivos,63.7,63.7,B,B,False,Oferecer D0,agente
+C-1685,Vendedor A,Parceiro,Varejo de vestuário,63.7,66.5,B,A,False,Proteger (saudável),
+C-0890,Vendedor B,Vendedor,Material de construção,63.6,52.0,B,B,False,Win-back (queda forte),vendedor
+C-0603,Vendedor A,Parceiro,Varejo de vestuário,63.6,63.6,B,B,False,Proteger (saudável),
+C-1198,Vendedor C,Vendedor,Mercearia e minimercado,63.6,65.0,B,B,False,Oferecer D0,
+C-0472,Vendedor A,Vendedor,Mercearia e minimercado,63.5,65.4,B,A,True,Reprecificar (abaixo da curva),
+C-1268,Vendedor A,Parceiro,Mercearia e minimercado,63.3,62.5,B,B,False,Atenção (queda moderada),
+C-1127,Vendedor C,Parceiro,Alimentação fora do lar,63.3,46.2,B,B,False,Win-back (queda forte),
+C-1400,Vendedor A,Parceiro,Serviços automotivos,63.2,64.4,B,B,False,Oferecer D0,
+C-0802,Vendedor C,Parceiro,Alimentação fora do lar,63.0,65.0,B,B,False,Proteger (saudável),
+C-0398,sem owner,Indicação de cliente,Joalheria e ótica,63.0,65.6,B,A,False,Oferecer D0,
+C-1280,Vendedor B,Vendedor,Mercearia e minimercado,63.0,63.0,B,B,False,Proteger (saudável),
+C-1119,Vendedor A,Vendedor,Transporte (táxi e app),63.0,62.8,B,B,False,Atenção (queda moderada),
+C-1990,sem owner,Ads,Varejo de vestuário,62.8,66.5,B,A,False,Reprecificar (abaixo da curva),
+C-1830,Vendedor C,Parceiro,Alimentação fora do lar,62.8,62.9,B,B,False,Reprecificar (abaixo da curva),
+C-0767,sem owner,Indicação de cliente,Varejo de vestuário,62.8,68.7,B,A,False,Oferecer D0,
+C-1882,sem owner,Ads,Serviços automotivos,62.8,66.0,B,A,False,Oferecer D0,
+C-0840,sem owner,Ads,Educação e cursos,62.8,65.6,B,A,False,Oferecer D0,agente
+C-1752,Vendedor B,Vendedor,Material de construção,62.7,62.7,B,B,False,Oferecer D0,agente
+C-1689,Vendedor C,Parceiro,Alimentação fora do lar,62.6,63.7,B,B,False,Proteger (saudável),
+C-0661,sem owner,Ads,Beleza e estética,62.6,64.0,B,B,False,Proteger (saudável),
+C-0344,sem owner,Ads,Serviços automotivos,62.6,65.2,B,A,False,Proteger (saudável),
+C-0943,Vendedor A,Vendedor,Educação e cursos,62.6,63.6,B,B,False,Proteger (saudável),
+C-0737,Vendedor B,Vendedor,Serviços automotivos,62.5,62.5,B,B,False,Reprecificar (abaixo da curva),
+C-1498,Vendedor B,Vendedor,Alimentação fora do lar,62.4,64.9,B,B,False,Oferecer D0,agente
+C-1393,Vendedor A,Vendedor,Alimentação fora do lar,62.4,53.0,B,B,False,Win-back (queda forte),vendedor
+C-1141,Vendedor C,Vendedor,Alimentação fora do lar,62.4,46.3,B,B,True,Win-back (queda forte),
+C-1021,Vendedor C,Vendedor,Mercearia e minimercado,62.4,65.9,B,A,False,Reprecificar (abaixo da curva),
+C-0534,Vendedor B,Vendedor,Alimentação fora do lar,62.4,53.6,B,B,False,Win-back (queda forte),vendedor
+C-0086,Vendedor A,Parceiro,Mercearia e minimercado,62.4,63.0,B,B,False,Proteger (saudável),
+C-0709,sem owner,Ads,Alimentação fora do lar,62.4,62.6,B,B,False,Proteger (saudável),
+C-1756,Vendedor A,Vendedor,Educação e cursos,62.3,62.3,B,B,False,Proteger (saudável),
+C-0098,Vendedor C,Vendedor,Mercearia e minimercado,62.2,64.2,B,B,False,Proteger (saudável),
+C-1703,sem owner,Ads,Alimentação fora do lar,62.2,62.2,B,B,False,Oferecer D0,agente
+C-1376,sem owner,Ads,Varejo de vestuário,62.2,65.3,B,A,False,Reprecificar (abaixo da curva),
+C-1194,sem owner,Ads,Material de construção,62.1,58.1,B,B,False,Win-back (queda forte),
+C-0029,sem owner,Indicação de cliente,Alimentação fora do lar,62.1,65.6,B,A,False,Proteger (saudável),
+C-1369,Vendedor A,Vendedor,Mercearia e minimercado,62.0,62.0,B,B,False,Proteger (saudável),
+C-0295,sem owner,Ads,Mercearia e minimercado,62.0,54.8,B,B,False,Atenção (queda moderada),
+C-1893,Vendedor A,Vendedor,Alimentação fora do lar,62.0,46.5,B,B,False,Proteger (saudável),
+C-0054,Vendedor A,Vendedor,Transporte (táxi e app),62.0,64.2,B,B,False,Reprecificar (abaixo da curva),
+C-0045,sem owner,Indicação de cliente,Varejo de vestuário,61.9,66.5,B,A,False,Oferecer D0,agente
+C-1660,Vendedor A,Parceiro,Mercearia e minimercado,61.9,64.0,B,B,False,Reprecificar (abaixo da curva),
+C-0192,Vendedor C,Parceiro,Alimentação fora do lar,61.8,62.5,B,B,False,Proteger (saudável),
+C-1255,Vendedor A,Parceiro,Varejo de vestuário,61.7,62.8,B,B,False,Proteger (saudável),
+C-1016,Vendedor C,Parceiro,Alimentação fora do lar,61.7,63.6,B,B,False,Proteger (saudável),
+C-0160,sem owner,Indicação de cliente,Serviços automotivos,61.6,64.6,B,B,False,Proteger (saudável),
+C-0743,sem owner,Indicação de cliente,Educação e cursos,61.6,63.2,B,B,False,Oferecer D0,
+C-0453,sem owner,Indicação de cliente,Varejo de vestuário,61.5,61.9,B,B,False,Reprecificar (abaixo da curva),
+C-0322,Vendedor A,Parceiro,Mercearia e minimercado,61.5,60.6,B,B,False,Proteger (saudável),
+C-1746,Vendedor A,Vendedor,Mercearia e minimercado,61.5,53.5,B,B,False,Reprecificar (abaixo da curva),
+C-1365,Vendedor A,Vendedor,Varejo de vestuário,61.4,51.0,B,B,False,Proteger (saudável),
+C-1770,Vendedor B,Vendedor,Transporte (táxi e app),61.4,63.8,B,B,False,Proteger (saudável),
+C-0858,Vendedor A,Parceiro,Varejo de vestuário,61.3,62.3,B,B,False,Proteger (saudável),
+C-0316,Vendedor C,Parceiro,Alimentação fora do lar,61.3,61.3,B,B,False,Proteger (saudável),
+C-0520,Vendedor C,Parceiro,Alimentação fora do lar,61.2,65.2,B,A,False,Oferecer D0,agente
+C-0866,sem owner,Ads,Serviços automotivos,61.2,48.6,B,B,False,Win-back (queda forte),vendedor
+C-0497,sem owner,Ads,Serviços automotivos,61.2,44.3,B,B,False,Win-back (queda forte),
+C-1911,Vendedor A,Parceiro,Varejo de vestuário,61.2,41.7,B,B,False,Win-back (queda forte),
+C-0666,Vendedor A,Parceiro,Varejo de vestuário,61.2,64.1,B,B,False,Proteger (saudável),
+C-0154,Vendedor C,Parceiro,Alimentação fora do lar,61.1,58.7,B,B,False,Oferecer D0,agente
+C-0917,Vendedor C,Vendedor,Serviços automotivos,61.1,61.1,B,B,False,Proteger (saudável),
+C-0535,Vendedor B,Parceiro,Transporte (táxi e app),61.0,63.5,B,B,False,Oferecer D0,agente
+C-0807,Vendedor A,Vendedor,Beleza e estética,60.8,62.7,B,B,False,Proteger (saudável),
+C-0834,Vendedor C,Vendedor,Alimentação fora do lar,60.7,60.7,B,B,False,Proteger (saudável),
+C-1294,Vendedor B,Vendedor,Serviços automotivos,60.6,44.2,B,B,True,Win-back (queda forte),
+C-1887,Vendedor C,Parceiro,Alimentação fora do lar,60.6,65.0,B,B,False,Proteger (saudável),
+C-0465,Vendedor C,Vendedor,Beleza e estética,60.5,61.7,B,B,False,Proteger (saudável),
+C-1077,Vendedor C,Parceiro,Alimentação fora do lar,60.5,44.0,B,B,False,Win-back (queda forte),
+C-1167,Vendedor C,Vendedor,Beleza e estética,60.4,61.6,B,B,False,Proteger (saudável),
+C-0546,Vendedor C,Parceiro,Alimentação fora do lar,60.4,62.8,B,B,False,Proteger (saudável),
+C-0742,Vendedor A,Vendedor,Mercearia e minimercado,60.4,62.6,B,B,False,Oferecer D0,agente
+C-1203,sem owner,Indicação de cliente,Serviços automotivos,60.4,62.3,B,B,True,Proteger (saudável),
+C-1686,Vendedor A,Vendedor,Alimentação fora do lar,60.4,60.3,B,B,False,Proteger (saudável),
+C-1950,Vendedor A,Parceiro,Saúde e clínicas,60.3,63.8,B,B,False,Proteger (saudável),
+C-0346,sem owner,Indicação de cliente,Mercearia e minimercado,60.2,60.3,B,B,False,Proteger (saudável),
+C-1524,Vendedor B,Vendedor,Ambulante e feira,60.1,60.1,B,B,False,Proteger (saudável),
+C-1446,Vendedor B,Vendedor,Saúde e clínicas,60.0,61.2,B,B,False,Proteger (saudável),
+C-0795,Vendedor A,Vendedor,Alimentação fora do lar,60.0,61.1,B,B,False,Atenção (queda moderada),
+C-0282,Vendedor A,Parceiro,Alimentação fora do lar,59.9,61.8,B,B,False,Proteger (saudável),
+C-1730,sem owner,Ads,Educação e cursos,59.9,58.8,B,B,False,Oferecer D0,
+C-0255,sem owner,Ads,Mercearia e minimercado,59.9,57.4,B,B,False,Win-back (queda forte),vendedor
+C-0100,Vendedor A,Parceiro,Transporte (táxi e app),59.8,59.8,B,B,True,Proteger (saudável),
+C-0892,Vendedor B,Vendedor,Transporte (táxi e app),59.6,63.0,B,B,False,Proteger (saudável),
+C-1430,Vendedor A,Parceiro,Varejo de vestuário,59.6,63.9,B,B,False,Oferecer D0,agente
+C-1018,Vendedor C,Vendedor,Mercearia e minimercado,59.4,45.1,B,B,True,Proteger (saudável),
+C-1518,Vendedor B,Vendedor,Saúde e clínicas,59.4,63.6,B,B,False,Proteger (saudável),
+C-1889,Vendedor A,Vendedor,Transporte (táxi e app),59.4,60.1,B,B,False,Proteger (saudável),
+C-0634,sem owner,Ads,Alimentação fora do lar,59.4,62.8,B,B,False,Proteger (saudável),
+C-1169,Vendedor C,Parceiro,Alimentação fora do lar,59.3,61.5,B,B,True,Proteger (saudável),
+C-1136,Vendedor A,Vendedor,Material de construção,59.3,32.9,B,C,True,Win-back (queda forte),
+C-1896,Vendedor A,Parceiro,Material de construção,59.3,60.8,B,B,False,Proteger (saudável),
+C-0653,Vendedor C,Parceiro,Alimentação fora do lar,59.3,57.9,B,B,False,Proteger (saudável),
+C-1265,Vendedor C,Vendedor,Beleza e estética,59.2,62.7,B,B,False,Oferecer D0,
+C-0220,Vendedor A,Vendedor,Saúde e clínicas,59.2,43.5,B,B,True,Proteger (saudável),
+C-1055,Vendedor C,Vendedor,Alimentação fora do lar,59.1,62.7,B,B,False,Proteger (saudável),
+C-1388,Vendedor C,Vendedor,Mercearia e minimercado,59.0,60.9,B,B,False,Proteger (saudável),
+C-0035,Vendedor C,Vendedor,Beleza e estética,58.6,60.3,B,B,False,Proteger (saudável),
+C-1131,sem owner,Ads,Varejo de vestuário,58.6,59.6,B,B,False,Oferecer D0,
+C-0754,sem owner,Ads,Mercearia e minimercado,58.6,52.6,B,B,False,Win-back (queda forte),
+C-0185,Vendedor C,Parceiro,Alimentação fora do lar,58.6,62.6,B,B,False,Proteger (saudável),
+C-0475,Vendedor A,Parceiro,Mercearia e minimercado,58.6,51.9,B,B,True,Win-back (queda forte),vendedor
+C-1578,Vendedor B,Vendedor,Beleza e estética,58.5,60.8,B,B,True,Proteger (saudável),
+C-0021,Vendedor C,Parceiro,Alimentação fora do lar,58.5,62.1,B,B,False,Proteger (saudável),
+C-1523,sem owner,Ads,Beleza e estética,58.4,59.9,B,B,False,Proteger (saudável),
+C-1825,Vendedor C,Vendedor,Alimentação fora do lar,58.3,58.9,B,B,False,Proteger (saudável),
+C-0147,Vendedor C,Parceiro,Alimentação fora do lar,58.3,58.4,B,B,False,Proteger (saudável),
+C-1593,sem owner,Ads,Alimentação fora do lar,58.3,59.4,B,B,False,Proteger (saudável),
+C-0291,sem owner,Ads,Mercearia e minimercado,58.2,59.9,B,B,False,Oferecer D0,
+C-1627,Vendedor C,Vendedor,Alimentação fora do lar,58.2,50.2,B,B,False,Win-back (queda forte),vendedor
+C-1098,Vendedor C,Vendedor,Beleza e estética,58.2,61.6,B,B,False,Oferecer D0,agente
+C-0684,Vendedor C,Vendedor,Varejo de vestuário,58.2,57.3,B,B,False,Atenção (queda moderada),
+C-1670,sem owner,Ads,Varejo de vestuário,58.1,59.3,B,B,False,Reprecificar (abaixo da curva),
+C-1089,Vendedor C,Parceiro,Alimentação fora do lar,58.1,59.3,B,B,False,Proteger (saudável),
+C-1324,sem owner,Indicação de cliente,Alimentação fora do lar,58.0,59.7,B,B,False,Proteger (saudável),
+C-0242,sem owner,Indicação de cliente,Varejo de vestuário,58.0,61.2,B,B,False,Reprecificar (abaixo da curva),
+C-1988,sem owner,Ads,Varejo de vestuário,58.0,57.1,B,B,False,Atenção (queda moderada),
+C-0898,sem owner,Ads,Varejo de vestuário,58.0,57.7,B,B,False,Proteger (saudável),
+C-1785,sem owner,Ads,Saúde e clínicas,58.0,53.1,B,B,False,Win-back (queda forte),
+C-1057,Vendedor C,Vendedor,Mercearia e minimercado,57.9,60.3,B,B,False,Oferecer D0,
+C-1403,sem owner,Ads,Mercearia e minimercado,57.9,57.9,B,B,False,Proteger (saudável),
+C-0499,sem owner,Ads,Serviços automotivos,57.6,58.9,B,B,False,Proteger (saudável),
+C-0560,Vendedor A,Parceiro,Joalheria e ótica,57.5,60.5,B,B,False,Proteger (saudável),
+C-0910,Vendedor B,Vendedor,Alimentação fora do lar,57.5,61.2,B,B,False,Proteger (saudável),
+C-0388,Vendedor C,Vendedor,Beleza e estética,57.4,57.5,B,B,False,Proteger (saudável),
+C-1356,Vendedor C,Parceiro,Alimentação fora do lar,57.3,58.0,B,B,False,Oferecer D0,agente
+C-0279,Vendedor A,Vendedor,Alimentação fora do lar,57.2,56.9,B,B,False,Proteger (saudável),
+C-1818,Vendedor C,Vendedor,Transporte (táxi e app),57.1,57.1,B,B,False,Proteger (saudável),
+C-0540,Vendedor C,Parceiro,Alimentação fora do lar,57.0,55.8,B,B,False,Oferecer D0,agente
+C-0116,Vendedor C,Vendedor,Alimentação fora do lar,56.9,60.5,B,B,False,Oferecer D0,
+C-0251,Vendedor C,Vendedor,Serviços automotivos,56.8,44.4,B,B,False,Win-back (queda forte),
+C-1064,Vendedor C,Parceiro,Alimentação fora do lar,56.8,56.8,B,B,False,Proteger (saudável),
+C-0901,Vendedor C,Parceiro,Alimentação fora do lar,56.8,61.3,B,B,False,Proteger (saudável),
+C-0402,Vendedor A,Parceiro,Saúde e clínicas,56.8,62.0,B,B,False,Proteger (saudável),
+C-1218,Vendedor B,Vendedor,Varejo de vestuário,56.8,57.6,B,B,False,Atenção (queda moderada),
+C-1711,Vendedor B,Parceiro,Transporte (táxi e app),56.8,56.8,B,B,False,Proteger (saudável),
+C-0008,Vendedor C,Parceiro,Alimentação fora do lar,56.8,57.7,B,B,False,Proteger (saudável),
+C-0340,Vendedor A,Parceiro,Joalheria e ótica,56.7,58.1,B,B,False,Proteger (saudável),
+C-1600,Vendedor A,Parceiro,Varejo de vestuário,56.6,58.8,B,B,False,Oferecer D0,
+C-1026,Vendedor B,Vendedor,Transporte (táxi e app),56.6,57.8,B,B,False,Proteger (saudável),
+C-0482,Vendedor A,Vendedor,Alimentação fora do lar,56.6,56.6,B,B,False,Proteger (saudável),
+C-0009,Vendedor A,Vendedor,Beleza e estética,56.6,55.3,B,B,False,Proteger (saudável),
+C-0043,Vendedor B,Vendedor,Varejo de vestuário,56.5,60.3,B,B,False,Proteger (saudável),
+C-1828,Vendedor C,Vendedor,Serviços automotivos,56.5,57.6,B,B,False,Proteger (saudável),
+C-1607,sem owner,Indicação de cliente,Mercearia e minimercado,56.3,56.3,B,B,False,Reprecificar (abaixo da curva),
+C-1649,Vendedor A,Vendedor,Varejo de vestuário,56.3,51.4,B,B,False,Proteger (saudável),
+C-1592,Vendedor B,Vendedor,Educação e cursos,56.3,57.6,B,B,False,Oferecer D0,agente
+C-1536,sem owner,Ads,Alimentação fora do lar,56.3,56.3,B,B,False,Proteger (saudável),
+C-0527,Vendedor B,Vendedor,Serviços automotivos,56.1,59.9,B,B,False,Oferecer D0,
+C-1381,Vendedor B,Vendedor,Serviços automotivos,56.0,55.8,B,B,False,Proteger (saudável),
+C-0692,Vendedor B,Vendedor,Serviços automotivos,56.0,60.2,B,B,False,Proteger (saudável),
+C-0536,sem owner,Ads,Alimentação fora do lar,56.0,56.0,B,B,False,Proteger (saudável),
+C-1874,sem owner,Ads,Alimentação fora do lar,56.0,49.6,B,B,False,Win-back (queda forte),
+C-0423,Vendedor A,Vendedor,Mercearia e minimercado,56.0,57.1,B,B,False,Oferecer D0,
+C-1787,Vendedor B,Vendedor,Serviços automotivos,55.9,55.9,B,B,False,Proteger (saudável),
+C-1309,Vendedor C,Parceiro,Alimentação fora do lar,55.8,56.6,B,B,False,Reprecificar (abaixo da curva),
+C-1412,Vendedor C,Vendedor,Transporte (táxi e app),55.8,59.8,B,B,False,Oferecer D0,agente
+C-0415,sem owner,Indicação de cliente,Varejo de vestuário,55.8,59.7,B,B,False,Proteger (saudável),
+C-0588,Vendedor A,Parceiro,Varejo de vestuário,55.8,55.8,B,B,False,Oferecer D0,agente
+C-1361,Vendedor C,Parceiro,Alimentação fora do lar,55.7,55.7,B,B,False,Oferecer D0,agente
+C-1378,Vendedor B,Vendedor,Ambulante e feira,55.7,57.4,B,B,False,Proteger (saudável),
+C-0067,Vendedor B,Parceiro,Transporte (táxi e app),55.6,57.1,B,B,False,Proteger (saudável),
+C-0039,sem owner,Ads,Alimentação fora do lar,55.6,43.3,B,B,False,Win-back (queda forte),
+C-0290,Vendedor C,Parceiro,Alimentação fora do lar,55.6,54.3,B,B,False,Proteger (saudável),
+C-1714,sem owner,Ads,Saúde e clínicas,55.6,59.1,B,B,False,Proteger (saudável),
+C-0001,Vendedor B,Vendedor,Varejo de vestuário,55.5,39.3,B,C,False,Atenção (queda moderada),
+C-0381,sem owner,Ads,Beleza e estética,55.5,57.9,B,B,False,Proteger (saudável),
+C-1418,Vendedor B,Vendedor,Alimentação fora do lar,55.4,55.4,B,B,False,Reprecificar (abaixo da curva),
+C-0612,Vendedor C,Vendedor,Beleza e estética,55.3,55.3,B,B,False,Proteger (saudável),
+C-1719,sem owner,Ads,Alimentação fora do lar,55.2,60.0,B,B,False,Proteger (saudável),
+C-0491,Vendedor C,Parceiro,Alimentação fora do lar,55.2,55.8,B,B,False,Proteger (saudável),
+C-0836,Vendedor C,Vendedor,Ambulante e feira,55.2,56.4,B,B,False,Proteger (saudável),
+C-0581,Vendedor A,Parceiro,Saúde e clínicas,55.0,42.0,B,B,False,Win-back (queda forte),
+C-1980,Vendedor A,Vendedor,Mercearia e minimercado,55.0,46.9,B,B,False,Reprecificar (abaixo da curva),
+C-1175,sem owner,Ads,Material de construção,54.9,55.2,B,B,False,Atenção (queda moderada),
+C-1959,Vendedor A,Parceiro,Beleza e estética,54.9,55.7,B,B,False,Oferecer D0,
+C-1357,sem owner,Ads,Saúde e clínicas,54.8,54.8,B,B,False,Oferecer D0,agente
+C-0951,Vendedor A,Parceiro,Mercearia e minimercado,54.4,54.4,B,B,False,Proteger (saudável),
+C-0386,sem owner,Ads,Saúde e clínicas,54.3,56.6,B,B,False,Proteger (saudável),
+C-0830,sem owner,Ads,Beleza e estética,54.1,47.8,B,B,False,Win-back (queda forte),
+C-0142,Vendedor A,Parceiro,Saúde e clínicas,54.1,54.1,B,B,False,Proteger (saudável),
+C-0176,Vendedor B,Parceiro,Transporte (táxi e app),54.0,54.8,B,B,False,Proteger (saudável),
+C-0861,Vendedor B,Parceiro,Transporte (táxi e app),53.7,58.3,B,B,False,Proteger (saudável),
+C-1815,Vendedor C,Vendedor,Alimentação fora do lar,53.7,56.3,B,B,False,Proteger (saudável),
+C-1626,Vendedor A,Parceiro,Varejo de vestuário,53.7,53.7,B,B,False,Proteger (saudável),
+C-0598,Vendedor A,Vendedor,Transporte (táxi e app),53.6,54.8,B,B,False,Proteger (saudável),
+C-1189,Vendedor A,Vendedor,Beleza e estética,53.6,55.2,B,B,False,Oferecer D0,
+C-0129,Vendedor B,Vendedor,Transporte (táxi e app),53.5,55.1,B,B,False,Proteger (saudável),
+C-0294,Vendedor A,Parceiro,Mercearia e minimercado,53.5,56.0,B,B,False,Oferecer D0,
+C-0568,Vendedor A,Vendedor,Serviços automotivos,53.4,53.4,B,B,False,Oferecer D0,agente
+C-0696,Vendedor B,Vendedor,Varejo de vestuário,53.4,53.4,B,B,False,Reprecificar (abaixo da curva),
+C-0254,sem owner,Indicação de cliente,Varejo de vestuário,53.3,53.1,B,B,False,Proteger (saudável),
+C-0135,Vendedor A,Vendedor,Alimentação fora do lar,53.2,49.0,B,B,True,Proteger (saudável),
+C-0037,sem owner,Ads,Mercearia e minimercado,53.2,53.2,B,B,False,Oferecer D0,agente
+C-0406,Vendedor A,Parceiro,Serviços automotivos,53.2,40.3,B,C,False,Win-back (queda forte),
+C-1758,sem owner,Ads,Varejo de vestuário,53.1,41.7,B,B,False,Win-back (queda forte),
+C-1805,Vendedor B,Parceiro,Transporte (táxi e app),52.9,54.8,B,B,False,Oferecer D0,
+C-0942,sem owner,Indicação de cliente,Saúde e clínicas,52.8,56.1,B,B,False,Proteger (saudável),
+C-1285,Vendedor A,Vendedor,Serviços automotivos,52.7,47.5,B,B,False,Reprecificar (abaixo da curva),
+C-0622,Vendedor A,Vendedor,Alimentação fora do lar,52.6,34.5,B,C,False,Oferecer D0,agente
+C-1615,sem owner,Indicação de cliente,Saúde e clínicas,52.5,48.0,B,B,False,Win-back (queda forte),vendedor
+C-1256,sem owner,Ads,Varejo de vestuário,52.4,51.5,B,B,False,Oferecer D0,
+C-0865,Vendedor C,Parceiro,Alimentação fora do lar,52.3,54.3,B,B,False,Proteger (saudável),
+C-1521,sem owner,Ads,Alimentação fora do lar,52.1,55.5,B,B,False,Oferecer D0,
+C-1842,Vendedor B,Parceiro,Transporte (táxi e app),52.1,53.4,B,B,False,Proteger (saudável),
+C-0521,sem owner,Ads,Serviços automotivos,52.0,55.3,B,B,False,Oferecer D0,
+C-1396,Vendedor A,Parceiro,Material de construção,52.0,47.5,B,B,False,Oferecer D0,
+C-1461,Vendedor B,Vendedor,Mercearia e minimercado,52.0,36.6,B,C,False,Reprecificar (abaixo da curva),
+C-1505,sem owner,Ads,Serviços automotivos,51.8,51.8,B,B,False,Reprecificar (abaixo da curva),
+C-0879,Vendedor B,Parceiro,Transporte (táxi e app),51.7,51.6,B,B,False,Proteger (saudável),
+C-1313,Vendedor C,Parceiro,Alimentação fora do lar,51.7,54.7,B,B,False,Proteger (saudável),
+C-1398,Vendedor C,Vendedor,Varejo de vestuário,51.7,51.7,B,B,False,Oferecer D0,agente
+C-1659,Vendedor B,Parceiro,Transporte (táxi e app),51.6,48.9,B,B,False,Proteger (saudável),
+C-0841,Vendedor C,Vendedor,Educação e cursos,51.5,35.0,B,C,False,Oferecer D0,agente
+C-1525,Vendedor A,Vendedor,Alimentação fora do lar,51.4,44.4,B,B,False,Win-back (queda forte),vendedor
+C-1804,sem owner,Ads,Ambulante e feira,51.4,50.0,B,B,False,Oferecer D0,
+C-1926,Vendedor A,Parceiro,Varejo de vestuário,51.4,50.0,B,B,False,Oferecer D0,agente
+C-1017,Vendedor B,Parceiro,Alimentação fora do lar,51.4,51.4,B,B,False,Proteger (saudável),
+C-1901,sem owner,Ads,Educação e cursos,51.3,34.6,B,C,False,Win-back (queda forte),
+C-0197,Vendedor C,Vendedor,Transporte (táxi e app),51.3,51.3,B,B,False,Proteger (saudável),
+C-0931,sem owner,Ads,Transporte (táxi e app),51.2,54.2,B,B,False,Proteger (saudável),
+C-0675,Vendedor C,Parceiro,Alimentação fora do lar,51.1,50.4,B,B,False,Proteger (saudável),
+C-0838,Vendedor A,Parceiro,Mercearia e minimercado,51.1,51.1,B,B,False,Oferecer D0,agente
+C-0823,Vendedor B,Parceiro,Transporte (táxi e app),51.0,52.3,B,B,False,Oferecer D0,agente
+C-0284,Vendedor C,Parceiro,Alimentação fora do lar,51.0,51.9,B,B,False,Proteger (saudável),
+C-0711,sem owner,Indicação de cliente,Beleza e estética,50.9,51.8,B,B,False,Proteger (saudável),
+C-1402,Vendedor A,Parceiro,Alimentação fora do lar,50.9,40.8,B,B,False,Proteger (saudável),
+C-0897,sem owner,Ads,Alimentação fora do lar,50.9,38.4,B,C,False,Win-back (queda forte),
+C-0016,sem owner,Ads,Alimentação fora do lar,50.9,50.9,B,B,False,Proteger (saudável),
+C-1029,Vendedor C,Parceiro,Alimentação fora do lar,50.8,50.8,B,B,False,Proteger (saudável),
+C-1479,Vendedor B,Vendedor,Serviços automotivos,50.8,37.8,B,C,False,Win-back (queda forte),
+C-1100,Vendedor C,Vendedor,Beleza e estética,50.7,48.7,B,B,False,Proteger (saudável),
+C-0350,Vendedor A,Vendedor,Transporte (táxi e app),50.6,50.6,B,B,False,Oferecer D0,agente
+C-1149,Vendedor C,Parceiro,Alimentação fora do lar,50.6,50.4,B,B,False,Proteger (saudável),
+C-1476,sem owner,Ads,Saúde e clínicas,50.5,44.2,B,B,False,Win-back (queda forte),
+C-1958,Vendedor C,Parceiro,Alimentação fora do lar,50.5,50.5,B,B,False,Oferecer D0,agente
+C-1243,Vendedor B,Vendedor,Transporte (táxi e app),50.5,52.3,B,B,False,Proteger (saudável),
+C-1316,Vendedor A,Parceiro,Material de construção,50.4,37.5,B,C,False,Win-back (queda forte),
+C-0329,sem owner,Indicação de cliente,Serviços automotivos,50.4,50.4,B,B,False,Proteger (saudável),
+C-0366,Vendedor B,Vendedor,Varejo de vestuário,50.4,50.4,B,B,False,Proteger (saudável),
+C-1782,Vendedor B,Parceiro,Transporte (táxi e app),50.3,53.9,B,B,False,Proteger (saudável),
+C-1488,sem owner,Ads,Varejo de vestuário,50.3,43.6,B,B,False,Win-back (queda forte),
+C-0195,Vendedor C,Parceiro,Alimentação fora do lar,50.2,50.2,B,B,False,Oferecer D0,agente
+C-0345,sem owner,Ads,Saúde e clínicas,50.2,41.0,B,B,False,Win-back (queda forte),
+C-1807,sem owner,Ads,Saúde e clínicas,50.1,52.4,B,B,False,Proteger (saudável),
+C-0906,sem owner,Ads,Transporte (táxi e app),50.0,51.8,B,B,False,Proteger (saudável),
+C-0635,Vendedor B,Vendedor,Mercearia e minimercado,49.8,51.1,B,B,False,Proteger (saudável),
+C-0198,Vendedor C,Vendedor,Mercearia e minimercado,49.8,51.5,B,B,False,Proteger (saudável),
+C-1352,Vendedor C,Parceiro,Alimentação fora do lar,49.8,53.0,B,B,False,Proteger (saudável),
+C-0586,sem owner,Indicação de cliente,Mercearia e minimercado,49.8,49.8,B,B,False,Proteger (saudável),
+C-1747,Vendedor C,Parceiro,Alimentação fora do lar,49.7,50.5,B,B,False,Proteger (saudável),
+C-0510,Vendedor B,Vendedor,Beleza e estética,49.7,53.3,B,B,False,Proteger (saudável),
+C-0451,Vendedor C,Vendedor,Varejo de vestuário,49.6,51.6,B,B,False,Oferecer D0,
+C-0085,sem owner,Ads,Serviços automotivos,49.6,51.7,B,B,False,Proteger (saudável),
+C-0032,Vendedor A,Parceiro,Varejo de vestuário,49.6,49.6,B,B,False,Oferecer D0,agente
+C-1325,Vendedor B,Vendedor,Varejo de vestuário,49.5,52.6,B,B,False,Proteger (saudável),
+C-0903,Vendedor A,Parceiro,Ambulante e feira,49.4,47.8,B,B,False,Proteger (saudável),
+C-0494,Vendedor B,Parceiro,Transporte (táxi e app),49.4,51.4,B,B,False,Proteger (saudável),
+C-1621,Vendedor C,Vendedor,Varejo de vestuário,49.3,49.3,B,B,False,Oferecer D0,agente
+C-1665,Vendedor C,Parceiro,Alimentação fora do lar,49.3,51.9,B,B,False,Oferecer D0,agente
+C-1355,sem owner,Indicação de cliente,Ambulante e feira,49.3,49.7,B,B,False,Proteger (saudável),
+C-0926,Vendedor B,Parceiro,Transporte (táxi e app),49.2,49.0,B,B,False,Proteger (saudável),
+C-1873,sem owner,Indicação de cliente,Alimentação fora do lar,49.2,51.3,B,B,False,Oferecer D0,
+C-0556,sem owner,Ads,Varejo de vestuário,49.0,35.7,B,C,False,Win-back (queda forte),
+C-0519,Vendedor B,Vendedor,Transporte (táxi e app),48.9,34.2,B,C,True,Win-back (queda forte),
+C-1360,Vendedor B,Vendedor,Mercearia e minimercado,48.9,38.2,B,C,False,Reprecificar (abaixo da curva),
+C-0119,Vendedor C,Vendedor,Serviços automotivos,48.9,49.7,B,B,False,Proteger (saudável),
+C-0725,Vendedor B,Parceiro,Alimentação fora do lar,48.7,51.8,B,B,False,Oferecer D0,agente
+C-0380,sem owner,Ads,Varejo de vestuário,48.7,39.6,B,C,False,Win-back (queda forte),
+C-1610,Vendedor A,Vendedor,Ambulante e feira,48.6,48.6,B,B,False,Proteger (saudável),
+C-0570,Vendedor B,Parceiro,Transporte (táxi e app),48.5,50.8,B,B,False,Proteger (saudável),
+C-0188,Vendedor C,Parceiro,Alimentação fora do lar,48.5,53.9,B,B,False,Proteger (saudável),
+C-0103,Vendedor A,Vendedor,Varejo de vestuário,48.5,36.0,B,C,True,Acompanhar,
+C-1564,Vendedor A,Parceiro,Varejo de vestuário,48.5,48.5,B,B,False,Proteger (saudável),
+C-1140,Vendedor C,Parceiro,Alimentação fora do lar,48.4,50.0,B,B,False,Proteger (saudável),
+C-1088,Vendedor A,Parceiro,Mercearia e minimercado,48.3,48.3,B,B,False,Proteger (saudável),
+C-0505,sem owner,Ads,Saúde e clínicas,48.1,46.6,B,B,False,Atenção (queda moderada),
+C-1652,Vendedor C,Parceiro,Alimentação fora do lar,48.1,47.9,B,B,False,Proteger (saudável),
+C-0664,Vendedor A,Parceiro,Saúde e clínicas,48.0,51.2,B,B,False,Oferecer D0,
+C-1330,Vendedor C,Parceiro,Alimentação fora do lar,47.9,49.3,B,B,False,Oferecer D0,
+C-1114,sem owner,Ads,Transporte (táxi e app),47.8,50.0,B,B,False,Proteger (saudável),
+C-0543,Vendedor A,Vendedor,Mercearia e minimercado,47.8,47.9,B,B,False,Proteger (saudável),
+C-0309,Vendedor A,Parceiro,Alimentação fora do lar,47.6,38.6,B,C,False,Win-back (queda forte),
+C-1918,Vendedor A,Vendedor,Transporte (táxi e app),47.4,49.6,B,B,True,Proteger (saudável),
+C-1050,Vendedor A,Parceiro,Mercearia e minimercado,47.3,32.3,B,C,False,Reprecificar (abaixo da curva),
+C-0122,Vendedor B,Vendedor,Varejo de vestuário,47.2,51.1,B,B,False,Proteger (saudável),
+C-1051,Vendedor B,Vendedor,Ambulante e feira,47.2,51.0,B,B,False,Proteger (saudável),
+C-0244,sem owner,Ads,Material de construção,47.2,48.8,B,B,False,Proteger (saudável),
+C-0724,Vendedor A,Vendedor,Saúde e clínicas,47.2,47.2,B,B,False,Proteger (saudável),
+C-0552,Vendedor B,Vendedor,Beleza e estética,47.1,49.8,B,B,False,Proteger (saudável),
+C-0183,Vendedor B,Parceiro,Transporte (táxi e app),47.1,47.1,B,B,True,Proteger (saudável),
+C-0689,sem owner,Ads,Varejo de vestuário,47.0,50.6,B,B,False,Oferecer D0,agente
+C-0442,Vendedor C,Parceiro,Alimentação fora do lar,47.0,47.6,B,B,False,Proteger (saudável),
+C-0318,Vendedor C,Vendedor,Beleza e estética,46.8,50.0,B,B,False,Proteger (saudável),
+C-1601,Vendedor A,Parceiro,Transporte (táxi e app),46.7,47.9,B,B,False,Proteger (saudável),
+C-1932,Vendedor A,Parceiro,Ambulante e feira,46.7,49.3,B,B,False,Proteger (saudável),
+C-1945,sem owner,Ads,Mercearia e minimercado,46.7,50.8,B,B,False,Proteger (saudável),
+C-1056,Vendedor A,Vendedor,Serviços automotivos,46.6,33.6,B,C,False,Win-back (queda forte),
+C-1004,Vendedor A,Vendedor,Ambulante e feira,46.5,46.5,B,B,False,Proteger (saudável),
+C-1146,sem owner,Indicação de cliente,Ambulante e feira,46.5,48.0,B,B,False,Proteger (saudável),
+C-1915,Vendedor A,Parceiro,Mercearia e minimercado,46.5,47.7,B,B,False,Proteger (saudável),
+C-0831,Vendedor C,Vendedor,Alimentação fora do lar,46.4,32.4,B,C,False,Acompanhar,
+C-0314,sem owner,Ads,Mercearia e minimercado,46.4,33.9,B,C,False,Reprecificar (abaixo da curva),
+C-1228,Vendedor A,Vendedor,Transporte (táxi e app),46.4,34.0,B,C,False,Win-back (queda forte),
+C-1952,sem owner,Ads,Mercearia e minimercado,46.3,42.7,B,B,False,Proteger (saudável),
+C-1468,Vendedor A,Parceiro,Varejo de vestuário,46.3,31.5,B,C,True,Acompanhar,
+C-1034,sem owner,Ads,Transporte (táxi e app),46.2,48.1,B,B,False,Proteger (saudável),
+C-0900,Vendedor B,Vendedor,Alimentação fora do lar,46.2,36.7,B,C,False,Acompanhar,
+C-0644,Vendedor C,Vendedor,Ambulante e feira,46.2,50.9,B,B,False,Proteger (saudável),
+C-0941,Vendedor C,Vendedor,Transporte (táxi e app),46.2,47.3,B,B,False,Proteger (saudável),
+C-0757,Vendedor B,Parceiro,Transporte (táxi e app),46.2,48.4,B,B,False,Oferecer D0,agente
+C-1937,sem owner,Indicação de cliente,Mercearia e minimercado,46.2,48.8,B,B,False,Oferecer D0,
+C-1869,Vendedor A,Parceiro,Varejo de vestuário,46.0,43.1,B,B,False,Win-back (queda forte),
+C-0940,Vendedor C,Parceiro,Alimentação fora do lar,46.0,45.5,B,B,False,Atenção (queda moderada),
+C-1317,sem owner,Ads,Ambulante e feira,45.9,48.9,B,B,False,Proteger (saudável),
+C-1604,sem owner,Indicação de cliente,Varejo de vestuário,45.9,47.7,B,B,False,Proteger (saudável),
+C-0259,sem owner,Indicação de cliente,Beleza e estética,45.7,48.0,B,B,False,Proteger (saudável),
+C-0164,Vendedor C,Parceiro,Alimentação fora do lar,45.7,45.7,B,B,False,Proteger (saudável),
+C-0428,Vendedor A,Vendedor,Transporte (táxi e app),45.6,35.2,B,C,False,Acompanhar,
+C-0156,sem owner,Indicação de cliente,Serviços automotivos,45.5,45.5,B,B,False,Proteger (saudável),
+C-0051,Vendedor C,Vendedor,Varejo de vestuário,45.5,48.5,B,B,False,Reprecificar (abaixo da curva),
+C-0630,sem owner,Ads,Serviços automotivos,45.4,40.5,B,B,False,Proteger (saudável),
+C-0924,sem owner,Ads,Transporte (táxi e app),45.4,48.0,B,B,False,Proteger (saudável),
+C-1015,Vendedor B,Vendedor,Alimentação fora do lar,45.3,47.0,B,B,False,Proteger (saudável),
+C-1984,sem owner,Ads,Alimentação fora do lar,45.3,46.1,B,B,False,Proteger (saudável),
+C-1831,Vendedor A,Parceiro,Varejo de vestuário,45.3,45.3,B,B,True,Proteger (saudável),
+C-0391,Vendedor B,Parceiro,Transporte (táxi e app),45.2,43.6,B,B,False,Proteger (saudável),
+C-0875,sem owner,Ads,Serviços automotivos,45.2,45.2,B,B,True,Proteger (saudável),
+C-0501,sem owner,Ads,Beleza e estética,45.2,47.1,B,B,False,Proteger (saudável),
+C-0347,Vendedor C,Vendedor,Varejo de vestuário,45.2,38.2,B,C,False,Acompanhar,
+C-0750,Vendedor B,Vendedor,Educação e cursos,45.2,45.8,B,B,False,Proteger (saudável),
+C-1350,Vendedor C,Vendedor,Transporte (táxi e app),45.1,47.9,B,B,False,Oferecer D0,
+C-0405,Vendedor B,Parceiro,Transporte (táxi e app),45.1,43.2,B,B,False,Proteger (saudável),
+C-1239,sem owner,Indicação de cliente,Saúde e clínicas,45.1,45.1,B,B,False,Oferecer D0,agente
+C-0533,Vendedor B,Parceiro,Transporte (táxi e app),45.0,49.0,B,B,False,Proteger (saudável),
+C-0882,Vendedor B,Vendedor,Alimentação fora do lar,45.0,41.0,B,B,False,Atenção (queda moderada),
+C-0583,sem owner,Ads,Varejo de vestuário,44.9,48.3,B,B,False,Proteger (saudável),
+C-1320,sem owner,Ads,Ambulante e feira,44.9,44.9,B,B,False,Proteger (saudável),
+C-1546,Vendedor B,Parceiro,Transporte (táxi e app),44.9,46.2,B,B,False,Proteger (saudável),
+C-0647,Vendedor A,Vendedor,Ambulante e feira,44.9,41.8,B,B,False,Win-back (queda forte),
+C-0422,sem owner,Ads,Beleza e estética,44.9,48.3,B,B,False,Proteger (saudável),
+C-0671,sem owner,Ads,Varejo de vestuário,44.8,46.0,B,B,False,Proteger (saudável),
+C-0099,sem owner,Ads,Alimentação fora do lar,44.6,40.8,B,B,False,Win-back (queda forte),
+C-1362,Vendedor B,Parceiro,Transporte (táxi e app),44.6,50.1,B,B,False,Oferecer D0,
+C-0392,Vendedor C,Parceiro,Alimentação fora do lar,44.5,50.1,B,B,False,Proteger (saudável),
+C-1230,Vendedor B,Vendedor,Serviços automotivos,44.4,34.9,B,C,False,Acompanhar,
+C-1121,sem owner,Ads,Alimentação fora do lar,44.2,37.8,B,C,False,Win-back (queda forte),
+C-0980,Vendedor A,Vendedor,Transporte (táxi e app),44.2,44.2,B,B,False,Proteger (saudável),
+C-1741,sem owner,Ads,Saúde e clínicas,44.1,35.5,B,C,False,Win-back (queda forte),
+C-0403,sem owner,Indicação de cliente,Alimentação fora do lar,44.1,45.3,B,B,False,Proteger (saudável),
+C-1225,Vendedor A,Vendedor,Ambulante e feira,44.0,45.2,B,B,False,Proteger (saudável),
+C-1445,Vendedor C,Vendedor,Beleza e estética,44.0,44.0,B,B,False,Proteger (saudável),
+C-0304,Vendedor A,Parceiro,Ambulante e feira,44.0,46.0,B,B,False,Proteger (saudável),
+C-1031,Vendedor A,Parceiro,Mercearia e minimercado,43.9,46.5,B,B,True,Proteger (saudável),
+C-1410,sem owner,Ads,Transporte (táxi e app),43.9,45.3,B,B,False,Proteger (saudável),
+C-1081,Vendedor B,Parceiro,Transporte (táxi e app),43.8,39.4,B,C,False,Win-back (queda forte),
+C-1343,sem owner,Indicação de cliente,Varejo de vestuário,43.7,46.6,B,B,False,Proteger (saudável),
+C-1647,sem owner,Ads,Alimentação fora do lar,43.6,45.4,B,B,False,Proteger (saudável),
+C-0462,sem owner,Ads,Varejo de vestuário,43.6,43.6,B,B,False,Proteger (saudável),
+C-1771,Vendedor B,Parceiro,Transporte (táxi e app),43.6,45.0,B,B,False,Oferecer D0,
+C-1491,Vendedor A,Parceiro,Saúde e clínicas,43.5,45.3,B,B,False,Oferecer D0,
+C-1266,Vendedor C,Parceiro,Alimentação fora do lar,43.5,45.2,B,B,False,Oferecer D0,
+C-1875,sem owner,Indicação de cliente,Alimentação fora do lar,43.5,48.2,B,B,False,Proteger (saudável),
+C-0313,Vendedor B,Vendedor,Alimentação fora do lar,43.5,46.8,B,B,False,Proteger (saudável),
+C-1063,sem owner,Indicação de cliente,Varejo de vestuário,43.4,38.9,B,C,False,Acompanhar,
+C-1047,Vendedor B,Parceiro,Transporte (táxi e app),43.2,44.1,B,B,False,Proteger (saudável),
+C-1535,sem owner,Indicação de cliente,Ambulante e feira,43.2,45.2,B,B,False,Proteger (saudável),
+C-1429,Vendedor B,Parceiro,Transporte (táxi e app),43.2,46.3,B,B,False,Proteger (saudável),
+C-1023,Vendedor C,Vendedor,Beleza e estética,43.1,41.1,B,B,False,Oferecer D0,
+C-0246,sem owner,Indicação de cliente,Beleza e estética,43.1,43.6,B,B,False,Proteger (saudável),
+C-0163,Vendedor B,Parceiro,Transporte (táxi e app),43.1,46.4,B,B,False,Proteger (saudável),
+C-0762,sem owner,Indicação de cliente,Transporte (táxi e app),43.0,42.3,B,B,False,Oferecer D0,agente
+C-1492,sem owner,Indicação de cliente,Serviços automotivos,42.9,47.3,B,B,False,Proteger (saudável),
+C-1109,Vendedor C,Vendedor,Varejo de vestuário,42.8,42.8,B,B,True,Proteger (saudável),
+C-1567,Vendedor A,Parceiro,Ambulante e feira,42.7,42.9,B,B,False,Proteger (saudável),
+C-1822,sem owner,Ads,Alimentação fora do lar,42.7,45.2,B,B,False,Proteger (saudável),
+C-1101,Vendedor A,Parceiro,Mercearia e minimercado,42.7,42.7,B,B,False,Proteger (saudável),
+C-1930,Vendedor A,Vendedor,Beleza e estética,42.6,42.1,B,B,True,Proteger (saudável),
+C-1760,Vendedor B,Vendedor,Educação e cursos,42.4,37.7,B,C,False,Win-back (queda forte),
+C-1987,Vendedor B,Parceiro,Ambulante e feira,42.4,44.5,B,B,False,Oferecer D0,agente
+C-0703,sem owner,Ads,Educação e cursos,42.4,37.9,B,C,False,Win-back (queda forte),
+C-1087,Vendedor B,Vendedor,Educação e cursos,42.4,44.1,B,B,False,Proteger (saudável),
+C-0990,sem owner,Ads,Beleza e estética,42.4,43.0,B,B,True,Proteger (saudável),
+C-0484,sem owner,Indicação de cliente,Transporte (táxi e app),42.4,42.1,B,B,False,Proteger (saudável),
+C-1877,Vendedor A,Vendedor,Alimentação fora do lar,42.3,43.0,B,B,False,Proteger (saudável),
+C-0720,Vendedor C,Vendedor,Varejo de vestuário,42.2,43.8,B,B,False,Reprecificar (abaixo da curva),
+C-0912,sem owner,Ads,Alimentação fora do lar,42.2,42.2,B,B,True,Proteger (saudável),
+C-0190,sem owner,Ads,Varejo de vestuário,42.1,46.3,B,B,False,Proteger (saudável),
+C-1962,Vendedor A,Parceiro,Transporte (táxi e app),42.1,43.5,B,B,False,Oferecer D0,agente
+C-0716,Vendedor A,Parceiro,Joalheria e ótica,42.0,37.5,B,C,False,Oferecer D0,
+C-0429,Vendedor B,Parceiro,Ambulante e feira,42.0,44.5,B,B,False,Proteger (saudável),
+C-0437,Vendedor B,Vendedor,Ambulante e feira,41.9,43.1,B,B,False,Proteger (saudável),
+C-0275,Vendedor B,Vendedor,Ambulante e feira,41.9,41.9,B,B,False,Proteger (saudável),
+C-0222,Vendedor B,Vendedor,Beleza e estética,41.9,31.2,B,C,False,Acompanhar,
+C-0332,sem owner,Ads,Alimentação fora do lar,41.8,43.8,B,B,False,Proteger (saudável),
+C-0989,Vendedor A,Parceiro,Educação e cursos,41.7,31.0,B,C,False,Oferecer D0,agente
+C-1103,Vendedor B,Vendedor,Transporte (táxi e app),41.7,44.1,B,B,False,Proteger (saudável),
+C-1575,Vendedor B,Vendedor,Serviços automotivos,41.6,36.9,B,C,False,Acompanhar,
+C-1163,Vendedor B,Vendedor,Ambulante e feira,41.6,42.8,B,B,False,Proteger (saudável),
+C-0864,Vendedor C,Vendedor,Varejo de vestuário,41.4,42.1,B,B,False,Reprecificar (abaixo da curva),
+C-1296,Vendedor B,Vendedor,Beleza e estética,41.4,42.2,B,B,False,Reprecificar (abaixo da curva),
+C-1049,Vendedor B,Vendedor,Alimentação fora do lar,41.4,27.3,B,C,False,Oferecer D0,agente
+C-0907,sem owner,Indicação de cliente,Alimentação fora do lar,41.0,42.0,C,B,False,Proteger (saudável),
+C-0158,Vendedor C,Vendedor,Alimentação fora do lar,40.9,43.3,C,B,False,Reprecificar (abaixo da curva),
+C-1553,Vendedor B,Vendedor,Transporte (táxi e app),40.7,42.6,C,B,False,Atenção (queda moderada),agente
+C-0238,Vendedor C,Parceiro,Alimentação fora do lar,40.7,42.5,C,B,False,Proteger (saudável),
+C-1145,Vendedor C,Vendedor,Serviços automotivos,40.6,40.8,C,B,False,Atenção (queda moderada),agente
+C-1623,Vendedor B,Parceiro,Transporte (táxi e app),40.6,43.2,C,B,False,Proteger (saudável),
+C-0962,Vendedor B,Vendedor,Beleza e estética,40.6,29.4,C,C,False,Win-back (queda forte),
+C-1576,Vendedor B,Vendedor,Transporte (táxi e app),40.5,36.6,C,C,False,Win-back (queda forte),agente
+C-0777,Vendedor C,Parceiro,Alimentação fora do lar,40.4,35.1,C,C,False,Acompanhar,
+C-0642,Vendedor B,Parceiro,Transporte (táxi e app),40.4,40.6,C,B,False,Proteger (saudável),
+C-1083,Vendedor B,Parceiro,Transporte (táxi e app),40.3,40.3,C,C,False,Acompanhar,
+C-0920,Vendedor C,Parceiro,Alimentação fora do lar,40.3,38.4,C,C,True,Acompanhar,
+C-0311,Vendedor B,Parceiro,Transporte (táxi e app),40.2,40.8,C,B,False,Proteger (saudável),
+C-0636,sem owner,Indicação de cliente,Ambulante e feira,40.2,39.8,C,C,False,Acompanhar,
+C-1257,sem owner,Ads,Transporte (táxi e app),40.1,34.9,C,C,False,Win-back (queda forte),agente
+C-1372,Vendedor B,Parceiro,Transporte (táxi e app),40.0,41.7,C,B,False,Proteger (saudável),
+C-0786,Vendedor C,Vendedor,Beleza e estética,40.0,42.0,C,B,False,Proteger (saudável),
+C-1353,sem owner,Ads,Alimentação fora do lar,39.9,39.9,C,C,False,Acompanhar,
+C-1406,Vendedor A,Vendedor,Alimentação fora do lar,39.9,36.6,C,C,True,Win-back (queda forte),agente
+C-1186,Vendedor A,Vendedor,Ambulante e feira,39.8,41.1,C,B,False,Reprecificar (abaixo da curva),
+C-1161,Vendedor A,Parceiro,Educação e cursos,39.8,31.5,C,C,False,Win-back (queda forte),agente
+C-0240,sem owner,Ads,Educação e cursos,39.8,44.2,C,B,False,Proteger (saudável),
+C-1716,sem owner,Ads,Varejo de vestuário,39.7,36.4,C,C,False,Win-back (queda forte),agente
+C-1545,Vendedor A,Parceiro,Beleza e estética,39.7,34.0,C,C,False,Acompanhar,
+C-0046,Vendedor A,Vendedor,Beleza e estética,39.7,40.6,C,B,False,Proteger (saudável),
+C-0821,Vendedor B,Parceiro,Transporte (táxi e app),39.6,34.4,C,C,False,Win-back (queda forte),agente
+C-1222,Vendedor B,Vendedor,Beleza e estética,39.6,43.5,C,B,False,Oferecer D0,
+C-1238,Vendedor C,Vendedor,Educação e cursos,39.6,41.6,C,B,False,Reprecificar (abaixo da curva),
+C-0486,Vendedor A,Vendedor,Transporte (táxi e app),39.4,39.8,C,C,False,Acompanhar,
+C-1251,Vendedor B,Vendedor,Beleza e estética,39.4,39.6,C,C,False,Acompanhar,
+C-1072,Vendedor C,Vendedor,Ambulante e feira,39.4,40.9,C,B,False,Proteger (saudável),
+C-0420,Vendedor C,Parceiro,Alimentação fora do lar,39.3,41.1,C,B,False,Proteger (saudável),
+C-0970,sem owner,Ads,Ambulante e feira,39.2,39.8,C,C,False,Acompanhar,
+C-0639,Vendedor B,Parceiro,Transporte (táxi e app),39.2,42.4,C,B,False,Oferecer D0,agente
+C-0601,Vendedor C,Vendedor,Beleza e estética,39.2,40.0,C,C,False,Acompanhar,
+C-1129,Vendedor C,Parceiro,Alimentação fora do lar,39.1,31.1,C,C,False,Reprecificar (abaixo da curva),
+C-0074,Vendedor B,Vendedor,Mercearia e minimercado,39.1,41.5,C,B,False,Reprecificar (abaixo da curva),
+C-0005,sem owner,Ads,Ambulante e feira,39.1,37.5,C,C,False,Atenção (queda moderada),agente
+C-0030,sem owner,Ads,Beleza e estética,39.0,41.3,C,B,False,Oferecer D0,
+C-1595,Vendedor B,Parceiro,Transporte (táxi e app),39.0,41.0,C,B,False,Proteger (saudável),
+C-1738,sem owner,Ads,Ambulante e feira,39.0,41.6,C,B,False,Proteger (saudável),
+C-1226,Vendedor C,Vendedor,Ambulante e feira,38.8,40.1,C,C,False,Acompanhar,
+C-0241,sem owner,Indicação de cliente,Alimentação fora do lar,38.8,35.7,C,C,False,Acompanhar,
+C-1076,sem owner,Indicação de cliente,Beleza e estética,38.8,41.0,C,B,False,Proteger (saudável),
+C-1495,Vendedor A,Parceiro,Mercearia e minimercado,38.8,40.4,C,B,False,Proteger (saudável),
+C-1440,Vendedor B,Parceiro,Transporte (táxi e app),38.8,40.3,C,C,False,Acompanhar,
+C-1834,sem owner,Indicação de cliente,Ambulante e feira,38.8,32.3,C,C,False,Acompanhar,
+C-1380,Vendedor A,Vendedor,Serviços automotivos,38.7,38.9,C,C,False,Reprecificar (abaixo da curva),
+C-1563,sem owner,Ads,Transporte (táxi e app),38.6,39.9,C,C,False,Acompanhar,
+C-0108,Vendedor A,Parceiro,Mercearia e minimercado,38.2,38.8,C,C,False,Oferecer D0,
+C-1123,Vendedor B,Parceiro,Transporte (táxi e app),38.2,39.3,C,C,False,Acompanhar,
+C-0210,Vendedor A,Vendedor,Beleza e estética,37.8,37.9,C,C,False,Reprecificar (abaixo da curva),
+C-0460,sem owner,Ads,Beleza e estética,37.6,38.8,C,C,False,Acompanhar,
+C-1390,sem owner,Indicação de cliente,Transporte (táxi e app),37.6,39.1,C,C,False,Acompanhar,
+C-1898,sem owner,Indicação de cliente,Alimentação fora do lar,37.6,39.4,C,C,False,Acompanhar,
+C-1042,Vendedor A,Parceiro,Mercearia e minimercado,37.5,29.1,C,C,False,Oferecer D0,
+C-1469,sem owner,Ads,Ambulante e feira,37.5,37.6,C,C,False,Acompanhar,
+C-0905,Vendedor C,Vendedor,Educação e cursos,37.4,38.1,C,C,False,Reprecificar (abaixo da curva),
+C-1841,Vendedor C,Vendedor,Ambulante e feira,37.4,36.9,C,C,False,Acompanhar,
+C-1956,Vendedor C,Vendedor,Transporte (táxi e app),37.4,36.5,C,C,True,Acompanhar,
+C-0873,Vendedor B,Vendedor,Ambulante e feira,37.4,38.3,C,C,False,Oferecer D0,agente
+C-1668,Vendedor B,Vendedor,Beleza e estética,37.2,35.8,C,C,False,Atenção (queda moderada),agente
+C-0772,sem owner,Ads,Alimentação fora do lar,37.2,38.4,C,C,False,Acompanhar,
+C-0625,Vendedor B,Vendedor,Ambulante e feira,37.2,37.2,C,C,False,Acompanhar,
+C-0224,sem owner,Indicação de cliente,Transporte (táxi e app),37.1,37.8,C,C,False,Acompanhar,
+C-0004,sem owner,Indicação de cliente,Transporte (táxi e app),37.1,35.4,C,C,False,Win-back (queda forte),
+C-1597,Vendedor C,Parceiro,Alimentação fora do lar,37.0,37.0,C,C,True,Acompanhar,
+C-0066,Vendedor B,Parceiro,Transporte (táxi e app),37.0,36.6,C,C,False,Acompanhar,
+C-1082,Vendedor B,Parceiro,Ambulante e feira,37.0,39.3,C,C,False,Acompanhar,
+C-1291,Vendedor B,Parceiro,Transporte (táxi e app),36.9,41.6,C,B,False,Proteger (saudável),
+C-1037,sem owner,Ads,Ambulante e feira,36.9,37.9,C,C,False,Acompanhar,
+C-1978,Vendedor B,Parceiro,Transporte (táxi e app),36.9,38.0,C,C,False,Acompanhar,
+C-0117,Vendedor B,Vendedor,Beleza e estética,36.8,36.8,C,C,False,Reprecificar (abaixo da curva),
+C-1908,Vendedor B,Parceiro,Transporte (táxi e app),36.8,39.3,C,C,False,Acompanhar,
+C-1371,Vendedor B,Parceiro,Transporte (táxi e app),36.8,37.2,C,C,False,Oferecer D0,
+C-1190,Vendedor B,Vendedor,Ambulante e feira,36.8,37.7,C,C,False,Acompanhar,
+C-0095,sem owner,Ads,Ambulante e feira,36.7,37.6,C,C,False,Acompanhar,
+C-1588,Vendedor C,Parceiro,Alimentação fora do lar,36.7,36.7,C,C,False,Oferecer D0,agente
+C-1653,Vendedor A,Parceiro,Varejo de vestuário,36.7,38.4,C,C,False,Atenção (queda moderada),agente
+C-1432,Vendedor A,Vendedor,Ambulante e feira,36.7,31.8,C,C,False,Acompanhar,
+C-1497,sem owner,Ads,Ambulante e feira,36.6,36.6,C,C,False,Acompanhar,
+C-1487,Vendedor C,Vendedor,Mercearia e minimercado,36.6,37.0,C,C,False,Reprecificar (abaixo da curva),
+C-0565,Vendedor A,Vendedor,Varejo de vestuário,36.5,33.1,C,C,False,Reprecificar (abaixo da curva),
+C-1086,Vendedor A,Parceiro,Varejo de vestuário,36.5,36.5,C,C,False,Oferecer D0,agente
+C-1437,sem owner,Indicação de cliente,Transporte (táxi e app),36.4,35.4,C,C,False,Acompanhar,
+C-1994,Vendedor C,Vendedor,Beleza e estética,36.3,37.6,C,C,False,Acompanhar,
+C-0478,Vendedor B,Vendedor,Ambulante e feira,36.3,37.1,C,C,False,Reprecificar (abaixo da curva),
+C-1531,sem owner,Ads,Ambulante e feira,36.2,35.2,C,C,False,Acompanhar,
+C-1084,sem owner,Indicação de cliente,Mercearia e minimercado,36.1,26.8,C,C,False,Win-back (queda forte),
+C-1364,Vendedor B,Parceiro,Transporte (táxi e app),36.1,36.3,C,C,False,Oferecer D0,
+C-1967,Vendedor A,Vendedor,Beleza e estética,36.1,34.2,C,C,False,Win-back (queda forte),agente
+C-1041,Vendedor B,Parceiro,Transporte (táxi e app),36.1,35.5,C,C,True,Acompanhar,
+C-0984,Vendedor B,Vendedor,Ambulante e feira,36.0,35.8,C,C,False,Acompanhar,
+C-1236,sem owner,Ads,Ambulante e feira,36.0,32.1,C,C,False,Acompanhar,
+C-1107,Vendedor B,Parceiro,Ambulante e feira,35.8,36.4,C,C,False,Acompanhar,
+C-0541,Vendedor A,Parceiro,Mercearia e minimercado,35.7,31.9,C,C,False,Acompanhar,
+C-1999,Vendedor B,Vendedor,Transporte (táxi e app),35.7,36.6,C,C,False,Reprecificar (abaixo da curva),
+C-1737,Vendedor B,Vendedor,Alimentação fora do lar,35.4,36.4,C,C,False,Acompanhar,
+C-1736,sem owner,Ads,Ambulante e feira,35.4,35.4,C,C,False,Acompanhar,
+C-1611,Vendedor B,Vendedor,Transporte (táxi e app),35.4,35.9,C,C,False,Reprecificar (abaixo da curva),
+C-0181,Vendedor A,Vendedor,Ambulante e feira,35.4,34.3,C,C,False,Win-back (queda forte),agente
+C-0531,Vendedor A,Vendedor,Transporte (táxi e app),35.4,37.6,C,C,False,Reprecificar (abaixo da curva),
+C-1691,Vendedor B,Parceiro,Transporte (táxi e app),35.3,34.6,C,C,False,Atenção (queda moderada),agente
+C-1981,Vendedor C,Vendedor,Alimentação fora do lar,35.3,30.3,C,C,False,Reprecificar (abaixo da curva),
+C-1080,Vendedor A,Parceiro,Ambulante e feira,35.2,37.0,C,C,False,Acompanhar,
+C-0964,sem owner,Ads,Ambulante e feira,35.2,37.2,C,C,False,Acompanhar,
+C-1104,Vendedor B,Parceiro,Transporte (táxi e app),35.0,35.9,C,C,False,Acompanhar,
+C-0169,Vendedor B,Parceiro,Ambulante e feira,34.9,35.8,C,C,False,Acompanhar,
+C-0057,Vendedor B,Parceiro,Transporte (táxi e app),34.9,34.8,C,C,True,Acompanhar,
+C-0739,Vendedor A,Vendedor,Ambulante e feira,34.8,36.4,C,C,False,Oferecer D0,
+C-0965,Vendedor B,Parceiro,Transporte (táxi e app),34.7,36.2,C,C,False,Oferecer D0,
+C-1264,Vendedor B,Parceiro,Transporte (táxi e app),34.6,30.8,C,C,False,Acompanhar,
+C-0234,Vendedor C,Vendedor,Transporte (táxi e app),34.5,36.4,C,C,False,Reprecificar (abaixo da curva),
+C-1366,Vendedor B,Parceiro,Transporte (táxi e app),34.4,34.4,C,C,False,Acompanhar,
+C-1079,Vendedor B,Parceiro,Transporte (táxi e app),34.4,35.3,C,C,False,Acompanhar,
+C-0134,Vendedor C,Vendedor,Transporte (táxi e app),34.4,36.6,C,C,False,Reprecificar (abaixo da curva),
+C-1340,sem owner,Ads,Transporte (táxi e app),34.4,37.4,C,C,False,Oferecer D0,
+C-0909,Vendedor C,Vendedor,Beleza e estética,34.3,37.9,C,C,False,Oferecer D0,
+C-0993,sem owner,Ads,Ambulante e feira,34.3,33.1,C,C,False,Acompanhar,
+C-0844,sem owner,Indicação de cliente,Transporte (táxi e app),34.2,35.3,C,C,False,Acompanhar,
+C-1415,Vendedor A,Parceiro,Mercearia e minimercado,34.2,33.8,C,C,False,Acompanhar,
+C-1248,Vendedor C,Vendedor,Alimentação fora do lar,34.2,27.8,C,C,True,Win-back (queda forte),agente
+C-0401,Vendedor B,Parceiro,Transporte (táxi e app),34.2,35.4,C,C,False,Acompanhar,
+C-1516,Vendedor C,Vendedor,Varejo de vestuário,34.2,35.3,C,C,False,Reprecificar (abaixo da curva),
+C-0106,Vendedor C,Vendedor,Transporte (táxi e app),34.1,33.5,C,C,False,Acompanhar,
+C-0283,sem owner,Indicação de cliente,Beleza e estética,34.1,34.1,C,C,False,Acompanhar,
+C-0908,sem owner,Indicação de cliente,Mercearia e minimercado,33.9,24.4,C,C,True,Acompanhar,
+C-1574,Vendedor A,Parceiro,Varejo de vestuário,33.9,30.6,C,C,False,Acompanhar,
+C-1148,sem owner,Ads,Varejo de vestuário,33.9,35.1,C,C,False,Acompanhar,
+C-0982,Vendedor B,Vendedor,Varejo de vestuário,33.9,27.3,C,C,False,Reprecificar (abaixo da curva),
+C-0209,Vendedor A,Parceiro,Ambulante e feira,33.9,33.6,C,C,False,Win-back (queda forte),agente
+C-1712,Vendedor C,Vendedor,Ambulante e feira,33.8,33.8,C,C,False,Acompanhar,
+C-0123,Vendedor C,Vendedor,Transporte (táxi e app),33.8,34.3,C,C,False,Acompanhar,
+C-0109,Vendedor B,Parceiro,Transporte (táxi e app),33.7,34.2,C,C,False,Acompanhar,
+C-0455,sem owner,Ads,Serviços automotivos,33.7,35.0,C,C,False,Atenção (queda moderada),agente
+C-0859,sem owner,Ads,Transporte (táxi e app),33.7,34.2,C,C,False,Win-back (queda forte),
+C-1726,Vendedor B,Vendedor,Ambulante e feira,33.6,37.3,C,C,False,Acompanhar,
+C-0853,Vendedor B,Parceiro,Transporte (táxi e app),33.6,33.3,C,C,False,Atenção (queda moderada),agente
+C-0050,sem owner,Ads,Ambulante e feira,33.5,33.5,C,C,False,Win-back (queda forte),agente
+C-1397,Vendedor B,Parceiro,Transporte (táxi e app),33.5,33.7,C,C,False,Atenção (queda moderada),agente
+C-0395,Vendedor B,Vendedor,Ambulante e feira,33.5,33.2,C,C,False,Reprecificar (abaixo da curva),
+C-0876,sem owner,Indicação de cliente,Ambulante e feira,33.5,31.4,C,C,False,Win-back (queda forte),
+C-0389,Vendedor B,Vendedor,Mercearia e minimercado,33.4,26.6,C,C,False,Oferecer D0,
+C-1310,Vendedor B,Parceiro,Beleza e estética,33.4,36.2,C,C,True,Acompanhar,
+C-0373,Vendedor A,Vendedor,Ambulante e feira,33.4,35.2,C,C,False,Reprecificar (abaixo da curva),
+C-0339,Vendedor B,Parceiro,Transporte (táxi e app),33.4,33.4,C,C,False,Acompanhar,
+C-0726,Vendedor B,Parceiro,Transporte (táxi e app),33.4,34.5,C,C,False,Acompanhar,
+C-0832,sem owner,Ads,Transporte (táxi e app),33.3,33.3,C,C,False,Oferecer D0,agente
+C-0791,Vendedor B,Vendedor,Ambulante e feira,33.3,33.1,C,C,False,Reprecificar (abaixo da curva),
+C-0611,sem owner,Ads,Transporte (táxi e app),33.2,32.0,C,C,False,Acompanhar,
+C-0052,Vendedor B,Vendedor,Ambulante e feira,33.2,34.1,C,C,False,Acompanhar,
+C-0292,Vendedor B,Parceiro,Transporte (táxi e app),33.2,33.9,C,C,False,Acompanhar,
+C-1814,Vendedor A,Parceiro,Mercearia e minimercado,33.2,28.0,C,C,False,Oferecer D0,agente
+C-1205,Vendedor A,Vendedor,Ambulante e feira,33.2,32.1,C,C,False,Acompanhar,
+C-1335,Vendedor B,Parceiro,Transporte (táxi e app),33.1,35.8,C,C,False,Acompanhar,
+C-0969,Vendedor A,Parceiro,Saúde e clínicas,33.0,34.2,C,C,False,Acompanhar,
+C-0189,Vendedor B,Parceiro,Transporte (táxi e app),33.0,33.0,C,C,False,Oferecer D0,agente
+C-1283,sem owner,Ads,Beleza e estética,32.9,30.6,C,C,False,Atenção (queda moderada),agente
+C-1467,sem owner,Ads,Alimentação fora do lar,32.9,25.8,C,C,False,Oferecer D0,agente
+C-1949,Vendedor A,Vendedor,Ambulante e feira,32.9,28.6,C,C,False,Win-back (queda forte),agente
+C-1983,Vendedor C,Vendedor,Ambulante e feira,32.9,33.8,C,C,False,Acompanhar,
+C-1976,Vendedor C,Vendedor,Transporte (táxi e app),32.9,32.0,C,C,False,Atenção (queda moderada),agente
+C-0506,Vendedor A,Parceiro,Ambulante e feira,32.9,34.4,C,C,False,Acompanhar,
+C-0700,Vendedor A,Parceiro,Material de construção,32.8,27.4,C,C,False,Acompanhar,
+C-1894,sem owner,Ads,Transporte (táxi e app),32.7,32.5,C,C,False,Oferecer D0,
+C-1332,sem owner,Indicação de cliente,Transporte (táxi e app),32.6,33.8,C,C,False,Acompanhar,
+C-1985,Vendedor C,Vendedor,Alimentação fora do lar,32.6,31.6,C,C,False,Oferecer D0,agente
+C-1748,Vendedor C,Vendedor,Beleza e estética,32.6,33.3,C,C,False,Oferecer D0,
+C-1404,Vendedor B,Parceiro,Transporte (táxi e app),32.5,31.6,C,C,False,Atenção (queda moderada),agente
+C-1846,Vendedor A,Vendedor,Ambulante e feira,32.4,34.0,C,C,False,Reprecificar (abaixo da curva),
+C-0578,Vendedor B,Parceiro,Transporte (táxi e app),32.3,34.1,C,C,False,Acompanhar,
+C-0564,Vendedor B,Vendedor,Transporte (táxi e app),32.3,32.5,C,C,False,Reprecificar (abaixo da curva),
+C-1634,Vendedor B,Vendedor,Transporte (táxi e app),32.2,32.2,C,C,False,Acompanhar,
+C-0173,sem owner,Ads,Ambulante e feira,32.2,33.6,C,C,False,Oferecer D0,agente
+C-0274,sem owner,Indicação de cliente,Alimentação fora do lar,32.2,30.7,C,C,False,Acompanhar,
+C-1201,Vendedor A,Parceiro,Varejo de vestuário,32.1,29.2,C,C,False,Acompanhar,
+C-1482,Vendedor B,Parceiro,Ambulante e feira,32.1,32.1,C,C,False,Win-back (queda forte),agente
+C-1033,Vendedor B,Parceiro,Transporte (táxi e app),32.0,35.6,C,C,False,Oferecer D0,agente
+C-1379,Vendedor B,Parceiro,Transporte (táxi e app),31.9,30.4,C,C,False,Acompanhar,
+C-1223,Vendedor B,Vendedor,Varejo de vestuário,31.9,31.9,C,C,False,Reprecificar (abaixo da curva),
+C-1419,Vendedor B,Parceiro,Transporte (táxi e app),31.8,29.4,C,C,False,Oferecer D0,
+C-0053,Vendedor A,Vendedor,Transporte (táxi e app),31.8,30.6,C,C,False,Acompanhar,
+C-0551,sem owner,Ads,Transporte (táxi e app),31.8,33.4,C,C,False,Atenção (queda moderada),agente
+C-0542,sem owner,Ads,Ambulante e feira,31.8,32.1,C,C,False,Oferecer D0,agente
+C-0288,Vendedor C,Vendedor,Ambulante e feira,31.7,31.8,C,C,False,Reprecificar (abaixo da curva),
+C-0059,Vendedor B,Parceiro,Beleza e estética,31.7,29.9,C,C,False,Win-back (queda forte),agente
+C-0287,sem owner,Ads,Transporte (táxi e app),31.6,32.7,C,C,False,Acompanhar,
+C-1979,sem owner,Ads,Transporte (táxi e app),31.6,30.1,C,C,False,Atenção (queda moderada),agente
+C-0006,sem owner,Ads,Ambulante e feira,31.6,31.8,C,C,False,Acompanhar,
+C-0459,Vendedor B,Vendedor,Ambulante e feira,31.6,32.5,C,C,False,Reprecificar (abaixo da curva),
+C-0952,Vendedor B,Parceiro,Transporte (táxi e app),31.3,31.3,C,C,True,Acompanhar,
+C-0705,Vendedor B,Parceiro,Transporte (táxi e app),31.2,32.2,C,C,False,Acompanhar,
+C-1110,Vendedor A,Parceiro,Serviços automotivos,31.2,34.1,C,C,False,Acompanhar,
+C-1506,Vendedor B,Parceiro,Transporte (táxi e app),31.2,28.3,C,C,False,Win-back (queda forte),agente
+C-1919,Vendedor A,Vendedor,Transporte (táxi e app),31.1,30.4,C,C,False,Reprecificar (abaixo da curva),
+C-0385,Vendedor B,Parceiro,Transporte (táxi e app),31.0,33.2,C,C,False,Acompanhar,
+C-1699,sem owner,Ads,Ambulante e feira,30.9,30.9,C,C,False,Acompanhar,
+C-0992,sem owner,Indicação de cliente,Ambulante e feira,30.9,29.3,C,C,True,Win-back (queda forte),
+C-0794,sem owner,Ads,Varejo de vestuário,30.9,26.0,C,C,False,Oferecer D0,
+C-1749,Vendedor C,Vendedor,Beleza e estética,30.8,22.7,C,C,True,Win-back (queda forte),
+C-1870,sem owner,Ads,Ambulante e feira,30.8,30.8,C,C,False,Acompanhar,
+C-0618,sem owner,Ads,Beleza e estética,30.6,27.9,C,C,False,Win-back (queda forte),
+C-1105,Vendedor B,Parceiro,Transporte (táxi e app),30.6,34.0,C,C,False,Acompanhar,
+C-0170,Vendedor B,Parceiro,Ambulante e feira,30.6,31.8,C,C,False,Win-back (queda forte),agente
+C-0532,Vendedor A,Vendedor,Ambulante e feira,30.5,31.4,C,C,False,Acompanhar,
+C-0976,Vendedor B,Parceiro,Ambulante e feira,30.5,30.5,C,C,True,Win-back (queda forte),agente
+C-1529,Vendedor B,Parceiro,Transporte (táxi e app),30.5,30.3,C,C,False,Acompanhar,
+C-1577,sem owner,Ads,Mercearia e minimercado,30.4,25.5,C,C,False,Atenção (queda moderada),agente
+C-1286,Vendedor B,Vendedor,Alimentação fora do lar,30.4,24.6,C,C,False,Oferecer D0,
+C-0089,Vendedor B,Parceiro,Transporte (táxi e app),30.4,30.7,C,C,False,Oferecer D0,
+C-0574,Vendedor C,Vendedor,Ambulante e feira,30.4,28.2,C,C,True,Acompanhar,
+C-1068,sem owner,Ads,Joalheria e ótica,30.3,30.3,C,C,False,Acompanhar,
+C-0368,sem owner,Ads,Beleza e estética,30.3,32.8,C,C,False,Oferecer D0,
+C-1847,Vendedor B,Parceiro,Beleza e estética,30.2,30.6,C,C,False,Oferecer D0,agente
+C-0899,Vendedor B,Parceiro,Transporte (táxi e app),30.2,29.7,C,C,False,Atenção (queda moderada),agente
+C-1935,sem owner,Ads,Ambulante e feira,30.2,30.3,C,C,False,Acompanhar,
+C-1681,Vendedor C,Vendedor,Beleza e estética,30.1,30.7,C,C,False,Oferecer D0,agente
+C-0955,Vendedor B,Parceiro,Ambulante e feira,29.9,29.9,C,C,False,Acompanhar,
+C-1370,sem owner,Ads,Educação e cursos,29.9,25.6,C,C,False,Acompanhar,
+C-0667,Vendedor A,Parceiro,Beleza e estética,29.8,31.0,C,C,False,Oferecer D0,
+C-1929,Vendedor B,Parceiro,Transporte (táxi e app),29.7,27.9,C,C,False,Win-back (queda forte),agente
+C-1679,Vendedor A,Parceiro,Ambulante e feira,29.6,30.9,C,C,False,Oferecer D0,agente
+C-1616,sem owner,Indicação de cliente,Ambulante e feira,29.5,28.6,C,C,False,Acompanhar,
+C-1224,Vendedor C,Vendedor,Ambulante e feira,29.5,29.5,C,C,True,Acompanhar,
+C-1682,sem owner,Indicação de cliente,Alimentação fora do lar,29.4,26.9,C,C,False,Acompanhar,
+C-1683,sem owner,Indicação de cliente,Beleza e estética,29.4,28.0,C,C,False,Win-back (queda forte),
+C-0323,Vendedor B,Parceiro,Ambulante e feira,29.3,31.9,C,C,False,Oferecer D0,agente
+C-0218,sem owner,Ads,Transporte (táxi e app),29.2,30.2,C,C,False,Acompanhar,
+C-1475,Vendedor C,Vendedor,Ambulante e feira,29.2,27.9,C,C,False,Oferecer D0,agente
+C-0915,Vendedor B,Parceiro,Ambulante e feira,29.1,29.5,C,C,False,Acompanhar,
+C-1552,sem owner,Indicação de cliente,Transporte (táxi e app),29.1,28.8,C,C,True,Win-back (queda forte),agente
+C-1460,Vendedor A,Vendedor,Ambulante e feira,29.0,24.6,C,C,False,Win-back (queda forte),
+C-0031,Vendedor C,Vendedor,Ambulante e feira,29.0,29.5,C,C,True,Acompanhar,
+C-1549,Vendedor A,Vendedor,Ambulante e feira,29.0,24.8,C,C,False,Win-back (queda forte),
+C-0538,Vendedor C,Vendedor,Ambulante e feira,28.9,29.2,C,C,False,Acompanhar,
+C-0997,Vendedor A,Vendedor,Beleza e estética,28.8,26.0,C,C,False,Acompanhar,
+C-0871,sem owner,Indicação de cliente,Transporte (táxi e app),28.8,29.4,C,C,False,Acompanhar,
+C-1629,Vendedor A,Parceiro,Transporte (táxi e app),28.7,24.4,C,C,True,Win-back (queda forte),agente
+C-0151,Vendedor B,Parceiro,Transporte (táxi e app),28.6,28.7,C,C,False,Acompanhar,
+C-0105,Vendedor B,Vendedor,Ambulante e feira,28.6,28.6,C,C,True,Reprecificar (abaixo da curva),
+C-0320,Vendedor C,Vendedor,Ambulante e feira,28.6,28.3,C,C,False,Reprecificar (abaixo da curva),
+C-1934,Vendedor B,Parceiro,Ambulante e feira,28.5,28.2,C,C,False,Win-back (queda forte),agente
+C-1740,sem owner,Ads,Ambulante e feira,28.4,26.6,C,C,False,Oferecer D0,
+C-0591,Vendedor C,Vendedor,Transporte (táxi e app),28.4,23.9,C,C,False,Reprecificar (abaixo da curva),
+C-0995,Vendedor B,Parceiro,Ambulante e feira,28.3,29.9,C,C,False,Acompanhar,
+C-1298,Vendedor B,Parceiro,Transporte (táxi e app),28.2,30.0,C,C,False,Oferecer D0,agente
+C-0143,sem owner,Ads,Ambulante e feira,28.2,28.3,C,C,False,Acompanhar,
+C-0584,sem owner,Ads,Beleza e estética,28.2,27.5,C,C,False,Win-back (queda forte),agente
+C-0186,sem owner,Ads,Transporte (táxi e app),27.9,27.7,C,C,False,Oferecer D0,
+C-0082,sem owner,Ads,Ambulante e feira,27.9,28.5,C,C,False,Acompanhar,
+C-0002,sem owner,Ads,Transporte (táxi e app),27.8,29.3,C,C,False,Oferecer D0,agente
+C-0657,Vendedor A,Vendedor,Transporte (táxi e app),27.8,27.7,C,C,False,Acompanhar,
+C-0609,Vendedor C,Vendedor,Beleza e estética,27.7,28.4,C,C,False,Acompanhar,
+C-0112,Vendedor C,Vendedor,Varejo de vestuário,27.6,22.9,C,C,False,Atenção (queda moderada),
+C-0107,Vendedor B,Parceiro,Transporte (táxi e app),27.5,28.5,C,C,False,Acompanhar,
+C-1776,Vendedor B,Parceiro,Beleza e estética,27.4,29.1,C,C,False,Acompanhar,
+C-0015,Vendedor C,Vendedor,Ambulante e feira,27.3,26.4,C,C,False,Win-back (queda forte),agente
+C-1694,Vendedor C,Vendedor,Ambulante e feira,27.3,28.1,C,C,False,Oferecer D0,
+C-1450,sem owner,Indicação de cliente,Joalheria e ótica,27.0,26.8,C,C,False,Oferecer D0,
+C-0808,sem owner,Indicação de cliente,Ambulante e feira,27.0,25.3,C,C,False,Oferecer D0,
+C-0820,Vendedor B,Parceiro,Ambulante e feira,27.0,27.4,C,C,False,Oferecer D0,
+C-0213,Vendedor A,Parceiro,Ambulante e feira,26.9,28.9,C,C,False,Acompanhar,
+C-0658,Vendedor B,Parceiro,Transporte (táxi e app),26.9,27.6,C,C,False,Acompanhar,
+C-0034,sem owner,Ads,Ambulante e feira,26.8,23.8,C,C,False,Win-back (queda forte),
+C-1045,Vendedor B,Parceiro,Ambulante e feira,26.8,27.6,C,C,False,Oferecer D0,
+C-0719,Vendedor B,Parceiro,Beleza e estética,26.7,26.7,C,C,False,Oferecer D0,agente
+C-0394,Vendedor A,Parceiro,Transporte (táxi e app),26.6,27.9,C,C,False,Oferecer D0,agente
+C-1027,Vendedor B,Parceiro,Transporte (táxi e app),26.6,28.6,C,C,False,Oferecer D0,agente
+C-1566,sem owner,Ads,Ambulante e feira,26.4,24.9,C,C,False,Win-back (queda forte),agente
+C-1515,Vendedor A,Vendedor,Ambulante e feira,26.4,27.3,C,C,False,Acompanhar,
+C-0146,Vendedor B,Vendedor,Ambulante e feira,26.4,25.6,C,C,False,Atenção (queda moderada),agente
+C-1464,sem owner,Ads,Transporte (táxi e app),26.4,27.1,C,C,False,Acompanhar,
+C-0096,Vendedor A,Vendedor,Ambulante e feira,26.3,25.3,C,C,False,Acompanhar,
+C-0687,Vendedor B,Parceiro,Transporte (táxi e app),26.2,26.2,C,C,False,Acompanhar,
+C-1247,Vendedor C,Parceiro,Alimentação fora do lar,26.2,20.8,C,C,True,Win-back (queda forte),
+C-0575,sem owner,Ads,Alimentação fora do lar,26.0,23.8,C,C,False,Acompanhar,
+C-1965,Vendedor B,Parceiro,Ambulante e feira,25.9,25.9,C,C,False,Oferecer D0,agente
+C-1321,sem owner,Indicação de cliente,Ambulante e feira,25.9,22.1,C,C,False,Atenção (queda moderada),agente
+C-1216,sem owner,Ads,Ambulante e feira,25.9,26.2,C,C,False,Win-back (queda forte),agente
+C-1664,Vendedor B,Parceiro,Ambulante e feira,25.8,25.8,C,C,False,Oferecer D0,agente
+C-0790,Vendedor B,Parceiro,Ambulante e feira,25.5,26.8,C,C,False,Acompanhar,
+C-1319,sem owner,Indicação de cliente,Serviços automotivos,25.5,25.4,C,C,False,Oferecer D0,
+C-0024,sem owner,Ads,Alimentação fora do lar,25.2,23.3,C,C,False,Oferecer D0,
+C-0104,Vendedor B,Parceiro,Ambulante e feira,25.2,27.0,C,C,False,Acompanhar,
+C-0929,Vendedor B,Parceiro,Transporte (táxi e app),25.1,25.1,C,C,True,Acompanhar,
+C-1692,sem owner,Indicação de cliente,Transporte (táxi e app),25.1,22.4,C,C,False,Oferecer D0,
+C-0139,sem owner,Ads,Beleza e estética,25.0,24.9,C,C,False,Win-back (queda forte),
+C-0525,sem owner,Ads,Ambulante e feira,24.9,23.8,C,C,False,Win-back (queda forte),
+C-1838,sem owner,Ads,Ambulante e feira,24.8,24.1,C,C,False,Acompanhar,
+C-0735,sem owner,Ads,Ambulante e feira,24.7,24.7,C,C,False,Oferecer D0,agente
+C-1147,Vendedor B,Parceiro,Ambulante e feira,24.6,25.4,C,C,False,Oferecer D0,agente
+C-1540,Vendedor B,Vendedor,Ambulante e feira,24.6,26.3,C,C,False,Oferecer D0,agente
+C-0509,Vendedor C,Vendedor,Ambulante e feira,24.5,23.1,C,C,False,Win-back (queda forte),agente
+C-0203,sem owner,Indicação de cliente,Varejo de vestuário,24.4,23.1,C,C,False,Acompanhar,
+C-0407,sem owner,Indicação de cliente,Alimentação fora do lar,24.4,24.9,C,C,False,Oferecer D0,agente
+C-1262,Vendedor B,Parceiro,Alimentação fora do lar,24.3,24.1,C,C,False,Acompanhar,
+C-0805,Vendedor B,Parceiro,Ambulante e feira,24.2,25.4,C,C,False,Oferecer D0,agente
+C-0806,Vendedor A,Parceiro,Ambulante e feira,24.2,23.6,C,C,False,Oferecer D0,
+C-1375,Vendedor B,Parceiro,Transporte (táxi e app),23.7,24.6,C,C,False,Acompanhar,
+C-1833,Vendedor B,Parceiro,Ambulante e feira,23.4,23.1,C,C,False,Oferecer D0,
+C-0999,Vendedor B,Parceiro,Ambulante e feira,23.4,22.9,C,C,False,Acompanhar,
+C-0416,sem owner,Ads,Ambulante e feira,23.2,21.4,C,C,False,Oferecer D0,agente
+C-1326,Vendedor C,Vendedor,Varejo de vestuário,23.2,22.7,C,C,False,Win-back (queda forte),agente
+C-1916,Vendedor B,Parceiro,Ambulante e feira,23.1,23.7,C,C,False,Oferecer D0,agente
+C-1494,Vendedor B,Parceiro,Transporte (táxi e app),23.1,24.3,C,C,False,Atenção (queda moderada),agente
+C-0987,Vendedor C,Vendedor,Beleza e estética,23.1,23.1,C,C,True,Acompanhar,
+C-1658,Vendedor B,Parceiro,Transporte (táxi e app),23.0,24.0,C,C,False,Oferecer D0,agente
+C-1435,sem owner,Ads,Ambulante e feira,22.9,22.6,C,C,False,Win-back (queda forte),agente
+C-1674,Vendedor B,Vendedor,Beleza e estética,22.9,22.6,C,C,False,Oferecer D0,
+C-0166,sem owner,Ads,Beleza e estética,22.8,23.5,C,C,False,Acompanhar,
+C-0829,Vendedor A,Vendedor,Ambulante e feira,22.7,22.7,C,C,False,Acompanhar,
+C-0977,Vendedor A,Vendedor,Transporte (táxi e app),22.5,15.3,C,C,True,Acompanhar,
+C-0688,sem owner,Indicação de cliente,Transporte (táxi e app),22.3,22.1,C,C,False,Oferecer D0,
+C-1780,sem owner,Ads,Beleza e estética,22.2,20.9,C,C,True,Acompanhar,
+C-1951,Vendedor C,Vendedor,Ambulante e feira,22.2,21.5,C,C,False,Acompanhar,
+C-0479,Vendedor B,Parceiro,Transporte (táxi e app),22.2,22.7,C,C,False,Acompanhar,
+C-1672,Vendedor B,Parceiro,Ambulante e feira,22.0,22.0,C,C,False,Acompanhar,
+C-0849,Vendedor C,Vendedor,Transporte (táxi e app),22.0,22.2,C,C,False,Acompanhar,
+C-1606,Vendedor B,Parceiro,Ambulante e feira,22.0,21.8,C,C,False,Acompanhar,
+C-1680,Vendedor C,Vendedor,Transporte (táxi e app),21.9,21.9,C,C,False,Acompanhar,
+C-1348,Vendedor C,Vendedor,Ambulante e feira,21.9,22.2,C,C,False,Acompanhar,
+C-1490,sem owner,Indicação de cliente,Ambulante e feira,21.9,21.1,C,C,False,Acompanhar,
+C-0946,Vendedor B,Parceiro,Ambulante e feira,21.9,21.2,C,C,False,Win-back (queda forte),agente
+C-1276,sem owner,Indicação de cliente,Ambulante e feira,21.2,21.2,C,C,False,Acompanhar,
+C-0310,Vendedor B,Parceiro,Beleza e estética,20.8,20.0,C,C,True,Acompanhar,
+C-0212,Vendedor B,Parceiro,Beleza e estética,20.0,20.7,C,C,True,Acompanhar,
+C-1707,Vendedor B,Parceiro,Ambulante e feira,19.8,19.8,C,C,True,Acompanhar,
+C-1040,Vendedor B,Parceiro,Ambulante e feira,19.8,19.9,C,C,True,Acompanhar,
+C-2000,Vendedor C,Vendedor,Mercearia e minimercado,18.2,18.2,C,C,True,Acompanhar,
+C-1957,Vendedor C,Vendedor,Material de construção,15.4,14.6,C,C,True,Win-back (queda forte),agente
+C-0342,Vendedor B,Vendedor,Material de construção,14.7,15.5,C,C,True,Acompanhar,
+C-1399,Vendedor C,Vendedor,Alimentação fora do lar,14.0,8.2,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-1972,Vendedor C,Vendedor,Beleza e estética,12.9,12.9,C,C,True,Acompanhar,
+C-0708,Vendedor C,Vendedor,Mercearia e minimercado,11.4,7.4,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0913,Vendedor B,Parceiro,Transporte (táxi e app),11.1,11.4,C,C,True,Acompanhar,
+C-0959,Vendedor B,Vendedor,Alimentação fora do lar,9.1,9.1,C,C,True,Acompanhar,
+C-0187,sem owner,Indicação de cliente,Mercearia e minimercado,8.9,9.0,C,C,True,Reprecificar (abaixo da curva),
+C-1046,Vendedor B,Vendedor,Material de construção,8.7,10.2,C,C,True,Acompanhar,
+C-1942,Vendedor C,Vendedor,Mercearia e minimercado,8.6,5.7,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-1271,sem owner,Ads,Material de construção,8.6,8.6,C,C,True,Acompanhar,
+C-0418,sem owner,Ads,Alimentação fora do lar,8.4,11.5,C,C,True,Acompanhar,
+C-0996,Vendedor B,Vendedor,Mercearia e minimercado,8.3,9.8,C,C,True,Acompanhar,
+C-0513,Vendedor C,Vendedor,Material de construção,6.8,11.1,C,C,True,Acompanhar,
+C-1229,sem owner,Ads,Mercearia e minimercado,6.6,6.7,C,C,True,Reprecificar (abaixo da curva),
+C-0268,sem owner,Ads,Alimentação fora do lar,6.5,8.2,C,C,True,Atenção (queda moderada),agente
+C-1502,Vendedor B,Vendedor,Varejo de vestuário,6.2,10.1,C,C,True,Acompanhar,
+C-0571,Vendedor C,Vendedor,Alimentação fora do lar,6.0,7.8,C,C,True,Acompanhar,
+C-1589,sem owner,Indicação de cliente,Mercearia e minimercado,6.0,2.6,C,C,True,Reativar cartão (voltou pro Pix),
+C-1943,sem owner,Ads,Alimentação fora do lar,6.0,1.4,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0960,sem owner,Ads,Varejo de vestuário,5.9,2.5,C,C,True,Reativar cartão (voltou pro Pix),
+C-1157,sem owner,Ads,Varejo de vestuário,5.9,1.7,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-1667,sem owner,Indicação de cliente,Mercearia e minimercado,5.8,2.5,C,C,True,Reativar cartão (voltou pro Pix),
+C-0854,Vendedor B,Vendedor,Alimentação fora do lar,5.8,9.4,C,C,True,Acompanhar,
+C-1259,sem owner,Ads,Varejo de vestuário,5.7,1.3,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0872,Vendedor C,Vendedor,Mercearia e minimercado,5.7,2.7,C,C,True,Reativar cartão (voltou pro Pix),
+C-1395,Vendedor B,Vendedor,Varejo de vestuário,5.7,4.9,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0745,Vendedor B,Vendedor,Material de construção,5.7,2.7,C,C,True,Reativar cartão (voltou pro Pix),
+C-1206,Vendedor B,Vendedor,Varejo de vestuário,5.6,1.3,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0732,Vendedor B,Vendedor,Alimentação fora do lar,5.5,10.6,C,C,True,Acompanhar,
+C-1392,sem owner,Ads,Alimentação fora do lar,5.5,6.3,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-1231,Vendedor C,Vendedor,Alimentação fora do lar,5.0,5.7,C,C,True,Acompanhar,
+C-1800,Vendedor C,Vendedor,Material de construção,4.8,7.4,C,C,True,Acompanhar,
+C-1292,sem owner,Ads,Material de construção,4.7,6.3,C,C,True,Reprecificar (abaixo da curva),
+C-1542,Vendedor C,Vendedor,Material de construção,4.5,1.9,C,C,True,Reativar cartão (voltou pro Pix),
+C-0247,Vendedor B,Vendedor,Varejo de vestuário,4.4,4.7,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0206,sem owner,Ads,Alimentação fora do lar,4.4,7.1,C,C,True,Acompanhar,
+C-0613,Vendedor C,Vendedor,Mercearia e minimercado,4.3,5.0,C,C,True,Reprecificar (abaixo da curva),
+C-0672,Vendedor B,Vendedor,Varejo de vestuário,4.3,3.4,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-1434,Vendedor B,Vendedor,Material de construção,4.2,2.8,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0445,sem owner,Indicação de cliente,Material de construção,4.1,1.1,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-1150,Vendedor C,Vendedor,Alimentação fora do lar,3.8,5.6,C,C,True,Acompanhar,
+C-1024,Vendedor B,Vendedor,Alimentação fora do lar,3.6,2.3,C,C,True,Reativar cartão (voltou pro Pix),
+C-0393,Vendedor C,Vendedor,Varejo de vestuário,3.5,0.6,C,D,True,Reativar cartão (voltou pro Pix),
+C-0361,sem owner,Ads,Mercearia e minimercado,3.4,1.1,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0669,Vendedor C,Vendedor,Alimentação fora do lar,3.3,4.3,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-1092,sem owner,Ads,Material de construção,3.3,0.5,C,D,True,Reativar cartão (voltou pro Pix),
+C-0239,Vendedor C,Vendedor,Alimentação fora do lar,3.3,0.8,C,D,True,Reativar cartão (voltou pro Pix),agente
+C-1413,sem owner,Ads,Alimentação fora do lar,3.0,0.6,C,D,True,Reativar cartão (voltou pro Pix),
+C-1789,Vendedor C,Vendedor,Material de construção,3.0,0.3,C,D,True,Reativar cartão (voltou pro Pix),
+C-1871,sem owner,Ads,Alimentação fora do lar,3.0,2.4,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0645,sem owner,Ads,Mercearia e minimercado,3.0,0.9,C,D,True,Reativar cartão (voltou pro Pix),agente
+C-1982,Vendedor C,Vendedor,Mercearia e minimercado,3.0,2.3,C,C,True,Reativar cartão (voltou pro Pix),
+C-1125,Vendedor C,Vendedor,Alimentação fora do lar,2.9,2.5,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-1858,sem owner,Indicação de cliente,Varejo de vestuário,2.9,2.5,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0399,sem owner,Indicação de cliente,Varejo de vestuário,2.9,4.4,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0597,sem owner,Indicação de cliente,Mercearia e minimercado,2.9,4.4,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-0827,sem owner,Indicação de cliente,Alimentação fora do lar,2.9,1.4,C,C,True,Reativar cartão (voltou pro Pix),
+C-0837,Vendedor B,Vendedor,Alimentação fora do lar,2.9,0.4,C,D,True,Reativar cartão (voltou pro Pix),
+C-0981,Vendedor A,Parceiro,Beleza e estética,2.0,1.8,C,C,True,Ativar no M1 (última chamada),parceiro
+C-0168,Vendedor A,Parceiro,Material de construção,1.8,1.8,C,C,True,Ativar no M0 (janela de ativação),agente
+C-0702,Vendedor A,Parceiro,Alimentação fora do lar,1.7,1.6,C,C,True,Cross-sell Pix→Tap,agente
+C-0949,sem owner,Ads,Varejo de vestuário,1.7,0.3,C,D,True,Reativar cartão (voltou pro Pix),
+C-1345,Vendedor A,Parceiro,Material de construção,1.6,2.3,C,C,True,Cross-sell Pix→Tap,agente
+C-0211,Vendedor A,Parceiro,Material de construção,1.6,0.9,C,D,True,Ativar (nunca vendeu),agente
+C-1636,Vendedor C,Vendedor,Varejo de vestuário,1.6,0.6,C,D,True,Reativar cartão (voltou pro Pix),agente
+C-0654,Vendedor A,Parceiro,Alimentação fora do lar,1.5,1.1,C,C,True,Ativar (nunca vendeu),agente
+C-1420,sem owner,Indicação de cliente,Mercearia e minimercado,1.5,2.3,C,C,True,Reativar cartão (voltou pro Pix),agente
+C-1328,sem owner,Ads,Material de construção,1.5,0.6,C,D,True,Reativar cartão (voltou pro Pix),agente
+C-1905,sem owner,Ads,Varejo de vestuário,1.5,0.6,C,D,True,Reativar cartão (voltou pro Pix),agente
+C-0058,Vendedor A,Parceiro,Varejo de vestuário,1.4,0.8,C,D,True,Ativar (nunca vendeu),agente
+C-0783,sem owner,Ads,Mercearia e minimercado,1.4,4.4,C,C,True,Reprecificar (abaixo da curva),
+C-1458,Vendedor A,Parceiro,Alimentação fora do lar,1.3,0.7,C,D,True,Ativar (nunca vendeu),agente
+C-1750,Vendedor A,Parceiro,Varejo de vestuário,1.2,1.2,C,C,True,Cross-sell Pix→Tap,
+C-0747,Vendedor A,Parceiro,Mercearia e minimercado,1.2,0.8,C,D,True,Cross-sell Pix→Tap,agente
+C-1766,Vendedor A,Parceiro,Ambulante e feira,1.2,1.8,C,C,True,Cross-sell Pix→Tap,
+C-1020,Vendedor A,Parceiro,Varejo de vestuário,1.2,0.8,C,D,True,Ativar no M1 (última chamada),parceiro
+C-1849,Vendedor A,Parceiro,Ambulante e feira,1.1,0.2,C,D,False,Ativar (nunca vendeu),agente
+C-1920,Vendedor A,Parceiro,Mercearia e minimercado,1.1,1.7,C,C,True,Cross-sell Pix→Tap,agente
+C-0281,Vendedor A,Parceiro,Varejo de vestuário,1.0,0.3,C,D,False,Ativar (nunca vendeu),agente
+C-1530,Vendedor A,Parceiro,Varejo de vestuário,1.0,0.9,C,D,True,Ativar (nunca vendeu),agente
+C-1632,Vendedor A,Parceiro,Varejo de vestuário,1.0,0.9,C,D,True,Ativar (nunca vendeu),agente
+C-1836,Vendedor A,Parceiro,Mercearia e minimercado,1.0,0.9,C,D,True,Ativar (nunca vendeu),agente
+C-0590,Vendedor A,Parceiro,Mercearia e minimercado,0.9,0.4,D,D,False,Ativar (nunca vendeu),
+C-1579,Vendedor A,Parceiro,Varejo de vestuário,0.8,0.5,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1614,Vendedor A,Parceiro,Varejo de vestuário,0.8,0.3,D,D,False,Ativar (nunca vendeu),
+C-1528,Vendedor A,Parceiro,Mercearia e minimercado,0.8,0.4,D,D,False,Ativar (nunca vendeu),
+C-1153,Vendedor A,Parceiro,Saúde e clínicas,0.8,0.1,D,D,False,Ativar (nunca vendeu),
+C-0553,Vendedor A,Parceiro,Joalheria e ótica,0.8,0.9,D,D,True,Ativar (nunca vendeu),agente
+C-1433,Vendedor A,Parceiro,Beleza e estética,0.8,1.4,D,C,True,Cross-sell Pix→Tap,agente
+C-0677,Vendedor A,Parceiro,Ambulante e feira,0.8,0.8,D,D,True,Cross-sell Pix→Tap,agente
+C-1351,Vendedor A,Parceiro,Mercearia e minimercado,0.7,0.6,D,D,True,Ativar (nunca vendeu),agente
+C-1374,Vendedor A,Parceiro,Varejo de vestuário,0.7,1.1,D,C,True,Cross-sell Pix→Tap,agente
+C-0663,Vendedor A,Parceiro,Joalheria e ótica,0.7,0.5,D,D,True,Ativar (nunca vendeu),agente
+C-0665,Vendedor A,Parceiro,Alimentação fora do lar,0.7,0.2,D,D,False,Ativar (nunca vendeu),
+C-0957,Vendedor A,Parceiro,Mercearia e minimercado,0.7,0.5,D,D,True,Ativar (nunca vendeu),agente
+C-0918,Vendedor A,Parceiro,Alimentação fora do lar,0.6,1.0,D,C,True,Cross-sell Pix→Tap,agente
+C-0842,Vendedor A,Parceiro,Varejo de vestuário,0.6,0.6,D,D,True,Ativar (nunca vendeu),agente
+C-1819,Vendedor A,Parceiro,Varejo de vestuário,0.6,0.5,D,D,True,Cross-sell Pix→Tap,agente
+C-0799,Vendedor A,Parceiro,Saúde e clínicas,0.6,0.6,D,D,True,Ativar (nunca vendeu),agente
+C-1214,Vendedor A,Parceiro,Material de construção,0.6,0.3,D,D,False,Ativar (nunca vendeu),
+C-0421,Vendedor A,Parceiro,Material de construção,0.6,0.6,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1640,Vendedor A,Parceiro,Material de construção,0.5,0.2,D,D,False,Ativar (nunca vendeu),agente
+C-1367,Vendedor A,Parceiro,Alimentação fora do lar,0.5,0.3,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1580,Vendedor A,Parceiro,Alimentação fora do lar,0.5,0.4,D,D,True,Ativar (nunca vendeu),agente
+C-1992,Vendedor A,Parceiro,Mercearia e minimercado,0.5,0.7,D,D,True,Cross-sell Pix→Tap,agente
+C-0617,Vendedor A,Parceiro,Joalheria e ótica,0.4,0.3,D,D,True,Ativar (nunca vendeu),agente
+C-1233,Vendedor A,Parceiro,Varejo de vestuário,0.4,0.2,D,D,False,Ativar (nunca vendeu),
+C-0517,Vendedor A,Parceiro,Educação e cursos,0.4,0.5,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0073,Vendedor A,Parceiro,Varejo de vestuário,0.4,0.7,D,D,True,Cross-sell Pix→Tap,agente
+C-0177,Vendedor A,Parceiro,Mercearia e minimercado,0.4,0.3,D,D,False,Ativar (nunca vendeu),
+C-0175,Vendedor A,Parceiro,Varejo de vestuário,0.3,0.2,D,D,False,Ativar (nunca vendeu),
+C-1354,Vendedor A,Parceiro,Alimentação fora do lar,0.3,0.5,D,D,True,Ativar (nunca vendeu),agente
+C-1466,Vendedor A,Parceiro,Material de construção,0.2,0.3,D,D,True,Cross-sell Pix→Tap,agente
+C-1775,Vendedor A,Parceiro,Varejo de vestuário,0.2,0.5,D,D,True,Cross-sell Pix→Tap,agente
+C-0010,Vendedor A,Parceiro,Joalheria e ótica,0.2,0.2,D,D,True,Ativar (nunca vendeu),agente
+C-0182,Vendedor A,Parceiro,Educação e cursos,0.2,0.0,D,D,False,Ativar (nunca vendeu),
+C-1308,Vendedor A,Parceiro,Joalheria e ótica,0.2,0.6,D,D,True,Cross-sell Pix→Tap,agente
+C-1112,Vendedor A,Parceiro,Beleza e estética,0.2,0.2,D,D,True,Ativar (nunca vendeu),agente
+C-0370,Vendedor A,Parceiro,Varejo de vestuário,0.2,0.2,D,D,False,Ativar (nunca vendeu),
+C-1273,Vendedor A,Parceiro,Varejo de vestuário,0.2,0.0,D,D,False,Ativar (nunca vendeu),
+C-0604,Vendedor A,Parceiro,Mercearia e minimercado,0.2,0.2,D,D,True,Ativar (nunca vendeu),agente
+C-1066,Vendedor A,Parceiro,Mercearia e minimercado,0.2,0.2,D,D,True,Ativar (nunca vendeu),agente
+C-1989,Vendedor A,Parceiro,Varejo de vestuário,0.1,0.2,D,D,True,Cross-sell Pix→Tap,agente
+C-1581,Vendedor A,Parceiro,Saúde e clínicas,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0781,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0637,Vendedor A,Parceiro,Material de construção,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1448,Vendedor A,Vendedor,Material de construção,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1219,Vendedor C,Vendedor,Varejo de vestuário,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1890,Vendedor A,Parceiro,Joalheria e ótica,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1457,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0697,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1115,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1886,Vendedor C,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0087,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1954,Vendedor B,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0740,Vendedor C,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0018,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0025,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0038,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1152,Vendedor C,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1130,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0078,Vendedor A,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1872,sem owner,Ads,Material de construção,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1799,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0869,Vendedor A,Parceiro,Saúde e clínicas,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1044,Vendedor B,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1028,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1724,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0852,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1696,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1565,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0974,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0956,Vendedor C,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0414,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0504,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1170,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0925,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0014,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1643,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0341,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1417,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1408,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0643,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0033,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1933,sem owner,Indicação de cliente,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1900,sem owner,Indicação de cliente,Varejo de vestuário,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1998,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0017,Vendedor C,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0226,Vendedor A,Vendedor,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1035,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1717,Vendedor B,Vendedor,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1723,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1038,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1675,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0994,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0300,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1005,Vendedor C,Vendedor,Varejo de vestuário,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0884,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0369,Vendedor B,Vendedor,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0945,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1472,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1977,sem owner,Indicação de cliente,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1974,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0487,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1426,Vendedor A,Vendedor,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0569,Vendedor B,Vendedor,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1323,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0614,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1301,sem owner,Indicação de cliente,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1277,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0676,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1210,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1173,Vendedor A,Vendedor,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0722,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1132,Vendedor C,Vendedor,Varejo de vestuário,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0862,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1687,Vendedor B,Vendedor,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),vendedor
+C-0375,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1554,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0819,Vendedor A,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),vendedor
+C-0227,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0258,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1673,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1182,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0264,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1655,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0950,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1904,Vendedor A,Vendedor,Beleza e estética,0.0,0.0,D,D,False,Ativar no M1 (última chamada),vendedor
+C-0114,sem owner,Indicação de cliente,Beleza e estética,0.0,0.0,D,D,False,Ativar no M1 (última chamada),agente
+C-1781,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1763,Vendedor B,Vendedor,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1865,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1806,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1697,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0878,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0296,Vendedor B,Vendedor,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1619,Vendedor B,Vendedor,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1608,sem owner,Indicação de cliente,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1559,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0914,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1533,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1519,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0410,Vendedor C,Vendedor,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1501,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1503,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0199,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1772,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),agente
+C-1550,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0927,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0935,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0441,Vendedor B,Vendedor,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),vendedor
+C-1970,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1281,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1211,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0094,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0132,Vendedor A,Vendedor,Varejo de vestuário,0.0,0.0,D,D,False,Ativar no M1 (última chamada),vendedor
+C-0223,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0502,Vendedor C,Vendedor,Varejo de vestuário,0.0,0.0,D,D,False,Ativar no M1 (última chamada),vendedor
+C-1217,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0961,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar no M1 (última chamada),agente
+C-1512,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0695,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar no M1 (última chamada),agente
+C-1892,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M1 (última chamada),agente
+C-0136,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M1 (última chamada),agente
+C-0817,Vendedor A,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1793,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1677,Vendedor A,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1661,Vendedor C,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M1 (última chamada),vendedor
+C-1444,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1423,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0539,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M1 (última chamada),agente
+C-1171,Vendedor B,Vendedor,Serviços automotivos,0.0,0.0,D,D,True,Ativar no M1 (última chamada),vendedor
+C-0500,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M1 (última chamada),agente
+C-0885,sem owner,Ads,Joalheria e ótica,0.0,0.0,D,D,True,Ativar no M1 (última chamada),agente
+C-0468,Vendedor A,Parceiro,Joalheria e ótica,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1786,sem owner,Ads,Saúde e clínicas,0.0,0.0,D,D,False,Ativar no M1 (última chamada),agente
+C-1790,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1767,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0843,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0848,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0219,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1054,Vendedor B,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0868,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0334,Vendedor B,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0338,Vendedor A,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1859,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1826,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1809,Vendedor B,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1777,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0217,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0221,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1052,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0779,Vendedor C,Vendedor,Material de construção,0.0,0.0,D,D,False,Ativar no M1 (última chamada),vendedor
+C-0235,sem owner,Indicação de cliente,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar no M1 (última chamada),agente
+C-0358,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1671,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0734,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0738,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1137,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1138,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1866,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1844,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0155,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1837,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0818,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1797,Vendedor C,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1058,Vendedor A,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1733,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1739,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1638,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1641,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1590,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0359,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0360,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0991,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1555,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1969,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1471,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1442,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0488,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0593,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0600,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1307,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1311,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1162,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0324,sem owner,Indicação de cliente,Educação e cursos,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0335,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1557,Vendedor A,Vendedor,Varejo de vestuário,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1288,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1208,Vendedor A,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0207,sem owner,Ads,Educação e cursos,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0286,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0798,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1725,Vendedor B,Vendedor,Material de construção,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0312,sem owner,Ads,Joalheria e ótica,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0563,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0572,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0431,sem owner,Indicação de cliente,Beleza e estética,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0811,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1698,sem owner,Ads,Saúde e clínicas,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1762,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0928,Vendedor C,Vendedor,Beleza e estética,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0466,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0721,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1613,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0434,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1344,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0088,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1688,sem owner,Indicação de cliente,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0298,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0883,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0348,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1558,sem owner,Ads,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1428,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1302,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1304,Vendedor C,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1172,Vendedor A,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1176,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1560,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1416,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1878,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1817,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0828,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0245,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1001,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1657,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1274,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1032,Vendedor B,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1019,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1562,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0608,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1778,Vendedor A,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0623,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0780,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-1586,Vendedor A,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0988,Vendedor A,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1584,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0413,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1489,Vendedor C,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0576,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1347,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0615,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0650,Vendedor A,Vendedor,Serviços automotivos,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0678,sem owner,Ads,Serviços automotivos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1346,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0616,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0641,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1220,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0731,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0083,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0758,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0776,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0130,Vendedor C,Vendedor,Varejo de vestuário,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1796,sem owner,Indicação de cliente,Varejo de vestuário,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1006,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0333,sem owner,Indicação de cliente,Varejo de vestuário,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0911,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0048,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0382,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0549,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0744,sem owner,Ads,Serviços automotivos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1099,sem owner,Ads,Serviços automotivos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0815,Vendedor A,Parceiro,Serviços automotivos,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1794,sem owner,Ads,Serviços automotivos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1759,Vendedor C,Vendedor,Serviços automotivos,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0851,Vendedor B,Vendedor,Serviços automotivos,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1650,sem owner,Ads,Serviços automotivos,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0330,sem owner,Ads,Serviços automotivos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0379,sem owner,Ads,Serviços automotivos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1485,Vendedor A,Vendedor,Serviços automotivos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0470,sem owner,Indicação de cliente,Serviços automotivos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0587,sem owner,Indicação de cliente,Serviços automotivos,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1267,sem owner,Ads,Serviços automotivos,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1188,sem owner,Indicação de cliente,Serviços automotivos,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0036,Vendedor C,Vendedor,Educação e cursos,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0184,Vendedor C,Vendedor,Educação e cursos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0835,Vendedor A,Vendedor,Educação e cursos,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1000,sem owner,Ads,Educação e cursos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1631,Vendedor A,Parceiro,Educação e cursos,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1538,sem owner,Indicação de cliente,Educação e cursos,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1484,sem owner,Ads,Educação e cursos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0686,sem owner,Ads,Educação e cursos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0710,Vendedor C,Vendedor,Educação e cursos,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1097,sem owner,Ads,Joalheria e ótica,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0174,sem owner,Ads,Joalheria e ótica,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0919,sem owner,Ads,Joalheria e ótica,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0454,sem owner,Ads,Joalheria e ótica,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0646,sem owner,Ads,Joalheria e ótica,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0683,Vendedor A,Vendedor,Joalheria e ótica,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1151,Vendedor B,Vendedor,Saúde e clínicas,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0133,Vendedor B,Vendedor,Saúde e clínicas,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1798,Vendedor A,Vendedor,Saúde e clínicas,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1414,sem owner,Ads,Saúde e clínicas,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1359,sem owner,Ads,Saúde e clínicas,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1215,sem owner,Ads,Saúde e clínicas,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0019,sem owner,Indicação de cliente,Material de construção,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1373,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1587,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0461,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0463,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0691,Vendedor A,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0714,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1177,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1995,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0020,sem owner,Indicação de cliente,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0042,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0049,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1931,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0138,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0793,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1813,sem owner,Indicação de cliente,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0193,sem owner,Indicação de cliente,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1947,sem owner,Ads,Material de construção,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1864,Vendedor A,Vendedor,Material de construção,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1751,sem owner,Ads,Material de construção,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0378,Vendedor C,Vendedor,Material de construção,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0599,Vendedor A,Parceiro,Material de construção,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0628,Vendedor A,Parceiro,Material de construção,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1263,sem owner,Ads,Material de construção,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0660,Vendedor A,Parceiro,Material de construção,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0674,Vendedor B,Vendedor,Material de construção,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0040,Vendedor A,Vendedor,Joalheria e ótica,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1936,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1891,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0127,sem owner,Indicação de cliente,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1702,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1341,sem owner,Indicação de cliente,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0327,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0975,Vendedor C,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1318,Vendedor A,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1731,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1734,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1663,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0319,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1642,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0896,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1511,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1449,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1297,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1237,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0699,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1185,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1745,sem owner,Ads,Serviços automotivos,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0713,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1178,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0044,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1067,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1701,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0273,Vendedor C,Vendedor,Educação e cursos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1635,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1628,Vendedor B,Vendedor,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0978,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0011,Vendedor B,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1191,sem owner,Ads,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1862,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1690,Vendedor C,Vendedor,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0446,sem owner,Ads,Saúde e clínicas,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0620,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1133,sem owner,Ads,Educação e cursos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1848,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1853,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1065,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1744,Vendedor A,Vendedor,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0266,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1684,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0893,Vendedor A,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0452,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0954,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1508,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0489,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1382,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1195,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0072,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0485,Vendedor B,Vendedor,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0493,Vendedor A,Parceiro,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0698,sem owner,Indicação de cliente,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1095,sem owner,Ads,Joalheria e ótica,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0180,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1768,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1010,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1014,sem owner,Ads,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1002,sem owner,Indicação de cliente,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0307,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1644,sem owner,Indicação de cliente,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1522,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1459,Vendedor A,Vendedor,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0474,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0561,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0062,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0277,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0948,sem owner,Ads,Serviços automotivos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0921,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0080,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0131,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0237,Vendedor A,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0850,sem owner,Ads,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1003,Vendedor C,Vendedor,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0308,Vendedor A,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0891,sem owner,Indicação de cliente,Joalheria e ótica,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0968,Vendedor A,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0400,sem owner,Ads,Joalheria e ótica,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0433,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0685,Vendedor A,Parceiro,Saúde e clínicas,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0715,Vendedor C,Vendedor,Educação e cursos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1517,Vendedor A,Vendedor,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0936,sem owner,Indicação de cliente,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1290,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1857,Vendedor C,Vendedor,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0157,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0846,Vendedor B,Vendedor,Joalheria e ótica,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0267,Vendedor C,Vendedor,Serviços automotivos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1571,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0923,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0937,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1463,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1454,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1421,Vendedor A,Vendedor,Saúde e clínicas,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0529,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0544,Vendedor B,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0577,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1246,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0788,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1792,sem owner,Ads,Serviços automotivos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1012,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0343,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0916,Vendedor C,Vendedor,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1499,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1363,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0606,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1941,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0115,sem owner,Indicação de cliente,Saúde e clínicas,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0120,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1816,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0205,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1070,sem owner,Indicação de cliente,Serviços automotivos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0845,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0352,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1568,Vendedor A,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1474,Vendedor C,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0524,Vendedor B,Vendedor,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1183,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0256,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0271,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0904,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0424,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0013,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1973,sem owner,Indicação de cliente,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar no M1 (última chamada),agente
+C-0512,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1329,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1795,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1754,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),agente
+C-0736,Vendedor A,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar no M1 (última chamada),vendedor
+C-0065,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1709,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0396,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1537,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0656,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1961,Vendedor A,Vendedor,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0752,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0093,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0785,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1840,Vendedor A,Parceiro,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0824,Vendedor A,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1779,Vendedor A,Parceiro,Joalheria e ótica,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1720,Vendedor B,Vendedor,Serviços automotivos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0262,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1669,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1648,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0886,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1496,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1504,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0939,Vendedor A,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1443,Vendedor A,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0496,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1250,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0673,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0124,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1510,Vendedor C,Vendedor,Serviços automotivos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1438,Vendedor A,Vendedor,Serviços automotivos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1204,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0047,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0800,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0230,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0249,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1721,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0860,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0362,sem owner,Indicação de cliente,Serviços automotivos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0425,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0483,sem owner,Ads,Educação e cursos,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1358,Vendedor C,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1306,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1244,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0679,Vendedor A,Parceiro,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0253,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1693,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0301,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0328,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1548,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0558,sem owner,Indicação de cliente,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0430,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0655,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1284,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1852,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1299,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1227,Vendedor B,Vendedor,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0081,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0084,Vendedor C,Vendedor,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1829,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0208,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1036,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1639,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1921,sem owner,Ads,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1120,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1666,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1008,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1534,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0063,sem owner,Ads,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1514,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0503,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1128,Vendedor C,Vendedor,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1594,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0511,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1391,Vendedor C,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0390,sem owner,Ads,Varejo de vestuário,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0751,Vendedor C,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0315,Vendedor B,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-0566,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1867,Vendedor B,Vendedor,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-1543,Vendedor C,Vendedor,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,agente
+C-0440,sem owner,Ads,Material de construção,0.0,0.0,D,D,True,Cross-sell Pix→Tap,
+C-1111,Vendedor B,Vendedor,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1880,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1839,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1075,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0809,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1030,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0248,sem owner,Indicação de cliente,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1651,sem owner,Ads,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0317,sem owner,Indicação de cliente,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1620,sem owner,Ads,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1609,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0963,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0384,Vendedor A,Vendedor,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1513,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0933,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1312,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1287,Vendedor C,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1245,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0670,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0704,Vendedor C,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1200,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1179,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0728,Vendedor C,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1165,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1166,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0741,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1964,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1968,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1139,Vendedor A,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1122,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0432,Vendedor C,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0448,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0137,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1971,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0610,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0464,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1425,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1405,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0526,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1383,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1386,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0548,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0554,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1349,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0580,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1300,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0409,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1473,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0447,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),agente
+C-1453,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0469,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0476,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0594,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1293,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0631,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0632,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0894,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0986,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1598,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1599,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1253,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0354,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0363,Vendedor A,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0364,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0365,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1569,Vendedor C,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1572,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0376,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1541,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0387,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1526,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0404,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0934,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0419,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0967,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1583,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1879,Vendedor C,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0113,Vendedor B,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1465,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0847,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1043,Vendedor C,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1755,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0232,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1715,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1718,Vendedor A,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1678,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1646,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1630,Vendedor A,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0888,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0351,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1585,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1591,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1500,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0417,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1116,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1902,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0353,Vendedor A,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0159,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0172,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0439,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1447,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar no M1 (última chamada),agente
+C-0562,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0621,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1850,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0528,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0091,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0760,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1907,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0110,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1895,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0792,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0149,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1832,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1073,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0810,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1761,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1765,Vendedor A,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),vendedor
+C-0214,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1743,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0278,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0855,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1022,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0397,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0796,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-1856,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0153,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0803,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1824,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-0178,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0825,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1062,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0839,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0707,Vendedor C,Vendedor,Serviços automotivos,0.0,0.0,D,D,True,Ativar no M1 (última chamada),vendedor
+C-1164,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0651,Vendedor B,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0748,Vendedor B,Parceiro,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0749,sem owner,Ads,Transporte (táxi e app),0.0,0.0,D,D,False,Ativar no M1 (última chamada),agente
+C-0297,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0303,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1144,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1135,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0076,Vendedor A,Vendedor,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),vendedor
+C-0759,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0765,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1113,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0111,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0144,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0305,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0889,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0204,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),agente
+C-1134,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0550,sem owner,Ads,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),agente
+C-0026,sem owner,Indicação de cliente,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),agente
+C-1928,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1963,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1835,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0228,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0856,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0973,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1539,sem owner,Indicação de cliente,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M1 (última chamada),agente
+C-0902,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1342,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0682,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1507,Vendedor A,Parceiro,Varejo de vestuário,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0125,Vendedor C,Parceiro,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1868,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0280,Vendedor A,Vendedor,Saúde e clínicas,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-0374,Vendedor B,Vendedor,Saúde e clínicas,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1331,Vendedor B,Vendedor,Saúde e clínicas,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1705,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,True,Ativar no M0 (janela de ativação),agente
+C-0638,Vendedor A,Parceiro,Material de construção,0.0,0.0,D,D,False,Ativar no M0 (janela de ativação),agente
+C-1986,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1885,sem owner,Ads,Alimentação fora do lar,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0746,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0775,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-1106,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1903,Vendedor B,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1118,Vendedor C,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0797,sem owner,Indicação de cliente,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1102,sem owner,Indicação de cliente,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),agente
+C-0194,Vendedor B,Vendedor,Mercearia e minimercado,0.0,0.0,D,D,False,Ativar (nunca vendeu),
+C-1764,sem owner,Ads,Mercearia e minimercado,0.0,0.0,D,D,True,Ativar (nunca vendeu),agente
+C-0257,Vendedor B,Parceiro,Beleza e estética,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1368,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0662,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0007,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1955,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0028,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0633,Vendedor B,Vendedor,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),vendedor
+C-1232,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1209,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1213,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-0729,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,False,Ativar no M1 (última chamada),parceiro
+C-1160,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1333,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0079,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-0250,Vendedor B,Parceiro,Ambulante e feira,0.0,0.0,D,D,True,Ativar no M1 (última chamada),parceiro
+C-1551,sem owner,Ads,Material de construção,0.0,0.0,D,D,True,Ativar no M1 (última chamada),agente

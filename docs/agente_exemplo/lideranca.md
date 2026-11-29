@@ -1,6 +1,7 @@
 *Fala Tap · resumo do agente — set/26*
 
 *1. O que mudou*
+- *Score da carteira:* A 405 · B 405 · C 406 · D 784 (D = nunca passou cartão); desde o último ciclo, 68 subiram e 89 caíram de classe (66 saíram de A/B).
 - 60 contas entraram em queda forte no cartão e 15 voltaram a só receber Pix desde o último ciclo.
 - Receita em risco (quedas forte e moderada): *R$ 38.996/mês*.
 

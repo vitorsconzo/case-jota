@@ -23,7 +23,7 @@ jobs:
         run: pip install -r requirements.txt
       - name: Cubo conta × mês (valida contra load.py)
         run: python src/cube.py
-      - name: Ciclo do agente (perceber → medir → aprender → decidir → agir)
+      - name: Ciclo do agente (pontuar → perceber → medir → aprender → decidir → agir)
         run: python src/agente.py --replay
       - name: Caixa de saída (mensagens dos vendedores + liderança + diário)
         uses: actions/upload-artifact@v4
