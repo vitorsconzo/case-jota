@@ -10,7 +10,8 @@ A cada dado novo, o agente fecha o ciclo:
    (mesma situação, mesmo canal). A diferença é o efeito da ação.
 3. **Aprender:** com amostra suficiente e efeito claro (|z| ≥ 2), recalibra o **fator** de cada situação (a
    "chance de a ação do vendedor mudar o resultado"). Sem evidência, mantém o fator de partida e registra o porquê.
-4. **Decidir — quem fala com quem:**
+4. **Decidir — quem fala com quem:** valor em jogo × fator decide a ORDEM; o **score** (`src/score.py`, recalculado a
+   cada ciclo sem olhar o futuro) decide o CANAL — classe A/B no histórico vai para o vendedor, C/D para o Jota.
    - **Ativação primeiro (a janela é o M0):** na base, só ~3% de quem não ativa no mês em que abre a conta ativa depois. Conta nova
      sem cartão → o **Jota** guia a 1ª venda no WhatsApp; passou o M0 sem ativar → vai para **quem trouxe a venda**
      (vendedor: entra na lista dele sem disputar capacidade; parceiro: no resumo dele; Ads/indicação: segue com o Jota).
@@ -75,6 +76,7 @@ NOVIDADES_DIA = 3
 
 SITUACOES_ACAO = [L.ATIV_M0, L.ATIV_M1, L.WIN, L.QUEDA, L.REAT_PIX, L.REAT, L.CROSS, L.ATIV, L.REPRECO, L.D0, L.PROT]
 CAUDA = {L.CROSS, L.ATIV, L.REAT_PIX, L.D0}                 # uma mensagem do agente resolve
+CLASSES_VENDEDOR = {"A", "B"}                               # score: classes que vão para o contato humano
 NOVIDADE = {L.WIN: "ligar hoje", L.QUEDA: "checar esta semana", L.REAT_PIX: "voltou a só receber Pix"}
 MARCA = {L.ATIV_M0: "🆕", L.ATIV_M1: "🎯", L.WIN: "🔴", L.QUEDA: "🟠", L.REAT_PIX: "🔁", L.REAT: "🔁", L.CROSS: "💳",
          L.ATIV: "🚀", L.REPRECO: "🏷️", L.D0: "⚡", L.PROT: "🛡️", L.ACOMP: "👀", L.BAIXA: "·"}
@@ -232,7 +234,14 @@ def decidir(df: pd.DataFrame, mem: dict, mes: int) -> pd.DataFrame:
 
     Ativação primeiro (é a janela que não volta): no M0 quem age é o Jota; no M1 a conta passa para quem trouxe a
     venda — vendedor (entra na lista dele fora da disputa por capacidade) ou parceiro; Ads/indicação, sem dono
-    humano, seguem com o Jota. O resto disputa a capacidade do vendedor por valor × fator."""
+    humano, seguem com o Jota.
+
+    Para o resto, o SCORE decide o canal e valor × fator decide a ordem:
+    - classe A/B no histórico (`classe_medio`: terços mais valiosos de quem já usou cartão) → disputa a capacidade
+      do vendedor por prioridade. É onde o contato humano paga: no win-back de set/26, A/B são 66 de 111 contas e
+      96% do valor em jogo. Usa-se o histórico (e não o recente) porque uma conta A que despencou segue valendo a ligação;
+    - classe C/D → o Jota fala direto, nas situações em que uma mensagem resolve (cauda + quedas); preço (Reprecificar)
+      e relacionamento (Proteger) de conta C/D ficam sem ação: valor baixo e exigem alçada ou contato humano."""
     df = df.copy()
     df["prioridade"] = (df["valor_em_jogo_rs"] * df["situacao"].map(mem["fatores"]).fillna(0.1)).round(0)
     recentes = {(a["conta_id"], a["situacao"]) for a in mem["acoes"] if a["mes"] >= L._mes_menos(mes, COOLDOWN)}
@@ -244,14 +253,17 @@ def decidir(df: pd.DataFrame, mem: dict, mes: int) -> pd.DataFrame:
     m1 = pode & (df["situacao"] == L.ATIV_M1)
     df.loc[m0, "canal_acao"] = "agente"
     df.loc[m1, "canal_acao"] = df.loc[m1, "canal"].map({"Vendedor": "vendedor", "Parceiro": "parceiro"}).fillna("agente")
-    for vend, g in df[pode & (df["canal_acao"] == "")].groupby("vendedor"):
+    valiosa = df["classe_medio"].isin(CLASSES_VENDEDOR)                     # o score decide quem fala
+    for vend, g in df[pode & (df["canal_acao"] == "") & valiosa].groupby("vendedor"):
         vagas = max(CAPACIDADE - int(((df["vendedor"] == vend) & (df["canal_acao"] == "vendedor")).sum()), 0)
         topo = (g.sort_values("prioridade", ascending=False)
                   .groupby("situacao", sort=False).head(L.POR_SITUACAO)       # lista balanceada
                   .sort_values("prioridade", ascending=False).head(vagas))
         df.loc[topo.index, "canal_acao"] = "vendedor"
-    cauda = pode & (df["canal_acao"] == "") & df["situacao"].isin(CAUDA)
-    df.loc[cauda, "canal_acao"] = "agente"
+    livre = pode & (df["canal_acao"] == "")
+    cauda = livre & df["situacao"].isin(CAUDA)                                # A/B que não coube + C/D da cauda
+    quedas_cd = livre & ~valiosa & df["situacao"].isin([L.WIN, L.QUEDA])      # queda em conta C: o Jota pergunta
+    df.loc[cauda | quedas_cd, "canal_acao"] = "agente"
     return df
 
 
@@ -282,7 +294,8 @@ def redigir_diario(vend: str, g: pd.DataFrame, antes: dict, mes: int) -> str:
             linhas.append(f"• e mais {len(nov) - NOVIDADES_DIA} na planilha da semana.")
     n_ag = int(((g["canal_acao"] == "agente") & (g["grupo"] == "acionar")).sum())
     if n_ag:
-        linhas += ["", f"_Estou falando direto com {n_ag} clientes seus (cross-sell/ativação) — te aviso quem responder._"]
+        linhas += ["", f"_Estou falando direto com {n_ag} clientes seus (os novos e os de menor valor no score) — "
+                       "te aviso quem responder._"]
     return "\n".join(linhas) + "\n"
 
 
@@ -297,7 +310,8 @@ def redigir_semana(vend: str, g: pd.DataFrame, n_carteira: int, n_agente: int, m
             linhas.append(f"   → {r.acao_sugerida}")
         linhas.append("")
     linhas += [f"📎 Sua carteira completa ({n_carteira} clientes, por prioridade) está na planilha anexa.",
-               f"🤖 Outros {n_agente} clientes (cross-sell, ativação) eu contato direto no WhatsApp — você recebe quem responder.",
+               f"🤖 Outros {n_agente} clientes (os novos e os de classe C/D no score) eu contato direto no WhatsApp — "
+               "você recebe quem responder.",
                "", "Responda cada conta com ✅ resolvido · ⏳ em andamento · ❌ sem retorno.",
                "Em 30 dias eu comparo estas contas com um grupo de controle e conto o que funcionou."]
     return "\n".join(linhas) + "\n"
@@ -323,6 +337,9 @@ def redigir_comerciante(r) -> str:
     if r.situacao == L.D0:
         return ("Oi! Você vende bastante no cartão. Quer receber no mesmo dia (D0) em vez de no dia seguinte? "
                 "Posso ativar para você.")
+    if r.situacao in (L.WIN, L.QUEDA):     # só contas C/D chegam aqui (A/B vão para o vendedor)
+        return ("Oi! Notei que suas vendas no cartão pelo Tap caíram este mês. Aconteceu alguma coisa? "
+                "Se algo travou ou se recebeu uma proposta melhor, me conta que eu vejo com você.")
     return ""
 
 
@@ -394,6 +411,12 @@ def redigir_lideranca(mes: int, sinais: dict, df: pd.DataFrame, medicoes: list[d
               f"({rs(urg['valor_em_jogo_rs'].sum())}/mês no total). Maiores:")
     for r in urg.head(5).itertuples():
         L_.append(f"  • {r.conta_id} · {r.segmento} · {r.vendedor}: −{r.queda:.0%} no cartão, ~{rs(r.valor_em_jogo_rs)}/mês")
+    top = df[df["situacao"].isin([L.WIN, L.QUEDA]) & (df["classe_medio"] == "A") & (df["grupo"] == "acionar")]
+    if len(top):
+        na_lista = int((top["canal_acao"] == "vendedor").sum())
+        L_.append(f"⭐ *Contas classe A em queda* — {contas(len(top))} do terço mais valioso no score caíram no cartão "
+                  f"({rs(top['valor_em_jogo_rs'].sum())}/mês em jogo); {na_lista} já estão na lista dos vendedores"
+                  + (f", {len(top) - na_lista} esperam vaga — vale reforço." if len(top) > na_lista else "."))
     for p in sinais["parceiros"]:
         L_.append(f"🤝 *Parceiro que não ativa* — {p['parceiro']}: {p['afiliados']} afiliados nos últimos 3 meses, "
                   f"só {p['ativacao']:.0%} ativaram. Rever a remuneração (pagar por ativação, não por cadastro).")
@@ -465,7 +488,8 @@ def agir(mes: int, df: pd.DataFrame, texto_lideranca: str, mem: dict) -> Path:
                                                    "parceiro": "parceiro"}).fillna("")
         cart.loc[ctl, "quem_age"] = ""
         cart[["conta_id", "segmento", "situacao", "motivo", "acao_sugerida", "quem_age", "valor_em_jogo_rs",
-              "classe_recente"]].to_csv(pasta / f"{s}_carteira.csv", index=False, encoding="utf-8-sig")
+              "score_acum_medio", "score_acum_recente", "classe_medio", "classe_recente"]].round(1) \
+            .to_csv(pasta / f"{s}_carteira.csv", index=False, encoding="utf-8-sig")
         resumo[vend] = {"sit": {k: int(v) for k, v in g["situacao"].value_counts().items()},
                         "risco": float(g.loc[g["situacao"].isin([L.WIN, L.QUEDA]), "valor_em_jogo_rs"].sum())}
     ag = df[(df["canal_acao"] == "agente") & (df["grupo"] == "acionar")].copy()

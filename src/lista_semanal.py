@@ -1,6 +1,11 @@
 """Lista semanal de ação por vendedor — o que chega na segunda-feira.
 
-A partir do **score de conta** (src/score.py) + o **estado atual** de cada conta (no cubo),
+Onde o **score de conta** (src/score.py) entra: (1) a **classe** separa Proteger (A/B) de Acompanhar; (2) a
+**flag de cross-sell** (Pix > cartão) muda a ação das contas ativas; (3) a classe e a nota no histórico vão no motivo
+do win-back ("vale a ligação"); (4) no agente, a classe no histórico decide o **canal** (A/B → vendedor, C/D → Jota).
+A queda em si vem do TPV, não do score: o score satura nas contas grandes e não antecipa quedas (backtest P17).
+
+A partir do **score de conta** + o **estado atual** de cada conta (no cubo),
 cada conta recebe uma **situação de ação**, com motivo legível, ação sugerida, valor em jogo
 e prioridade. A lista de cada vendedor é **agrupada por situação** (da mais urgente para a
 menos) e, dentro de cada grupo, ordenada por prioridade.
@@ -161,6 +166,12 @@ def _contexto_queda(r) -> str:
 def _motivo(r) -> str:
     txt = _motivo_base(r)
     if r.situacao in (WIN, QUEDA):
+        # o score mede VALOR (classe no histórico), não a queda: ele satura nas contas grandes (régua v/(v+mediana)),
+        # então a queda vem do TPV e o score diz quanto a conta vale para o contato
+        if r.classe_medio in ("A", "B"):
+            txt += f" Pelo score é conta classe {r.classe_medio} (nota {r.score_acum_medio:.0f} no histórico): vale a ligação."
+        else:
+            txt += f" Pelo score é conta classe {r.classe_medio} (nota {r.score_acum_medio:.0f}): de menor valor."
         txt += _contexto_queda(r)
     if r.gap_taxa >= GAP_REPRECO and r.negociou_recente and r.ativo_fim == 1:
         txt += (f" Taxa {_pct(r.gap_taxa)}pp abaixo da curva, mas negociou em {nome_mes(r.neg_mes)} "

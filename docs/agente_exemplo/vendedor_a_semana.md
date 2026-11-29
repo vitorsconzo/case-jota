@@ -10,19 +10,19 @@ _base até set/26 · 15 contas para você · R$ 11.449/mês em jogo_
    → Quem trouxe a venda: ir até o cliente e fazer a 1ª venda junto
 
 🔴 *Win-back (queda forte)* (5)
-1. C-0023 · Educação e cursos — TPV cartão caiu 95% (R$ 133.792 → R$ 6.359/mês); ~R$ 1.437/mês de receita perdida. Contexto: no segmento, a conta típica variou +5% → não parece sazonal; usava Stone/Ton antes.
+1. C-0023 · Educação e cursos — TPV cartão caiu 95% (R$ 133.792 → R$ 6.359/mês); ~R$ 1.437/mês de receita perdida. Pelo score é conta classe A (nota 77 no histórico): vale a ligação. Contexto: no segmento, a conta típica variou +5% → não parece sazonal; usava Stone/Ton antes.
    → Ligar esta semana: entender a queda
-2. C-1917 · Alimentação fora do lar — TPV cartão caiu 94% (R$ 130.936 → R$ 7.882/mês); ~R$ 997/mês de receita perdida. Contexto: no segmento, a conta típica variou +2% → não parece sazonal.
+2. C-1917 · Alimentação fora do lar — TPV cartão caiu 94% (R$ 130.936 → R$ 7.882/mês); ~R$ 997/mês de receita perdida. Pelo score é conta classe A (nota 76 no histórico): vale a ligação. Contexto: no segmento, a conta típica variou +2% → não parece sazonal.
    → Ligar esta semana: entender a queda
-3. C-1393 · Alimentação fora do lar — TPV cartão caiu 96% (R$ 112.131 → R$ 4.055/mês); ~R$ 929/mês de receita perdida. Contexto: no segmento, a conta típica variou +2% → não parece sazonal; usava Cielo antes.
+3. C-1393 · Alimentação fora do lar — TPV cartão caiu 96% (R$ 112.131 → R$ 4.055/mês); ~R$ 929/mês de receita perdida. Pelo score é conta classe B (nota 62 no histórico): vale a ligação. Contexto: no segmento, a conta típica variou +2% → não parece sazonal; usava Cielo antes.
    → Ligar esta semana: entender a queda
-4. C-0789 · Serviços automotivos — TPV cartão caiu 96% (R$ 81.225 → R$ 3.489/mês); ~R$ 793/mês de receita perdida. Contexto: no segmento, a conta típica variou -4% → não parece sazonal.
+4. C-0789 · Serviços automotivos — TPV cartão caiu 96% (R$ 81.225 → R$ 3.489/mês); ~R$ 793/mês de receita perdida. Pelo score é conta classe A (nota 78 no histórico): vale a ligação. Contexto: no segmento, a conta típica variou -4% → não parece sazonal.
    → Ligar esta semana: entender a queda
-5. C-1525 · Alimentação fora do lar — TPV cartão caiu 95% (R$ 21.214 → R$ 982/mês); ~R$ 227/mês de receita perdida. Contexto: no segmento, a conta típica variou +2% → não parece sazonal; usava Mercado Pago antes.
+5. C-1525 · Alimentação fora do lar — TPV cartão caiu 95% (R$ 21.214 → R$ 982/mês); ~R$ 227/mês de receita perdida. Pelo score é conta classe B (nota 51 no histórico): vale a ligação. Contexto: no segmento, a conta típica variou +2% → não parece sazonal; usava Mercado Pago antes.
    → Ligar esta semana: entender a queda
 
 🟠 *Atenção (queda moderada)* (1)
-1. C-0972 · Material de construção — TPV cartão caiu 39% (R$ 195.388 → R$ 120.026/mês); ~R$ 841/mês de receita perdida. Contexto: no segmento, a conta típica variou -7% → não parece sazonal; usava Stone/Ton antes.
+1. C-0972 · Material de construção — TPV cartão caiu 39% (R$ 195.388 → R$ 120.026/mês); ~R$ 841/mês de receita perdida. Pelo score é conta classe A (nota 78 no histórico): vale a ligação. Contexto: no segmento, a conta típica variou -7% → não parece sazonal; usava Stone/Ton antes.
    → Contato leve: checar se é sazonal
 
 🏷️ *Reprecificar (abaixo da curva)* (4)
@@ -42,7 +42,7 @@ _base até set/26 · 15 contas para você · R$ 11.449/mês em jogo_
    → Relacionamento / fidelizar
 
 📎 Sua carteira completa (434 clientes, por prioridade) está na planilha anexa.
-🤖 Outros 100 clientes (cross-sell, ativação) eu contato direto no WhatsApp — você recebe quem responder.
+🤖 Outros 106 clientes (os novos e os de classe C/D no score) eu contato direto no WhatsApp — você recebe quem responder.
 
 Responda cada conta com ✅ resolvido · ⏳ em andamento · ❌ sem retorno.
 Em 30 dias eu comparo estas contas com um grupo de controle e conto o que funcionou.

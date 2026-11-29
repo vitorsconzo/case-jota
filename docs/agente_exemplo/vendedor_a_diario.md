@@ -11,4 +11,4 @@ Receita em risco: *R$ 18.033/mês* (▼ R$ 829 desde o último resumo)
 • C-1393 (Alimentação fora do lar) entrou em Win-back (~R$ 929/mês) → ligar hoje
 • e mais 13 na planilha da semana.
 
-_Estou falando direto com 100 clientes seus (cross-sell/ativação) — te aviso quem responder._
+_Estou falando direto com 106 clientes seus (os novos e os de menor valor no score) — te aviso quem responder._

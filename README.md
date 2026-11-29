@@ -65,6 +65,13 @@ Depois, abra os notebooks em `examples/` (VS Code / Jupyter). O `db.q()` lê o c
 
 ## Score e lista semanal
 
+**Onde o score entra (do cálculo à decisão):** `src/score.py` é recalculado a cada ciclo do agente, só com dados até o
+mês (sem olhar o futuro) → nota mensal → acumulado (histórico e recente) → **classe** (A/B/C/D) e **flag de cross-sell**
+→ na lista, a classe separa Proteger × Acompanhar, a flag muda a ação e o motivo do win-back diz "classe A, vale a
+ligação" → no agente, a **classe no histórico decide o canal** (A/B → vendedor; C/D → Jota) e gera o alerta
+"contas classe A em queda" para a liderança. A **ordem** continua sendo valor em jogo × fator, em R$. A queda vem do TPV,
+não do score: o score mede valor e satura nas contas grandes.
+
 - **Nota mensal** (0–100) por conta×mês, só com indicadores de valor: receita líquida (38%), TPV de
   cartão (23%), % do TPV no cartão (23%) e liquidação D0/D1 (16%). Indicadores contínuos usam a régua
   `v / (v + mediana)` (0,5 na mediana, robusta a outliers). Mês sem atividade = nota ~0, então churn
@@ -98,7 +105,7 @@ A análise vira **operação** sem depender de ninguém. A cada dado novo, `src/
 | **Perceber** | Lê a base até o mês corrente (score + situação de cada conta) e detecta o que **mudou**: contas que entraram em queda forte, que voltaram a só receber Pix, receita em risco. |
 | **Medir (D+30)** | Compara a receita das contas **acionadas** no ciclo anterior com a do **controle** sorteado (holdout), situação por situação. |
 | **Aprender** | Com amostra suficiente (≥ 30 × 10) e efeito claro (\|z\| ≥ 2), recalibra o **fator** de cada situação (quanto a ação muda o resultado). Sem evidência, mantém o fator de partida e diz por quê. |
-| **Decidir** | Quem fala com quem. **Ativação primeiro:** conta nova sem cartão → o Jota; passou o M0 sem ativar → quem trouxe a venda (vendedor ou parceiro). **Vendedor:** o topo da carteira (até 20 contas/semana; prioridade = valor em jogo × fator) — onde o contato humano muda o resultado. **Agente direto:** a cauda que uma mensagem resolve (cross-sell, ativação, reativar cartão, D0), falando com o comerciante no WhatsApp. **Controle:** ~20% sorteado não recebe nada. |
+| **Decidir** | Quem fala com quem. **Valor em jogo × fator define a ordem; o score define o canal:** classe A/B no histórico vai para o vendedor (no win-back de set/26, A/B são 66 de 111 contas e 96% do valor em jogo), C/D para o Jota direto. **Ativação primeiro:** conta nova sem cartão → o Jota; passou o M0 sem ativar → quem trouxe a venda (vendedor ou parceiro). **Vendedor:** o topo da carteira (até 20 contas/semana; prioridade = valor em jogo × fator) — onde o contato humano muda o resultado. **Agente direto:** a cauda que uma mensagem resolve (cross-sell, ativação, reativar cartão, D0), falando com o comerciante no WhatsApp. **Controle:** ~20% sorteado não recebe nada. |
 | **Agir** | **Todo dia** ao vendedor: a carteira por situação (% e ▲▼) + até 3 novidades. **Segunda:** a lista por cliente (só o topo, com motivo, contexto e ação) + a carteira inteira em planilha anexa. **Parceiro (mensal):** seus indicados, % no cartão, remuneração e quem ainda não vende no cartão (ele ajuda a ativar e, no rebate, ganha junto). **Liderança:** o que mudou, alertas (win-back grande, parceiro que não ativa, conta grande sem dono), o que foi feito e se funcionou. |
 | **Lembrar** | Grava memória (ações, medições, fatores) e um **diário** do que viu, mediu e decidiu. |
 

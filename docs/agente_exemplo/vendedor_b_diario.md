@@ -11,4 +11,4 @@ Receita em risco: *R$ 6.840/mês* (▲ R$ 1.523 desde o último resumo)
 • C-0557 (Material de construção) entrou em Win-back (~R$ 886/mês) → ligar hoje
 • e mais 27 na planilha da semana.
 
-_Estou falando direto com 184 clientes seus (cross-sell/ativação) — te aviso quem responder._
+_Estou falando direto com 204 clientes seus (os novos e os de menor valor no score) — te aviso quem responder._

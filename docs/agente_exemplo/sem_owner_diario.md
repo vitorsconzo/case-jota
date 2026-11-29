@@ -11,4 +11,4 @@ Receita em risco: *R$ 9.870/mês* (▼ R$ 2.251 desde o último resumo)
 • C-1407 (Alimentação fora do lar) entrou em Win-back (~R$ 429/mês) → ligar hoje
 • e mais 30 na planilha da semana.
 
-_Estou falando direto com 138 clientes seus (cross-sell/ativação) — te aviso quem responder._
+_Estou falando direto com 155 clientes seus (os novos e os de menor valor no score) — te aviso quem responder._

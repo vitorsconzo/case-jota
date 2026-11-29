@@ -11,4 +11,4 @@ Receita em risco: *R$ 4.253/mês* (▼ R$ 1.137 desde o último resumo)
 • C-1125 (Alimentação fora do lar) entrou em Reativar cartão (~R$ 820/mês) → voltou a só receber Pix
 • e mais 12 na planilha da semana.
 
-_Estou falando direto com 51 clientes seus (cross-sell/ativação) — te aviso quem responder._
+_Estou falando direto com 62 clientes seus (os novos e os de menor valor no score) — te aviso quem responder._
