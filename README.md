@@ -13,12 +13,13 @@ Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-m
 
 | Arquivo | O que é |
 |---|---|
+| **`docs/Jota_Case_Vitor_v2.pdf`** (+ `.pptx`) | A **apresentação**: diagnóstico → oportunidades → forecast até fev/27 → o agente (ciclo, o que cada um recebe, holdout, AS IS → TO BE, 30/60/90) + anexo de apoio. |
 | **`examples/diagnostico.ipynb`** | Diagnóstico da carteira → 2 dores, oportunidades dimensionadas (Op1 realocar aquisição, Op2 ativar estoque, Op3 expansão, Op D0, Op E reprecificação) e **forecast até fev/27** (horizonte da meta) em dois cenários alternativos (inércia × com ações a partir de dez/26; retenção em receita; sazonalidade de fim de ano e verão por setor). Cada slide tem título-conclusão + "Raciocínio" + "A conta". |
 | **`examples/relatorio_mensal.ipynb`** | Relatório de performance (mensal, atualizável semanalmente): **Parte A — Conquista** (produtividade/ritmo por colaborador, TPV e receita por safra/vendedor/canal/parceiro) e **Parte B — Carteira** (tamanho, churn, TPV/receita por mês + acumulado, composição). Anexo "sem Pix / só cartão". |
 | **`examples/score.ipynb`** | Como o **score de conta** é calculado: indicadores, régua da mediana, nota mensal, acumulado médio × recente (EWMA), trajetórias e mapa de win-back. |
 | **`examples/lista_semanal.ipynb`** | A **lista de ação por vendedor** (o que chega na segunda): situação de cada conta, motivo, ação sugerida, valor em jogo e prioridade. |
 | **`src/agente.py`** + **`docs/agente_exemplo/`** | O **agente autônomo**: ciclo perceber → medir (D+30) → aprender → decidir → agir → lembrar. Exemplo real da caixa de saída de set/26 (resumo diário e lista da semana por vendedor, carteira em planilha, mensagens do agente direto ao comerciante, resumo da liderança e diário). |
-| **`examples/arquitetura.ipynb`** | A "máquina" como **ciclo do agente** (perceber → medir → aprender → decidir → agir → lembrar), hoje × produção, e a saída real de set/26. |
+| **`examples/arquitetura.ipynb`** | A "máquina" como **ciclo do agente** (perceber → medir → aprender → decidir → agir → lembrar), o **AS IS → TO BE** (MVP de custo zero × como deve operar no Jota) e a saída real de set/26. |
 | **`examples/exemplo_db.ipynb`** | Exemplo de estudo com `db.q("...")` (SQL + pandas). |
 | **`docs/concorrencia.md`** | Concorrência nos segmentos priorizados: taxas públicas (InfinitePay, Stone/Ton, PagBank, Mercado Pago) com fonte e data + o que a base mostra (concorrente citado nas negociações, efeito de recusar desconto) + onde o Jota ganha. |
 | **`docs/GLOSSARIO.md`** | Dicionário das colunas do cubo + queries dos indicadores. |
@@ -37,7 +38,7 @@ src/
   agente.py        # agente: perceber → medir D+30 → aprender → decidir → agir → lembrar
 .github/workflows/ # agente.yml: roda o agente toda segunda (GitHub Actions, gratuito)
 sql/               # queries de estudo comentadas (indicadores, temporais, conquista_carteira, ritmo)
-docs/              # GLOSSARIO.md
+docs/              # apresentação (pdf/pptx), GLOSSARIO.md, concorrencia.md, agente_exemplo/
 examples/          # notebooks (diagnóstico, relatório, score, lista semanal, arquitetura, exemplo_db)
 data/              # base_case_sales_ops.xlsx
 outputs/           # gerado pelos scripts (não versionado)
@@ -107,6 +108,8 @@ A análise vira **operação** sem depender de ninguém. A cada dado novo, `src/
 - **Decisão auditável, redação plugável:** a lógica de decisão é código + dados (dá para explicar cada conta). As
   funções `redigir_*` são o ponto onde um LLM entra para escrever e conversar com o vendedor (no Jota, o próprio
   agente de WhatsApp) — sem tirar a decisão do que é medido.
+- **AS IS → TO BE:** `examples/arquitetura.ipynb` compara o que roda hoje (custo zero, base do case) com como deve
+  operar no Jota (TPV diário, LLM na conversa com vendedor e comerciante, A/B real, memória no warehouse).
 - **Limite honesto:** no replay as contas não foram de fato acionadas, então acionadas × controle é um **teste A/A**
   (efeito ≈ 0, como esperado: valida o sorteio). O efeito real aparece com ação de verdade.
 
