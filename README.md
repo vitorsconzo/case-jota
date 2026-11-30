@@ -60,6 +60,7 @@ python src/lista_semanal.py  # gera outputs/lista_semanal/<vendedor>.csv (+ sem_
 python src/agente.py --replay  # agente mês a mês (jun→set/26): outputs/agente/caixa_saida/<mes>/
 python src/agente.py           # modo evento: só age se chegou mês novo (é o que o agendador chama)
 python src/demo_whatsapp.py    # demo ao vivo: roda o agente (~8 s) e abre as mensagens numa simulação do WhatsApp
+                               # (no Windows, atalho: .\demo  ou duplo clique em demo.bat)
 ```
 
 Depois, abra os notebooks em `examples/` (VS Code / Jupyter). O `db.q()` lê o cubo gerado acima.

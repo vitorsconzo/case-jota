@@ -15,3 +15,6 @@ outputs/
 
 # grafo de conhecimento local (graphify)
 graphify-out/
+
+# comandos locais do Claude Code (ex.: /demo)
+.claude/
