@@ -9,6 +9,29 @@ mensagem de cada vendedor. Nada de dashboard: a saída é **ação na caixa de e
 Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-me*: `TPV cartão × (taxa − custo)
 + Pix × taxa_Pix − remuneração do parceiro`). Números auditados contra `src/load.py` (fonte).
 
+## Comece aqui (1 comando)
+
+Só precisa de **Python 3.10+** instalado ([python.org](https://www.python.org/downloads/); no Windows, marque
+*Add python.exe to PATH*).
+
+```bash
+git clone https://github.com/vitorsconzo/case-jota.git
+cd case-jota
+.\demo          # Windows (ou duplo clique em demo.bat)
+./demo.sh       # Mac / Linux
+```
+
+Na primeira vez, o `demo` prepara tudo sozinho (cria o `.venv`, instala as dependências e monta o cubo de dados, ~2–3 min).
+Depois roda o **agente sobre a base** (~8 s) e abre no navegador as mensagens que ele escreveu, numa simulação local do
+WhatsApp do Jota. Sem instalar nada: abra `docs/agente_exemplo/whatsapp_set26.html`.
+
+| Quer ver… | Abra |
+|---|---|
+| a apresentação | `docs/Jota_Case_Vitor_v2.pdf` |
+| o agente rodando | `.\demo` (ou `./demo.sh`) |
+| a análise completa | `examples/diagnostico.ipynb` (já vem executado; para rodar de novo, use o kernel do `.venv`) |
+| o código do agente | `src/agente.py` |
+
 ## Entregáveis
 
 | Arquivo | O que é |
@@ -36,6 +59,9 @@ src/
   score.py         # score de conta: nota mensal + acumulado médio e recente (EWMA)
   lista_semanal.py # lista de ação por vendedor a partir do score + estado da conta
   agente.py        # agente: pontuar (score) → perceber → medir D+30 → aprender → decidir → agir → lembrar
+  demo_whatsapp.py # demo ao vivo: roda o agente e mostra as mensagens numa simulação do WhatsApp
+setup.bat / .sh    # prepara o projeto num clone novo (.venv + dependências + cubo)
+demo.bat / .sh     # demo ao vivo em 1 comando (chama o setup sozinho na primeira vez)
 .github/workflows/ # agente.yml: roda o agente toda segunda (GitHub Actions, gratuito)
 sql/               # queries de estudo comentadas (indicadores, temporais, conquista_carteira, ritmo)
 docs/              # apresentação (pdf/pptx), GLOSSARIO.md, concorrencia.md, agente_exemplo/
@@ -46,7 +72,14 @@ outputs/           # gerado pelos scripts (não versionado)
 
 ## Como rodar
 
-Requer **Python 3.12+**.
+O caminho curto é o `setup` (prepara tudo) + `demo` (roda o agente) acima:
+
+```bash
+.\setup         # Windows · Mac/Linux: ./setup.sh  → cria o .venv, instala requirements-dev.txt e monta o cubo
+.\demo          # Windows · Mac/Linux: ./demo.sh   → roda o agente e abre a simulação do WhatsApp
+```
+
+Passo a passo manual (Python 3.10+; desenvolvido em 3.12):
 
 ```bash
 python -m venv .venv

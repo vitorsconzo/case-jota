@@ -1,0 +1,3 @@
+# quebra de linha certa por tipo de script (senão o .sh quebra no Mac/Linux e o .bat no Windows)
+*.sh  text eol=lf
+*.bat text eol=crlf
