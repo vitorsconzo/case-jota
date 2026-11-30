@@ -59,6 +59,7 @@ python src/score.py          # gera outputs/tabelas/score_mensal.csv e score_con
 python src/lista_semanal.py  # gera outputs/lista_semanal/<vendedor>.csv (+ sem_owner.csv)
 python src/agente.py --replay  # agente mês a mês (jun→set/26): outputs/agente/caixa_saida/<mes>/
 python src/agente.py           # modo evento: só age se chegou mês novo (é o que o agendador chama)
+python src/demo_whatsapp.py    # demo ao vivo: roda o agente (~8 s) e abre as mensagens numa simulação do WhatsApp
 ```
 
 Depois, abra os notebooks em `examples/` (VS Code / Jupyter). O `db.q()` lê o cubo gerado acima.
@@ -114,6 +115,10 @@ A análise vira **operação** sem depender de ninguém. A cada dado novo, `src/
   produção, o gatilho é a chegada do TPV diário (alerta de queda forte no dia seguinte, não no fim do mês).
 - **Escala:** a unidade de envio é o **vendedor**, não o cliente — 1 resumo por dia + 1 lista por semana, tenha ele 400 ou
   80 mil clientes. O que não cabe na agenda humana vai para o agente direto.
+- **Demo ao vivo:** `python src/demo_whatsapp.py` roda o agente sobre a base (replay jun→set/26, ~8 s) e abre no navegador
+  as mensagens do último ciclo numa **simulação local do WhatsApp do Jota** (liderança com o `score_contas.csv` anexo,
+  cada vendedor com resumo diário + lista da semana + planilha, parceiros e lojistas). Offline, sem custo, nada é enviado.
+  Sem rodar: abra `docs/agente_exemplo/whatsapp_set26.html` (↑/↓ troca de conversa; `#estatico` no fim da URL mostra tudo de uma vez).
 - **Exemplo real:** `docs/agente_exemplo/` (set/26): `score_contas.csv` (o score de cada conta, produto do 1º passo), `lideranca.md`, `<vendedor>_diario.md`, `<vendedor>_semana.md`, a
   planilha `vendedor_b_carteira.csv`, `agente_direto.md` (o que o comerciante recebe), `parceiro_abraselal.md` e
   `parceiro_clubebonus.md` (o que o parceiro recebe) e o `diario.md` técnico do replay.
