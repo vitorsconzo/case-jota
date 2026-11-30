@@ -174,7 +174,8 @@ async function abrir(i,animar){atual=i;const meu=++token;const c=C[i];
    corpo.scrollTop=corpo.scrollHeight;await espera(Math.min(450+conteudo(m).length*1.2,1300));if(meu!==token)return;t.remove();}
   const b=document.createElement('div');b.className='msg';if(estatico)b.style.animation='none';
   b.innerHTML=conteudo(m)+'<span class="h">'+m.hora+'</span>';corpo.appendChild(b);
-  corpo.scrollTop=corpo.scrollHeight;}}
+  corpo.scrollTop=corpo.scrollHeight;}
+ if(estatico&&location.hash.includes('topo'))corpo.scrollTop=0;}
 document.addEventListener('keydown',e=>{if(e.key==='ArrowDown')abrir(Math.min(atual+1,C.length-1),true);if(e.key==='ArrowUp')abrir(Math.max(atual-1,0),true);});
 const ini = parseInt((location.hash.match(/chat=(\d+)/)||[])[1]||'0');
 abrir(ini,true);
@@ -197,9 +198,13 @@ def main():
     ap.add_argument("--nao-abrir", action="store_true", help="só gera o HTML")
     ap.add_argument("--saida", type=Path, default=TELA, help="caminho do HTML gerado")
     args = ap.parse_args()
-    if args.sem_rodar:
-        mes = max(int(p.name) for p in (A.OUT / "caixa_saida").iterdir() if p.name.isdigit())
+    caixa = A.OUT / "caixa_saida"
+    prontos = sorted(int(p.name) for p in caixa.iterdir() if p.name.isdigit()) if caixa.exists() else []
+    if args.sem_rodar and prontos:
+        mes = prontos[-1]
     else:
+        if args.sem_rodar:   # clone novo: ainda não há saída do agente para mostrar → roda uma vez
+            print("Ainda não há saída do agente nesta pasta: rodando o agente uma vez (~8 s)...")
         mes = rodar_agente()
     tela = gerar_tela(mes, args.saida)
     print(f"\n📱 Tela pronta: {tela}  ({A.nome_mes(mes)})")

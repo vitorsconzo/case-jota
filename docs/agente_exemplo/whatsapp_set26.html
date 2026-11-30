@@ -33,7 +33,7 @@
 .rodape .cx{flex:1;background:#fff;border-radius:8px;padding:10px 14px}.bt{border:0;background:#111;color:#FFE84C;border-radius:16px;padding:6px 12px;font-weight:700;cursor:pointer}
 </style></head><body>
 <div class="faixa"><div><b>Simulação do WhatsApp do Jota</b> · mensagens escritas agora pelo agente (src/agente.py) sobre a base do case · ciclo <b>set/26</b></div>
-<div>gerado em 30/11/2026 07:54 · offline, nada é enviado</div></div>
+<div>gerado em 30/11/2026 08:25 · offline, nada é enviado</div></div>
 <div class="app"><div class="lado"><div class="topo"><div class="av" style="background:#111;color:#FFE84C">J</div>Jota · Fala Tap</div>
 <div class="lista" id="lista"></div></div>
 <div class="chat"><div class="cab"><div class="av" id="cav"></div><div><div class="nome" id="cnome"></div><div class="st" id="csub"></div></div>
@@ -60,7 +60,8 @@ async function abrir(i,animar){atual=i;const meu=++token;const c=C[i];
    corpo.scrollTop=corpo.scrollHeight;await espera(Math.min(450+conteudo(m).length*1.2,1300));if(meu!==token)return;t.remove();}
   const b=document.createElement('div');b.className='msg';if(estatico)b.style.animation='none';
   b.innerHTML=conteudo(m)+'<span class="h">'+m.hora+'</span>';corpo.appendChild(b);
-  corpo.scrollTop=corpo.scrollHeight;}}
+  corpo.scrollTop=corpo.scrollHeight;}
+ if(estatico&&location.hash.includes('topo'))corpo.scrollTop=0;}
 document.addEventListener('keydown',e=>{if(e.key==='ArrowDown')abrir(Math.min(atual+1,C.length-1),true);if(e.key==='ArrowUp')abrir(Math.max(atual-1,0),true);});
 const ini = parseInt((location.hash.match(/chat=(\d+)/)||[])[1]||'0');
 abrir(ini,true);

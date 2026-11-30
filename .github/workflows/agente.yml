@@ -25,7 +25,9 @@ jobs:
         run: python src/cube.py
       - name: Ciclo do agente (pontuar → perceber → medir → aprender → decidir → agir)
         run: python src/agente.py --replay
-      - name: Caixa de saída (mensagens dos vendedores + liderança + diário)
+      - name: Tela da simulação do WhatsApp (whatsapp.html, a partir da caixa de saída)
+        run: python src/demo_whatsapp.py --sem-rodar --nao-abrir
+      - name: Caixa de saída (mensagens dos vendedores + liderança + diário + whatsapp.html)
         uses: actions/upload-artifact@v4
         with:
           name: caixa-de-saida-agente

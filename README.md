@@ -1,5 +1,14 @@
 # Case Jota — Inteligência Comercial (Fala Tap)
 
+![Case Jota: Fala Tap](docs/img/capa.png)
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![DuckDB](https://img.shields.io/badge/SQL-DuckDB-FFF000?logo=duckdb&logoColor=black)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Agente](https://img.shields.io/badge/agente-pontua%20%E2%86%92%20age%20%E2%86%92%20mede-111111)
+![Custo](https://img.shields.io/badge/custo-R%24%200-2EA44F)
+![Demo](https://img.shields.io/badge/demo-1%20comando-FFE84C)
+
 Análise de Sales Ops sobre a base do case da **Jota** (produto **Fala Tap** — transforma o celular em
 maquininha tap-to-pay). Tudo **roda sobre os dados**: um cubo analítico `conta × mês` alimenta queries
 em SQL (DuckDB), um **score de conta**, a **lista de ação por vendedor** e um **agente** que fecha o ciclo
@@ -9,28 +18,87 @@ mensagem de cada vendedor. Nada de dashboard: a saída é **ação na caixa de e
 Toda métrica de oportunidade está em **receita líquida** (fórmula do *leia-me*: `TPV cartão × (taxa − custo)
 + Pix × taxa_Pix − remuneração do parceiro`). Números auditados contra `src/load.py` (fonte).
 
-## Comece aqui (1 comando)
+| Quer ver… | Abra |
+|---|---|
+| a apresentação | [`docs/Jota_Case_Vitor_v2.pdf`](docs/Jota_Case_Vitor_v2.pdf) |
+| o agente rodando | `.\demo` no Windows ou `./demo.sh` no Mac/Linux ([passo a passo abaixo](#comece-aqui-clonar-e-rodar-em-5-passos)) |
+| as mensagens do agente, sem instalar nada | baixe e abra [`docs/agente_exemplo/whatsapp_set26.html`](docs/agente_exemplo/whatsapp_set26.html) no navegador |
+| a análise completa | [`examples/diagnostico.ipynb`](examples/diagnostico.ipynb) (já vem executado: dá para ler direto no GitHub) |
+| o código do agente | [`src/agente.py`](src/agente.py) |
 
-Só precisa de **Python 3.10+** instalado ([python.org](https://www.python.org/downloads/); no Windows, marque
-*Add python.exe to PATH*).
+## Comece aqui: clonar e rodar em 5 passos
+
+### 1. Pré-requisitos (uma vez)
+
+| | Windows | Mac / Linux |
+|---|---|---|
+| **Python 3.10 ou mais novo** | [python.org/downloads](https://www.python.org/downloads/). Na instalação, **marque "Add python.exe to PATH"**. | `brew install python` (Mac) ou o Python do sistema (Linux) |
+| **Git** (opcional) | [git-scm.com](https://git-scm.com/download/win) | já vem instalado (ou `brew install git`) |
+
+Para conferir, abra um terminal e rode `python --version` (no Mac/Linux, `python3 --version`): precisa mostrar 3.10 ou mais.
+Sem Git, use o botão verde **Code → Download ZIP** no GitHub e descompacte (pule o passo 2).
+
+### 2. Clonar o repositório
 
 ```bash
 git clone https://github.com/vitorsconzo/case-jota.git
 cd case-jota
-.\demo          # Windows (ou duplo clique em demo.bat)
-./demo.sh       # Mac / Linux
 ```
 
-Na primeira vez, o `demo` prepara tudo sozinho (cria o `.venv`, instala as dependências e monta o cubo de dados, ~2–3 min).
-Depois roda o **agente sobre a base** (~8 s) e abre no navegador as mensagens que ele escreveu, numa simulação local do
-WhatsApp do Jota. Sem instalar nada: abra `docs/agente_exemplo/whatsapp_set26.html`.
+### 3. Rodar o agente (1 comando)
 
-| Quer ver… | Abra |
+| Windows (PowerShell ou terminal do VS Code) | Mac / Linux |
 |---|---|
-| a apresentação | `docs/Jota_Case_Vitor_v2.pdf` |
-| o agente rodando | `.\demo` (ou `./demo.sh`) |
-| a análise completa | `examples/diagnostico.ipynb` (já vem executado; para rodar de novo, use o kernel do `.venv`) |
-| o código do agente | `src/agente.py` |
+| `.\demo` — ou duplo clique em `demo.bat` | `./demo.sh` — se vier do ZIP: `bash demo.sh` |
+
+**Na primeira vez** o `demo` prepara tudo sozinho (cerca de 1 a 3 minutos):
+1. cria o ambiente isolado `.venv`;
+2. instala as dependências (`requirements-dev.txt`: pandas, numpy, duckdb, openpyxl, matplotlib, jupyter);
+3. monta e valida o cubo de dados a partir de `data/base_case_sales_ops.xlsx` (8.078 linhas conta × mês).
+
+Depois **roda o agente sobre a base** (replay jun → set/26, ~8 s; o terminal mostra cada ciclo: *Pontuei · Vi · Medi · Fiz*)
+e **abre o navegador** com as mensagens que ele acabou de escrever. Da segunda vez em diante, são só os ~8 segundos.
+
+### 4. O que você vai ver
+
+![Simulação do WhatsApp do Jota com as mensagens do agente](docs/img/demo_whatsapp.png)
+
+Uma simulação **local e offline** do WhatsApp do Jota (nada é enviado para fora): a **liderança** (score da carteira,
+alertas, o que foi feito e se funcionou, com o `score_contas.csv` anexo), cada **vendedor** (resumo do dia + lista da
+semana + planilha da carteira), os **parceiros** e os **lojistas** com quem o Jota fala direto. Use **↑ / ↓** para trocar
+de conversa e **reproduzir** para ver de novo com o "digitando…".
+
+### 5. Explorar a análise (opcional)
+
+- **Ler:** os notebooks em `examples/` já vêm executados — abra no próprio GitHub ou no VS Code.
+- **Rodar de novo:** no VS Code, abra a pasta do projeto, abra um notebook (comece por `examples/diagnostico.ipynb`),
+  clique em **Select Kernel → Python Environments → `.venv`** e depois em **Run All**.
+- **Peças separadas** (com o `.venv` criado no passo 3):
+
+| O que | Windows | Mac / Linux |
+|---|---|---|
+| preparar tudo de novo | `.\setup` | `./setup.sh` |
+| só o agente (sem abrir a tela) | `.venv\Scripts\python src\agente.py --replay` | `.venv/bin/python src/agente.py --replay` |
+| a lista da semana por vendedor | `.venv\Scripts\python src\lista_semanal.py` | `.venv/bin/python src/lista_semanal.py` |
+| o score de cada conta | `.venv\Scripts\python src\score.py` | `.venv/bin/python src/score.py` |
+| a tela sem rodar o agente | `.\demo --sem-rodar` | `./demo.sh --sem-rodar` |
+
+As saídas ficam em `outputs/` (não versionado): `outputs/agente/caixa_saida/<mês>/` traz todas as mensagens em `.md`,
+as planilhas em `.csv` e o `score_contas.csv`; `outputs/agente/whatsapp.html` é a tela.
+
+### Se algo der errado
+
+| Sintoma | O que fazer |
+|---|---|
+| `python não é reconhecido` / `Python 3.10+ não encontrado` | Instale o Python (passo 1) marcando *Add to PATH* e abra um terminal novo. |
+| `.\demo` não é reconhecido | Rode dentro da pasta `case-jota` (comando `cd case-jota`) ou dê duplo clique em `demo.bat`. |
+| Mac/Linux: `permission denied` | `bash demo.sh` (o ZIP do GitHub não guarda a permissão de execução). |
+| O navegador não abriu | Abra à mão `outputs/agente/whatsapp.html`. |
+| Erro ao instalar pacotes (rede corporativa/proxy) | Tente outra rede; sem instalar nada, `docs/agente_exemplo/whatsapp_set26.html` mostra a mesma tela. |
+| Quero começar do zero | Apague as pastas `.venv` e `outputs` e rode `.\demo` (ou `./demo.sh`) de novo. |
+
+O agente também roda **na nuvem do GitHub, de graça**: aba **Actions → agente-semanal → Run workflow** (ou toda segunda,
+sozinho). Ao terminar, o pacote **caixa-de-saida-agente** traz as mensagens e o `whatsapp.html`.
 
 ## Entregáveis
 
@@ -64,13 +132,13 @@ setup.bat / .sh    # prepara o projeto num clone novo (.venv + dependências + c
 demo.bat / .sh     # demo ao vivo em 1 comando (chama o setup sozinho na primeira vez)
 .github/workflows/ # agente.yml: roda o agente toda segunda (GitHub Actions, gratuito)
 sql/               # queries de estudo comentadas (indicadores, temporais, conquista_carteira, ritmo)
-docs/              # apresentação (pdf/pptx), GLOSSARIO.md, concorrencia.md, agente_exemplo/
+docs/              # apresentação (pdf/pptx), GLOSSARIO.md, concorrencia.md, agente_exemplo/, img/ (imagens do README)
 examples/          # notebooks (diagnóstico, relatório, score, lista semanal, arquitetura, exemplo_db)
 data/              # base_case_sales_ops.xlsx
 outputs/           # gerado pelos scripts (não versionado)
 ```
 
-## Como rodar
+## Como rodar (manual, peça por peça)
 
 O caminho curto é o `setup` (prepara tudo) + `demo` (roda o agente) acima:
 
@@ -124,12 +192,12 @@ não do score: o score mede valor e satura nas contas grandes.
   **valor em jogo** em receita líquida e **prioridade = valor × fator**. Uma lista por vendedor + "sem
   owner" para a liderança distribuir.
 - **Risco ≠ score:** o win-back é marcado pela **queda do TPV cartão** (>60% vs a média dos 2 meses
-  anteriores; 97% dessas contas seguem abaixo da metade no mês seguinte). O score mede **valor**; no
+  anteriores; na base, 97% das quedas fortes seguem abaixo da metade do nível no mês seguinte). O score mede **valor**; no
   backtest ele ordena bem a receita futura, mas não antecipa quedas.
 - **Trava de preço:** quem negociou taxa nos últimos 6 meses não entra em Reprecificar (recusar desconto leva o TPV a
   ~37% do nível); o motivo avisa "não reajustar agora".
 - **Holdout:** ~20% das contas acionáveis ficam como controle (sorteio fixo por hash do `conta_id`) e
-  não vão para o vendedor. Em D+30, acionadas × holdout mostram o efeito da ação.
+  não recebem nada (nem do vendedor, nem do Jota). Em D+30, acionadas × holdout mostram o efeito da ação.
 
 ## O agente (fluxo autônomo e contínuo)
 
