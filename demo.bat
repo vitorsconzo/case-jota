@@ -4,10 +4,11 @@ rem Uso: duplo clique, ou no terminal:  .\demo   (plano B sem rodar o agente:  .
 rem Num clone novo, a primeira vez instala tudo sozinho (setup.bat): leva alguns minutos.
 setlocal
 cd /d "%~dp0"
+rem caminho completo (%~dp0): funciona mesmo onde o Windows não procura scripts na pasta atual
 if not exist ".venv\Scripts\python.exe" (
-    call setup.bat || goto erro
+    call "%~dp0setup.bat" || goto erro
 ) else if not exist "outputs\tabelas\cube_conta_mes.csv" (
-    call setup.bat || goto erro
+    call "%~dp0setup.bat" || goto erro
 )
 ".venv\Scripts\python.exe" src\demo_whatsapp.py %*
 exit /b %errorlevel%
